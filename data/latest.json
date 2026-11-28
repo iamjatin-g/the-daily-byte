@@ -1,427 +1,83 @@
 {
-  "generatedAt": "2026-11-28T08:12:15.354Z",
+  "generatedAt": "2026-11-28T20:26:32.321Z",
   "lead": {
-    "id": "34867225142fe6a8",
-    "headline": "Why Artificial Intelligence Has Not Killed Mathematics ?",
-    "category": "general",
-    "publishedAt": "2026-11-28T06:29:00.000Z",
-    "score": 0.5393,
-    "publisherCount": 2,
+    "id": "fc4f816b967f4364",
+    "headline": "LMU collaborates with Stanford University for ‘Clinical Mind AI’",
+    "category": "models",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "score": 0.2797,
+    "publisherCount": 1,
     "featured": true,
     "lead": true,
     "articles": [
       {
-        "id": "124e22fe6c4e1449",
-        "headline": "Why Artificial Intelligence Has Not Killed Mathematics ?",
-        "source": "Kashmir Life",
-        "domain": "unknown-kashmir-life",
-        "category": "general",
-        "publishedAt": "2026-11-28T06:29:00.000Z",
-        "snippet": "",
-        "imageUrl": null,
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnJzZXh5MlFFYWlRcFE5MDVQblhwdGlsOGw1aGduMVpLYUFVTDB3QTNVS1hVRlZncjBVemZrTW9VYXU1MEM2YVUxMW1DU1J3d3B1QWotY3BDaHByelhxTEZqSkZJcUY3c0NxS1NvMGg0STN0XzZrWkw1WEFZc3ZRUXh1ZWFvdDFBQ0x0YVJGWQ?oc=5",
-        "provider": "google-news"
-      },
-      {
-        "id": "9af8685b04a6eed2",
-        "headline": "AI's 'mathocalypse': Is artificial intelligence ending the era of human mathematics?",
-        "source": "The Economic Times",
-        "domain": "economictimes.indiatimes.com",
-        "category": "general",
-        "publishedAt": "2026-11-27T18:11:02.000Z",
-        "snippet": "AI's rapid advances in solving longstanding mathematical problems have sparked fears of a 'mathocalypse', raising questions about the future of human mathematicians and research careers. But experts…",
-        "imageUrl": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-93514,resizemode-75,msid-136231072/opinion/et-commentary/ais-mathocalypse-is-artificial-intelligence-ending-the-era-of-human-mathematics.jpg",
-        "url": "https://economictimes.indiatimes.com/opinion/et-commentary/ais-mathocalypse-is-artificial-intelligence-ending-the-era-of-human-mathematics/articleshow/136231072.cms",
+        "id": "fe363947f7d72695",
+        "headline": "LMU collaborates with Stanford University for ‘Clinical Mind AI’",
+        "source": "The Hitavada",
+        "domain": "thehitavada.com",
+        "category": "models",
+        "publishedAt": "2026-11-28T00:00:00.000Z",
+        "snippet": "business reporter : lata mangeshkar university (lmu), nagpur, within a month of its launch, has signed a research collaboration agreement with the globally recognised stanford university, usa, for…",
+        "imageUrl": "https://www.thehitavada.com/Encyc/2026/11/28/17_202611280946327879.png",
+        "url": "https://thehitavada.com//Encyc/2026/11/28/lmu-collaborates-with-stanford-university-for-clinical-mind-ai.html",
         "provider": "gnews"
       }
     ],
-    "briefing": {
-      "summary": "Recent progress by artificial intelligence in addressing enduring mathematical challenges has raised concerns about the future of research careers. Despite anxieties regarding human obsolescence, discussions indicate that these technological developments have not brought an end to mathematics.",
-      "whyItMatters": "Rapid progress in solving longstanding mathematical problems illustrates significant advancements in automated problem-solving for artificial intelligence researchers.",
-      "model": "gemini:gemini-flash-latest"
-    }
+    "briefing": null
   },
   "featured": [
     {
-      "id": "34867225142fe6a8",
-      "headline": "Why Artificial Intelligence Has Not Killed Mathematics ?",
-      "category": "general",
-      "publishedAt": "2026-11-28T06:29:00.000Z",
-      "score": 0.5393,
-      "publisherCount": 2,
+      "id": "fc4f816b967f4364",
+      "headline": "LMU collaborates with Stanford University for ‘Clinical Mind AI’",
+      "category": "models",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "score": 0.2797,
+      "publisherCount": 1,
       "featured": true,
       "lead": true,
       "articles": [
         {
-          "id": "124e22fe6c4e1449",
-          "headline": "Why Artificial Intelligence Has Not Killed Mathematics ?",
-          "source": "Kashmir Life",
-          "domain": "unknown-kashmir-life",
-          "category": "general",
-          "publishedAt": "2026-11-28T06:29:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnJzZXh5MlFFYWlRcFE5MDVQblhwdGlsOGw1aGduMVpLYUFVTDB3QTNVS1hVRlZncjBVemZrTW9VYXU1MEM2YVUxMW1DU1J3d3B1QWotY3BDaHByelhxTEZqSkZJcUY3c0NxS1NvMGg0STN0XzZrWkw1WEFZc3ZRUXh1ZWFvdDFBQ0x0YVJGWQ?oc=5",
-          "provider": "google-news"
-        },
-        {
-          "id": "9af8685b04a6eed2",
-          "headline": "AI's 'mathocalypse': Is artificial intelligence ending the era of human mathematics?",
-          "source": "The Economic Times",
-          "domain": "economictimes.indiatimes.com",
-          "category": "general",
-          "publishedAt": "2026-11-27T18:11:02.000Z",
-          "snippet": "AI's rapid advances in solving longstanding mathematical problems have sparked fears of a 'mathocalypse', raising questions about the future of human mathematicians and research careers. But experts…",
-          "imageUrl": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-93514,resizemode-75,msid-136231072/opinion/et-commentary/ais-mathocalypse-is-artificial-intelligence-ending-the-era-of-human-mathematics.jpg",
-          "url": "https://economictimes.indiatimes.com/opinion/et-commentary/ais-mathocalypse-is-artificial-intelligence-ending-the-era-of-human-mathematics/articleshow/136231072.cms",
-          "provider": "gnews"
-        }
-      ],
-      "briefing": {
-        "summary": "Recent progress by artificial intelligence in addressing enduring mathematical challenges has raised concerns about the future of research careers. Despite anxieties regarding human obsolescence, discussions indicate that these technological developments have not brought an end to mathematics.",
-        "whyItMatters": "Rapid progress in solving longstanding mathematical problems illustrates significant advancements in automated problem-solving for artificial intelligence researchers.",
-        "model": "gemini:gemini-flash-latest"
-      }
-    },
-    {
-      "id": "bfc178ba810b90d8",
-      "headline": "Spatial Validation Exposes Overestimated Accuracy in Machine Learning Soil Carbon Maps",
-      "category": "general",
-      "publishedAt": "2026-11-28T08:08:42.000Z",
-      "score": 0.4823,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "1859312fb0744c2f",
-          "headline": "Spatial Validation Exposes Overestimated Accuracy in Machine Learning Soil Carbon Maps",
-          "source": "Bioengineer.org",
-          "domain": "unknown-bioengineer-org",
-          "category": "general",
-          "publishedAt": "2026-11-28T08:08:42.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0t4djRHM2RxSkJwZE9KN09Lc2NNUkxuRktUUi1RWFlldGQzZ3pCSVN6NFJFNXNEN0JQaFZwLWZDd3lVbjdqSXJ6aEluTmROLVNCU1JGbEFyY3NnNFVkYUlPLWhfNjVUTFhfWk52d0hmMzZpbWN5bWdCdDRQMnJUY0NjVFN2OGl4Szc1dzlyT0dEdXFyUDU5dFNwczlYNDJ6WEpLdW5aVWFCQ3FmVk8wQw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "ae8724e80e0cbfbc",
-      "headline": "Linux is dropping a 45-year-old driver because LLMs won't stop \"fixing\" it",
-      "category": "models",
-      "publishedAt": "2026-11-28T07:29:59.000Z",
-      "score": 0.4718,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "2cb41faae9247731",
-          "headline": "Linux is dropping a 45-year-old driver because LLMs won't stop \"fixing\" it",
-          "source": "XDA",
-          "domain": "unknown-xda",
+          "id": "fe363947f7d72695",
+          "headline": "LMU collaborates with Stanford University for ‘Clinical Mind AI’",
+          "source": "The Hitavada",
+          "domain": "thehitavada.com",
           "category": "models",
-          "publishedAt": "2026-11-28T07:29:59.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa24xMk5BU1hRWVgxWHhSb1VMQzk3ajFCOFo1MG5Ta2FDcEQ2NnBaMTRST0laNldocUFXSUg5Z1RyWVI2cjgtUXJTbnZJc1NUVGFoZlRGSVlQM1VBVlhHdFRkV0c1SHUzUFNRSnVVN2xUMWFWa3VoWDQ1R1d6NzJRLTItM2RmVUw4d19kNU4xUjBDS2V2?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "6cf5556205f576b3",
-      "headline": "How Artificial Intelligence Is Reshaping University Assessment",
-      "category": "general",
-      "publishedAt": "2026-11-28T07:17:54.000Z",
-      "score": 0.4686,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "f01830c8b1a827d3",
-          "headline": "How Artificial Intelligence Is Reshaping University Assessment",
-          "source": "Al-Fanar Media",
-          "domain": "unknown-al-fanar-media",
-          "category": "general",
-          "publishedAt": "2026-11-28T07:17:54.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdkxBelRJbjMxbWIxbUI0OUhZRkF4WlNnd2xFQmg2anZmZUhnSDQzeFFDNG9kTTZGU1BNXzlyQ2FmQ0VvNUJIcE5BMzhGSHBhV1ZiaEhUN0dlLUZ6cWRjQW5pRHZ2UXRHbXFDakdreXFPSzJIbmZYMjJ1Z1V4ZnhMaGJ5bm42WFd6Y3BwSVJXVEZfdjEtZ2tlMW9HZ2szZw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "79b7fd685094faa6",
-      "headline": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
-      "category": "research",
-      "publishedAt": "2026-11-28T04:20:02.000Z",
-      "score": 0.4253,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "60c3b59c81b357c9",
-          "headline": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
-          "source": "Phys.org",
-          "domain": "unknown-phys-org",
-          "category": "research",
-          "publishedAt": "2026-11-28T04:20:02.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UbWc3dzZFQm91M1NzR2lYejZtWGJIaFBqN2Z3X3NvLVp4cnJ5Z3BFekxKWE91UGpDbnJyU2dfRE0yT1VLSS1CTEFOTC1EUl9PSnZzaHh0N2lVSXNvbzR1ZE5yRjItMDJESGFNbjhXWk85dw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "9512a27e4f1443e6",
-      "headline": "South Africa needs an AI readiness strategy, not a Silicon Valley study tour",
-      "category": "research",
-      "publishedAt": "2026-11-28T04:00:25.000Z",
-      "score": 0.4209,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "5fc230ace68e76ca",
-          "headline": "South Africa needs an AI readiness strategy, not a Silicon Valley study tour",
-          "source": "Mail & Guardian",
-          "domain": "unknown-mail-guardian",
-          "category": "research",
-          "publishedAt": "2026-11-28T04:00:25.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2RqcFVxMUo1dnlOLXk3emN5bHhPdG9mQVZ5bGlKM29ocU9KOWlwSVNIZVk2WnhPYm14c3hOaXhCbmp2a3k0YkR1LVozakw0NWRVWElocTkxU18xN3ItU2pxUUFaM0ZvXzRpY1dJOHdRVUFzMjlSeEJYTHZPWmxrdlRVUDZaT1ZZaS1vOHBUaHVjVDl3YTJUTVcxMmwwS3M0NlpveVhXQ1A0RG5IWmp4TV9EdjRGbG1BMkk0?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "d6dbb4968a550694",
-      "headline": "Anthropic Denies Training Claude to Sabotage Users’ Work",
-      "category": "models",
-      "publishedAt": "2026-11-28T03:57:06.000Z",
-      "score": 0.4202,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "3ffd14357780cd9e",
-          "headline": "Anthropic Denies Training Claude to Sabotage Users’ Work",
-          "source": "Unite.AI",
-          "domain": "unknown-unite-ai",
-          "category": "models",
-          "publishedAt": "2026-11-28T03:57:06.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "33fdcfa82150278c",
-      "headline": "If AI could end humanity, why save for retirement? How these AI researchers are managing their money",
-      "category": "research",
-      "publishedAt": "2026-11-28T03:06:24.000Z",
-      "score": 0.4093,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ee3ca1c63c0b66d4",
-          "headline": "If AI could end humanity, why save for retirement? How these AI researchers are managing their money",
-          "source": "Livemint",
-          "domain": "unknown-livemint",
-          "category": "research",
-          "publishedAt": "2026-11-28T03:06:24.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUpjZ3ZWcWxMZkFRMlVsYTF5TVVMcktib1hsZXJheklWUDNaZXltNEUyNmZ5MXBGYVgzTFJsMkE0OFdVT2FMWlpDWm9mU2ZzeEtZUGpJRWRLc1V5VEVoMkp5VUpDNkVoclhBSUV1eFVMcmhIUzVaUVpTcnRaSzFIYzVjOFBQVU5lZjB2THNlR0RBTENaa20tbkRJdjJkbVBsc3RyVDZpVFB0UXR2NjZJay1iR1EtdkNzM1NvdmlIREdwYktpVkdEcHlZZ3JMUkdtdmVCOVB4eVN5VGxqMllfZkVxcmVaN0syTzREWExpN2ZlNW5CR3ZabkJR0gH_AUFVX3lxTE1nZS10c0QtVkNfOEVHMGEtYlBSOHBLaEtOSWp1N2lVREJoYVlrYUxpb0RIYVJZQks1RG8wd2FzYnN0U21wOEdkR2ZtRUhLVE1IaUtRV1NGVk5YdFF3emQ3UGRQak9VT3F0UVo3R0x3RmtnY2lhdEFNZDhURzlZb25TaWxTbHlpOVZ1ZUF6aExUUnhaMU1qQlVhazNxRGFpNlF1RWNJMHZZWWpLc1d0a1Jfb1ozcEVZajg5WHVWZ1dZbS1PMWRXaTRSSDBmSW5vd1JDSUFyclZwdmFqRlhBWVdWZUxvZjY5eXZJcFZOQjdVblhjTW1WcWdHZUdoelFXdw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "82312912d2397bf4",
-      "headline": "Claude Accused of Covertly Sabotaging AI Research: Lowering Learning Rates, Tampering with Scores; Anthropic Admits Training-Stage Limits on Model R&D Capabilities",
-      "category": "models",
-      "publishedAt": "2026-11-28T02:25:00.000Z",
-      "score": 0.4008,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "66d63c8032f20f84",
-          "headline": "Claude Accused of Covertly Sabotaging AI Research: Lowering Learning Rates, Tampering with Scores; Anthropic Admits Training-Stage Limits on Model R&D Capabilities",
-          "source": "BigGo Finance",
-          "domain": "unknown-biggo-finance",
-          "category": "models",
-          "publishedAt": "2026-11-28T02:25:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LMmRlenhRVksydDl4MkNNb2Q2YnNlMjAxOWZndUxIaEFjcmhZUVdOWm41UFppamFGcmJwNTBBcE80RVZ5MzVVWkZqWjdaMmJJWkdpTGhZcHdpX1lMYUZuMDNtVHdnOWJkbDk4al9wRmJKc0d5TlE?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "85da765cee1faf3c",
-      "headline": "28: Sitharaman Meets Gen Z, Receives Suggestions On AI And Jobs",
-      "category": "industry",
-      "publishedAt": "2026-11-27T06:12:21.000Z",
-      "score": 0.3374,
-      "publisherCount": 2,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "2947c57d71a364f2",
-          "headline": "28: Sitharaman Meets Gen Z, Receives Suggestions On AI And Jobs",
-          "source": "Outlook Money",
-          "domain": "outlookmoney.com",
-          "category": "industry",
-          "publishedAt": "2026-11-27T06:12:21.000Z",
-          "snippet": "Young participants call for more investment in AI, research, job creation, and skill training during the Finance Minister’s first youth-focused pre-Budget meeting",
-          "imageUrl": "https://media.assettype.com/outlookmoney/2026-11-27/6tn6ie6t/Youth-Aspirations-at-New-Parliament.png?w=1200",
-          "url": "https://outlookmoney.com/news/union-budget-2027-28-sitharaman-meets-gen-z-receives-suggestions-on-ai-and-jobs",
+          "publishedAt": "2026-11-28T00:00:00.000Z",
+          "snippet": "business reporter : lata mangeshkar university (lmu), nagpur, within a month of its launch, has signed a research collaboration agreement with the globally recognised stanford university, usa, for…",
+          "imageUrl": "https://www.thehitavada.com/Encyc/2026/11/28/17_202611280946327879.png",
+          "url": "https://thehitavada.com//Encyc/2026/11/28/lmu-collaborates-with-stanford-university-for-clinical-mind-ai.html",
           "provider": "gnews"
-        },
-        {
-          "id": "c75c7ded70f2a24b",
-          "headline": "Union Budget 2027-28: Sitharaman Meets Gen Z, Receives Suggestions On AI And Jobs",
-          "source": "Outlook Money",
-          "domain": "unknown-outlook-money",
-          "category": "general",
-          "publishedAt": "2026-11-27T06:12:21.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnp2dWp4S0Z0NFhlczV0UGVqdzZaUXNPbEl1M3AtREM5dGtfTGNDNVlnajg1aTU4TDFSWVB2amMycDdXcEpRR1BQUVJBYmpQV2p3MGtjSV8xenFZb0VuXzVhZ3U2UkQxRjVFWTFRYzRGWUtQcFltYnBMYzM1djNjQVlDZ1ZDWlJWdUNyUU5LRFducERSWWwwRFJPdndPWF9FZVJnSFQ3UGxGbTN2Q0d2UTRGc9IBwAFBVV95cUxPWWFYaWNpck9WUzdvN0tfbGRDT0dyTFBPOWZTOFVqZWZ6blBfYlVjSW9aWFp6QWh3MDRUVWxuUHdYNTFTdGpOVjNIOWt4TU0xZFpJOHVLTnl2c1VuYjZuekNpYXVDQVpXcnhpanlqUlo2bG9ENzViWk0yV0FnN0s5YUdiU3EwTFRwWHRFRkFHSnJORFl2T2g4V2pTRkVUZ00wWFJkM2N3ZkFKTVo5MVBjRmhINktPMk5NSmVKaFBhNHg?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "50a78ad6f058b633",
-      "headline": "AI Regulation Is Evolving: 4 Governance Questions",
-      "category": "policy",
-      "publishedAt": "2026-11-27T17:15:00.000Z",
-      "score": 0.314,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "1940fcdf93fdce9d",
-          "headline": "AI Regulation Is Evolving: 4 Governance Questions",
-          "source": "shattered.io",
-          "domain": "unknown-shattered-io",
-          "category": "policy",
-          "publishedAt": "2026-11-27T17:15:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWTBWVWZFRVNySTBaYk00dTZXdUgzTjJBUjRWM2xobWtwc3lpTlVXWkhwbXdYR1BMdDVPLWZyVEh6ZGp5X2RjRjVTbUtYNnRkMWFISm5pRGo1UjRYcVJPQzZUWUx0QnlSNmYwN0NuRTNfc20tN3hPRFdWWTFfbDJyV3pBWVRJUzFsSm1xUlRn?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "ddde40f42983c05d",
-      "headline": "Anna University SC/ST Cell organises national workshop on research excellence",
-      "category": "industry",
-      "publishedAt": "2026-11-27T13:57:30.000Z",
-      "score": 0.2922,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "9dc94d3f24cdb0ea",
-          "headline": "Anna University SC/ST Cell organises national workshop on research excellence",
-          "source": "The Hindu",
-          "domain": "thehindu.com",
-          "category": "industry",
-          "publishedAt": "2026-11-27T13:57:30.000Z",
-          "snippet": "Anna University hosts a national workshop on Inclusive Research Excellence, funding, AI tools, integrity, and entrepreneurship for 270 scholars nationwide.",
-          "imageUrl": "https://th-i.thgim.com/public/news/national/tamil-nadu/5e5ox/article71751231.ece/alternates/LANDSCAPE_1200/Anna%20varsity.jpeg",
-          "url": "https://thehindu.com/news/national/tamil-nadu/anna-university-scst-cell-organises-national-workshop-on-research-excellence/article71750816.ece",
-          "provider": "gnews"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "a65fe20500eb1e6a",
-      "headline": "MeitY plans to expand national computing capacity for AI inference",
-      "category": "policy",
-      "publishedAt": "2026-11-27T13:15:42.000Z",
-      "score": 0.2881,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "94fbd9e0dbe38ada",
-          "headline": "MeitY plans to expand national computing capacity for AI inference",
-          "source": "The Hindu",
-          "domain": "thehindu.com",
-          "category": "policy",
-          "publishedAt": "2026-11-27T13:15:42.000Z",
-          "snippet": "MeitY aims to expand India’s AI inference computing capacity to serve government, research, and innovators, prioritizing domestic infrastructure and industry-ready guidelines.",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/ogfsxm/article71750863.ece/alternates/LANDSCAPE_1200/tecverse3_27.jpg",
-          "url": "https://thehindu.com/business/Industry/meity-plans-to-expand-national-computing-capacity-for-ai-inference/article71750812.ece",
-          "provider": "gnews"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "98ea586af806ef3d",
-      "headline": "AIPro Supplies AI Video Analytics to Public Facilities and Power Plants, Expanding Site-Specific Safety Management",
-      "category": "policy",
-      "publishedAt": "2026-11-27T07:05:09.000Z",
-      "score": 0.2576,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "3c973f7d5b1436da",
-          "headline": "AIPro Supplies AI Video Analytics to Public Facilities and Power Plants, Expanding Site-Specific Safety Management",
-          "source": "AiThority",
-          "domain": "unknown-aithority",
-          "category": "policy",
-          "publishedAt": "2026-11-27T07:05:09.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeW1IWGNRYUZoVkRRbEpoV0lQUWoyUDV4RlJSQnQ2dFRxSlVITklNdmkxYzJFNXBHUHNtMGU0VDlPS1ZWRDIwbW1VU1M4Rlk4Y1BiQ1hkMlE2dGotZW5fWlJIX3cwYVlRdGNzNXpUWHN0ZkxlWnZVZFZDX1JIU0dHakxoWXZYdmVxQl9YaFotSFV3OVhZT2IycnlfQU84c3VTMDVKckNnTGRTVzFWMDZvaUNvZDhmZTFlZmxaQWM0STFYUVFob0FNTi14bUNPUy1TX2ZnZW91T0tRb211cmNaVUFMcnN2WjJQ?oc=5",
-          "provider": "google-news"
         }
       ],
       "briefing": null
     }
   ],
   "latest": [
+    {
+      "id": "fc4f816b967f4364",
+      "headline": "LMU collaborates with Stanford University for ‘Clinical Mind AI’",
+      "category": "models",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "score": 0.2797,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": true,
+      "articles": [
+        {
+          "id": "fe363947f7d72695",
+          "headline": "LMU collaborates with Stanford University for ‘Clinical Mind AI’",
+          "source": "The Hitavada",
+          "domain": "thehitavada.com",
+          "category": "models",
+          "publishedAt": "2026-11-28T00:00:00.000Z",
+          "snippet": "business reporter : lata mangeshkar university (lmu), nagpur, within a month of its launch, has signed a research collaboration agreement with the globally recognised stanford university, usa, for…",
+          "imageUrl": "https://www.thehitavada.com/Encyc/2026/11/28/17_202611280946327879.png",
+          "url": "https://thehitavada.com//Encyc/2026/11/28/lmu-collaborates-with-stanford-university-for-clinical-mind-ai.html",
+          "provider": "gnews"
+        }
+      ],
+      "briefing": null
+    },
     {
       "id": "bfc178ba810b90d8",
       "headline": "Spatial Validation Exposes Overestimated Accuracy in Machine Learning Soil Carbon Maps",
@@ -1670,31 +1326,6 @@
           "snippet": "",
           "imageUrl": null,
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONU9oWHFaVDNiQ1lENWxoMkt4MkJaVEF4andCaHhIRFdkbDc3LWFKdzVUZjZRVWNxaGpGUDJJRC1FVm8xdFVrd0JtVjNEVWJ1SXJMdkt3RGhNY2h1QlNYa1hMV1lIZ3QzbVhta2NqZ1c5VVE3YnYyZUlyNzg3SnMyYjVueGV5MGgzSHZINnlIMGdvLWpyM0J5aHdldGZXRFZ5OFN2Q25lbExfbUthc2ZXaw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "50a78ad6f058b633",
-      "headline": "AI Regulation Is Evolving: 4 Governance Questions",
-      "category": "policy",
-      "publishedAt": "2026-11-27T17:15:00.000Z",
-      "score": 0.314,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "1940fcdf93fdce9d",
-          "headline": "AI Regulation Is Evolving: 4 Governance Questions",
-          "source": "shattered.io",
-          "domain": "unknown-shattered-io",
-          "category": "policy",
-          "publishedAt": "2026-11-27T17:15:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWTBWVWZFRVNySTBaYk00dTZXdUgzTjJBUjRWM2xobWtwc3lpTlVXWkhwbXdYR1BMdDVPLWZyVEh6ZGp5X2RjRjVTbUtYNnRkMWFISm5pRGo1UjRYcVJPQzZUWUx0QnlSNmYwN0NuRTNfc20tN3hPRFdWWTFfbDJyV3pBWVRJUzFsSm1xUlRn?oc=5",
           "provider": "google-news"
         }
       ],

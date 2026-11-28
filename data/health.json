@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-11-28T08:12:15.354Z",
-  "outcome": "success",
+  "runAt": "2026-11-28T20:26:32.321Z",
+  "outcome": "partial",
   "totals": {
-    "fetched": 186,
-    "afterFilter": 179,
-    "clusters": 124,
+    "fetched": 70,
+    "afterFilter": 2,
+    "clusters": 1,
     "linkRotDropped": 0,
-    "llmCallsUsed": 4
+    "llmCallsUsed": 1
   },
   "llmCallsToday": {
-    "date": "2026-11-28",
-    "count": 7
+    "date": "2026-11-29",
+    "count": 1
   },
   "sources": [
     {
@@ -40,7 +40,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T08:12:15.354Z",
+      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
       "disabledAt": null
     },
     {
@@ -144,24 +144,14 @@
       "disabledAt": "2026-11-22T07:10:16.601Z"
     },
     {
-      "name": "outlookmoney.com",
-      "provider": "feed",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 1,
-      "lastError": "no usable feed found",
-      "lastSuccessAt": null,
-      "disabledAt": null
-    },
-    {
       "name": "scanx.trade",
       "provider": "feed",
-      "status": "failed",
+      "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "lastError": "HTTP 403 for https://scanx.trade/",
       "lastSuccessAt": null,
-      "disabledAt": null
+      "disabledAt": "2026-11-28T20:26:32.321Z"
     },
     {
       "name": "thehindu.com",
@@ -170,7 +160,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T08:12:15.354Z",
+      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
       "disabledAt": null
     },
     {
@@ -178,10 +168,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-11-07T17:49:14.539Z"
+      "disabledAt": "2026-11-28T20:26:32.321Z"
     },
     {
       "name": "timesnownews.com",
@@ -250,7 +240,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T08:12:15.354Z",
+      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
       "disabledAt": null
     },
     {
@@ -260,7 +250,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T08:12:15.354Z",
+      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
       "disabledAt": null
     },
     {
@@ -270,46 +260,46 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T08:12:15.354Z",
+      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
       "disabledAt": null
     },
     {
       "name": "AI research",
       "provider": "google-news",
-      "status": "ok",
-      "articlesFetched": 40,
-      "consecutiveFailures": 0,
-      "lastError": null,
+      "status": "failed",
+      "articlesFetched": 0,
+      "consecutiveFailures": 1,
+      "lastError": "HTTP 503 for https://news.google.com/rss/search?q=AI%20research%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
       "lastSuccessAt": "2026-11-28T08:12:15.354Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "google-news",
-      "status": "ok",
-      "articlesFetched": 36,
-      "consecutiveFailures": 0,
-      "lastError": null,
+      "status": "failed",
+      "articlesFetched": 0,
+      "consecutiveFailures": 1,
+      "lastError": "HTTP 503 for https://news.google.com/rss/search?q=LLMs%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
       "lastSuccessAt": "2026-11-28T08:12:15.354Z",
       "disabledAt": null
     },
     {
       "name": "machine learning",
       "provider": "google-news",
-      "status": "ok",
-      "articlesFetched": 40,
-      "consecutiveFailures": 0,
-      "lastError": null,
+      "status": "failed",
+      "articlesFetched": 0,
+      "consecutiveFailures": 1,
+      "lastError": "HTTP 503 for https://news.google.com/rss/search?q=machine%20learning%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
       "lastSuccessAt": "2026-11-28T08:12:15.354Z",
       "disabledAt": null
     }
   ],
   "errors": [
+    "google-news:AI research: HTTP 503 for https://news.google.com/rss/search?q=AI%20research%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "google-news:LLMs: HTTP 503 for https://news.google.com/rss/search?q=LLMs%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "google-news:machine learning: HTTP 503 for https://news.google.com/rss/search?q=machine%20learning%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
+    "feed:thehitavada.com: no usable feed found",
     "feed:scanx.trade: HTTP 403 for https://scanx.trade/",
-    "feed:outlookmoney.com: no usable feed found",
-    "briefing skipped for \"Spatial Validation Exposes Overestimated\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Linux is dropping a 45-year-old driver b\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"How Artificial Intelligence Is Reshaping\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefings: 3 failures in a row, stopping for this run"
+    "briefing skipped for \"LMU collaborates with Stanford Universit\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
   ]
 }
