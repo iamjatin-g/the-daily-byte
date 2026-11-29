@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-11-28T20:26:32.321Z",
-  "outcome": "partial",
+  "runAt": "2026-11-29T07:46:12.986Z",
+  "outcome": "success",
   "totals": {
-    "fetched": 70,
-    "afterFilter": 2,
-    "clusters": 1,
+    "fetched": 202,
+    "afterFilter": 117,
+    "clusters": 107,
     "linkRotDropped": 0,
-    "llmCallsUsed": 1
+    "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-11-29",
-    "count": 1
+    "count": 4
   },
   "sources": [
     {
@@ -40,7 +40,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
       "disabledAt": null
     },
     {
@@ -52,6 +52,16 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-11-24T00:10:11.933Z"
+    },
+    {
+      "name": "freethoughtblogs.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 10,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "disabledAt": null
     },
     {
       "name": "hindustantimes.com",
@@ -138,10 +148,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "lastError": "HTTP 403 for https://newsbytesapp.com/",
       "lastSuccessAt": null,
-      "disabledAt": "2026-11-22T07:10:16.601Z"
+      "disabledAt": "2026-11-29T07:46:12.986Z"
     },
     {
       "name": "scanx.trade",
@@ -154,13 +164,13 @@
       "disabledAt": "2026-11-28T20:26:32.321Z"
     },
     {
-      "name": "thehindu.com",
+      "name": "thehindubusinessline.com",
       "provider": "feed",
       "status": "ok",
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
       "disabledAt": null
     },
     {
@@ -172,6 +182,16 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-11-28T20:26:32.321Z"
+    },
+    {
+      "name": "theprint.in",
+      "provider": "feed",
+      "status": "failed",
+      "articlesFetched": 0,
+      "consecutiveFailures": 1,
+      "lastError": "no usable feed found",
+      "lastSuccessAt": null,
+      "disabledAt": null
     },
     {
       "name": "timesnownews.com",
@@ -206,12 +226,12 @@
     {
       "name": "AI research",
       "provider": "gdelt",
-      "status": "disabled",
-      "articlesFetched": 0,
-      "consecutiveFailures": 3,
-      "lastError": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22AI%20research%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
-      "lastSuccessAt": "2026-11-20T20:38:05.454Z",
-      "disabledAt": "2026-11-22T07:10:16.601Z"
+      "status": "ok",
+      "articlesFetched": 10,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "disabledAt": null
     },
     {
       "name": "LLMs",
@@ -240,7 +260,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
       "disabledAt": null
     },
     {
@@ -250,7 +270,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
       "disabledAt": null
     },
     {
@@ -260,46 +280,46 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-28T20:26:32.321Z",
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
       "disabledAt": null
     },
     {
       "name": "AI research",
       "provider": "google-news",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 1,
-      "lastError": "HTTP 503 for https://news.google.com/rss/search?q=AI%20research%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
-      "lastSuccessAt": "2026-11-28T08:12:15.354Z",
+      "status": "ok",
+      "articlesFetched": 40,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "google-news",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 1,
-      "lastError": "HTTP 503 for https://news.google.com/rss/search?q=LLMs%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
-      "lastSuccessAt": "2026-11-28T08:12:15.354Z",
+      "status": "ok",
+      "articlesFetched": 32,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
       "disabledAt": null
     },
     {
       "name": "machine learning",
       "provider": "google-news",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 1,
-      "lastError": "HTTP 503 for https://news.google.com/rss/search?q=machine%20learning%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
-      "lastSuccessAt": "2026-11-28T08:12:15.354Z",
+      "status": "ok",
+      "articlesFetched": 40,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "google-news:AI research: HTTP 503 for https://news.google.com/rss/search?q=AI%20research%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
-    "google-news:LLMs: HTTP 503 for https://news.google.com/rss/search?q=LLMs%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
-    "google-news:machine learning: HTTP 503 for https://news.google.com/rss/search?q=machine%20learning%20when%3A1d&hl=en-IN&gl=IN&ceid=IN:en",
-    "feed:thehitavada.com: no usable feed found",
-    "feed:scanx.trade: HTTP 403 for https://scanx.trade/",
-    "briefing skipped for \"LMU collaborates with Stanford Universit\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "feed:newsbytesapp.com: HTTP 403 for https://newsbytesapp.com/",
+    "feed:theprint.in: no usable feed found",
+    "briefing skipped for \"Anthropic rejects users’ claims that Cla\": This operation was aborted",
+    "briefing skipped for \"Anthropic Denies Claude Sabotages AI Res\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"AI may shrink traditional IT maintenance\": This operation was aborted",
+    "briefings: 3 failures in a row, stopping for this run"
   ]
 }
