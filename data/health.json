@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-11-29T07:46:12.986Z",
-  "outcome": "success",
+  "runAt": "2026-11-29T20:46:58.152Z",
+  "outcome": "partial",
   "totals": {
-    "fetched": 202,
-    "afterFilter": 117,
-    "clusters": 107,
+    "fetched": 193,
+    "afterFilter": 100,
+    "clusters": 84,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
-    "date": "2026-11-29",
-    "count": 4
+    "date": "2026-11-30",
+    "count": 3
   },
   "sources": [
     {
@@ -40,7 +40,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     },
     {
@@ -52,16 +52,6 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-11-24T00:10:11.933Z"
-    },
-    {
-      "name": "freethoughtblogs.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 10,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
-      "disabledAt": null
     },
     {
       "name": "hindustantimes.com",
@@ -170,7 +160,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     },
     {
@@ -188,7 +178,7 @@
       "provider": "feed",
       "status": "failed",
       "articlesFetched": 0,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": null
@@ -227,10 +217,10 @@
       "name": "AI research",
       "provider": "gdelt",
       "status": "ok",
-      "articlesFetched": 10,
+      "articlesFetched": 12,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     },
     {
@@ -238,10 +228,10 @@
       "provider": "gdelt",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "lastError": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22LLMs%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
       "lastSuccessAt": null,
-      "disabledAt": "2026-11-22T19:54:14.606Z"
+      "disabledAt": "2026-11-29T20:46:58.152Z"
     },
     {
       "name": "machine learning",
@@ -260,7 +250,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     },
     {
@@ -270,7 +260,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     },
     {
@@ -280,7 +270,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     },
     {
@@ -290,17 +280,17 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "google-news",
       "status": "ok",
-      "articlesFetched": 32,
+      "articlesFetched": 31,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     },
     {
@@ -310,16 +300,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-11-29T07:46:12.986Z",
+      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:newsbytesapp.com: HTTP 403 for https://newsbytesapp.com/",
+    "gdelt:LLMs: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22LLMs%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
     "feed:theprint.in: no usable feed found",
-    "briefing skipped for \"Anthropic rejects users’ claims that Cla\": This operation was aborted",
-    "briefing skipped for \"Anthropic Denies Claude Sabotages AI Res\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"AI may shrink traditional IT maintenance\": This operation was aborted",
+    "briefing skipped for \"Anthropic Denies Claims That Claude is T\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Claude Code Takes Up To 62 % More Steps \": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"North Korea shows off new Fountain of Wi\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
