@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-02T21:47:44.505Z",
+  "runAt": "2026-12-03T15:13:08.677Z",
   "outcome": "success",
   "totals": {
-    "fetched": 200,
-    "afterFilter": 102,
-    "clusters": 97,
+    "fetched": 190,
+    "afterFilter": 214,
+    "clusters": 183,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-03",
-    "count": 3
+    "count": 6
   },
   "sources": [
     {
@@ -40,7 +40,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
+      "lastSuccessAt": "2026-12-03T15:13:08.677Z",
       "disabledAt": null
     },
     {
@@ -78,20 +78,20 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-11-25T21:53:17.889Z"
+      "disabledAt": "2026-12-03T15:13:08.677Z"
     },
     {
       "name": "livemint.com",
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-11-24T00:10:11.933Z"
+      "disabledAt": "2026-12-03T15:13:08.677Z"
     },
     {
       "name": "lokmattimes.com",
@@ -124,6 +124,16 @@
       "disabledAt": "2026-11-22T07:10:16.601Z"
     },
     {
+      "name": "newindianexpress.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-03T15:13:08.677Z",
+      "disabledAt": null
+    },
+    {
       "name": "news18.com",
       "provider": "feed",
       "status": "disabled",
@@ -144,16 +154,6 @@
       "disabledAt": "2026-11-29T07:46:12.986Z"
     },
     {
-      "name": "newsx.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 10,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
-      "disabledAt": null
-    },
-    {
       "name": "scanx.trade",
       "provider": "feed",
       "status": "disabled",
@@ -162,16 +162,6 @@
       "lastError": "HTTP 403 for https://scanx.trade/",
       "lastSuccessAt": null,
       "disabledAt": "2026-11-28T20:26:32.321Z"
-    },
-    {
-      "name": "thehindu.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 20,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
-      "disabledAt": null
     },
     {
       "name": "thehitavada.com",
@@ -260,7 +250,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
+      "lastSuccessAt": "2026-12-03T15:13:08.677Z",
       "disabledAt": null
     },
     {
@@ -270,7 +260,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
+      "lastSuccessAt": "2026-12-03T15:13:08.677Z",
       "disabledAt": null
     },
     {
@@ -280,7 +270,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
+      "lastSuccessAt": "2026-12-03T15:13:08.677Z",
       "disabledAt": null
     },
     {
@@ -290,7 +280,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
+      "lastSuccessAt": "2026-12-03T15:13:08.677Z",
       "disabledAt": null
     },
     {
@@ -300,7 +290,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
+      "lastSuccessAt": "2026-12-03T15:13:08.677Z",
       "disabledAt": null
     },
     {
@@ -310,14 +300,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-02T21:47:44.505Z",
+      "lastSuccessAt": "2026-12-03T15:13:08.677Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "briefing skipped for \"Discovery Loop Raises $1.2B in Seed Fund\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Dan Sundheim's hedge fund D1 defies AI s\": This operation was aborted",
-    "briefing skipped for \"REUTERS NEXT-Bayer CEO Anderson says AI \": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "feed:indiatoday.in: no usable feed found",
+    "feed:livemint.com: no usable feed found",
+    "briefing skipped for \"Karnataka AI University 2026: State appr\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Revefi Delivers Enterprise-Grade AI FinO\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Mahindra University ties up with Octave \": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
