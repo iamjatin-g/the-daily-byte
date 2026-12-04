@@ -1,15 +1,15 @@
 {
-  "runAt": "2026-12-04T01:16:49.640Z",
+  "runAt": "2026-12-04T21:04:41.504Z",
   "outcome": "success",
   "totals": {
-    "fetched": 171,
-    "afterFilter": 92,
-    "clusters": 85,
+    "fetched": 210,
+    "afterFilter": 126,
+    "clusters": 119,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "count": 3
   },
   "sources": [
@@ -40,7 +40,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-04T01:16:49.640Z",
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
       "disabledAt": null
     },
     {
@@ -52,16 +52,6 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-01T02:51:47.917Z"
-    },
-    {
-      "name": "firstpost.com",
-      "provider": "feed",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 1,
-      "lastError": "HTTP 403 for https://firstpost.com/",
-      "lastSuccessAt": null,
-      "disabledAt": null
     },
     {
       "name": "hindustantimes.com",
@@ -137,10 +127,10 @@
       "name": "newindianexpress.com",
       "provider": "feed",
       "status": "ok",
-      "articlesFetched": 1,
+      "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-04T01:16:49.640Z",
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
       "disabledAt": null
     },
     {
@@ -172,6 +162,16 @@
       "lastError": "HTTP 403 for https://scanx.trade/",
       "lastSuccessAt": null,
       "disabledAt": "2026-11-28T20:26:32.321Z"
+    },
+    {
+      "name": "thehindubusinessline.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
+      "disabledAt": null
     },
     {
       "name": "thehitavada.com",
@@ -260,7 +260,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-04T01:16:49.640Z",
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
       "disabledAt": null
     },
     {
@@ -270,7 +270,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-04T01:16:49.640Z",
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
       "disabledAt": null
     },
     {
@@ -280,7 +280,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-04T01:16:49.640Z",
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
       "disabledAt": null
     },
     {
@@ -290,7 +290,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-04T01:16:49.640Z",
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
       "disabledAt": null
     },
     {
@@ -300,7 +300,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-04T01:16:49.640Z",
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
       "disabledAt": null
     },
     {
@@ -310,15 +310,14 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-04T01:16:49.640Z",
+      "lastSuccessAt": "2026-12-04T21:04:41.504Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:firstpost.com: HTTP 403 for https://firstpost.com/",
-    "briefing skipped for \"Anthropic plans to set up AI lab in Indi\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"NSA and Big Tech sound alarm over AI thr\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Drawing the line between AI that support\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Combining LLM Agents and Edge AI on Rasp\": This operation was aborted",
+    "briefing skipped for \"AI reshapes holiday planning as 69% of t\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"US STOCKS-Wall Street records sharp drop\": This operation was aborted",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
