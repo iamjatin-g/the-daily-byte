@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-08T02:25:53.628Z",
+  "runAt": "2026-12-08T11:04:08.245Z",
   "outcome": "success",
   "totals": {
     "fetched": 190,
-    "afterFilter": 107,
-    "clusters": 99,
+    "afterFilter": 202,
+    "clusters": 146,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-08",
-    "count": 3
+    "count": 6
   },
   "sources": [
     {
@@ -38,10 +38,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 9,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-01T02:51:47.917Z"
+      "disabledAt": "2026-12-08T11:04:08.245Z"
     },
     {
       "name": "hindustantimes.com",
@@ -120,7 +120,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T02:25:53.628Z",
+      "lastSuccessAt": "2026-12-08T11:04:08.245Z",
       "disabledAt": null
     },
     {
@@ -160,7 +160,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T02:25:53.628Z",
+      "lastSuccessAt": "2026-12-08T11:04:08.245Z",
       "disabledAt": null
     },
     {
@@ -250,7 +250,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T02:25:53.628Z",
+      "lastSuccessAt": "2026-12-08T11:04:08.245Z",
       "disabledAt": null
     },
     {
@@ -260,7 +260,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T02:25:53.628Z",
+      "lastSuccessAt": "2026-12-08T11:04:08.245Z",
       "disabledAt": null
     },
     {
@@ -270,7 +270,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T02:25:53.628Z",
+      "lastSuccessAt": "2026-12-08T11:04:08.245Z",
       "disabledAt": null
     },
     {
@@ -280,7 +280,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T02:25:53.628Z",
+      "lastSuccessAt": "2026-12-08T11:04:08.245Z",
       "disabledAt": null
     },
     {
@@ -290,7 +290,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T02:25:53.628Z",
+      "lastSuccessAt": "2026-12-08T11:04:08.245Z",
       "disabledAt": null
     },
     {
@@ -300,15 +300,15 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T02:25:53.628Z",
+      "lastSuccessAt": "2026-12-08T11:04:08.245Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:scanx.trade: HTTP 403 for https://scanx.trade/",
-    "briefing skipped for \"Fujitsu unveils PHOTON architecture, pro\": This operation was aborted",
-    "briefing skipped for \"The Role Of Linear Algebra In Modern Art\": This operation was aborted",
-    "briefing skipped for \"How AI is changing the search for cancer\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "feed:economictimes.indiatimes.com: no usable feed found",
+    "briefing skipped for \"TAM Media Research and Sensori.AI sign M\": This operation was aborted",
+    "briefing skipped for \"AISI says research points to AI’s growin\": This operation was aborted",
+    "briefing skipped for \"Government Influence on AI Chatbots is a\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
