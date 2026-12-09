@@ -1,28 +1,18 @@
 {
-  "runAt": "2026-12-08T23:41:19.283Z",
+  "runAt": "2026-12-09T11:46:35.574Z",
   "outcome": "partial",
   "totals": {
-    "fetched": 190,
-    "afterFilter": 125,
-    "clusters": 124,
+    "fetched": 170,
+    "afterFilter": 244,
+    "clusters": 195,
     "linkRotDropped": 0,
-    "llmCallsUsed": 15
+    "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-09",
-    "count": 15
+    "count": 18
   },
   "sources": [
-    {
-      "name": "analyticsindiamag.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 20,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-08T23:41:19.283Z",
-      "disabledAt": null
-    },
     {
       "name": "aninews.in",
       "provider": "feed",
@@ -44,6 +34,16 @@
       "disabledAt": "2026-11-01T06:31:00.623Z"
     },
     {
+      "name": "deccanherald.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-09T11:46:35.574Z",
+      "disabledAt": null
+    },
+    {
       "name": "economictimes.indiatimes.com",
       "provider": "feed",
       "status": "disabled",
@@ -52,6 +52,16 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-08T11:04:08.245Z"
+    },
+    {
+      "name": "firstpost.com",
+      "provider": "feed",
+      "status": "failed",
+      "articlesFetched": 0,
+      "consecutiveFailures": 1,
+      "lastError": "HTTP 403 for https://firstpost.com/",
+      "lastSuccessAt": null,
+      "disabledAt": null
     },
     {
       "name": "hindustantimes.com",
@@ -154,16 +164,6 @@
       "disabledAt": "2026-12-08T02:25:53.628Z"
     },
     {
-      "name": "thehindubusinessline.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 20,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-08T23:41:19.283Z",
-      "disabledAt": null
-    },
-    {
       "name": "thehitavada.com",
       "provider": "feed",
       "status": "disabled",
@@ -198,10 +198,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-02T11:04:51.507Z"
+      "disabledAt": "2026-12-09T11:46:35.574Z"
     },
     {
       "name": "tribuneindia.com",
@@ -238,10 +238,10 @@
       "provider": "gdelt",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "lastError": "fetch failed",
       "lastSuccessAt": "2026-11-23T07:56:47.914Z",
-      "disabledAt": "2026-12-02T11:04:51.507Z"
+      "disabledAt": "2026-12-09T11:46:35.574Z"
     },
     {
       "name": "AI research",
@@ -250,7 +250,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T23:41:19.283Z",
+      "lastSuccessAt": "2026-12-09T11:46:35.574Z",
       "disabledAt": null
     },
     {
@@ -260,7 +260,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T23:41:19.283Z",
+      "lastSuccessAt": "2026-12-09T11:46:35.574Z",
       "disabledAt": null
     },
     {
@@ -270,7 +270,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T23:41:19.283Z",
+      "lastSuccessAt": "2026-12-09T11:46:35.574Z",
       "disabledAt": null
     },
     {
@@ -280,7 +280,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T23:41:19.283Z",
+      "lastSuccessAt": "2026-12-09T11:46:35.574Z",
       "disabledAt": null
     },
     {
@@ -290,7 +290,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T23:41:19.283Z",
+      "lastSuccessAt": "2026-12-09T11:46:35.574Z",
       "disabledAt": null
     },
     {
@@ -300,17 +300,17 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-08T23:41:19.283Z",
+      "lastSuccessAt": "2026-12-09T11:46:35.574Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "gdelt:AI research: fetch failed",
-    "feed:hindustantimes.com: no usable feed found",
-    "feed:newsbytesapp.com: HTTP 403 for https://newsbytesapp.com/",
-    "briefing skipped for \"Researchers identify key computational p\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Wiley reports 16 per cent research reven\": This operation was aborted",
-    "briefing skipped for \"AI Investment Research Firm Reflexivity \": LLM rate limit (HTTP 429)",
-    "briefings: rate limited, stopping for this run"
+    "gdelt:machine learning: fetch failed",
+    "feed:timesofindia.indiatimes.com: no usable feed found",
+    "feed:firstpost.com: HTTP 403 for https://firstpost.com/",
+    "briefing skipped for \"South Korea and Nvidia agree open AI-RAN\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"AI to aerospace: What early placement tr\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"FBI warns AI hacking can break in and st\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefings: 3 failures in a row, stopping for this run"
   ]
 }
