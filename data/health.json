@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-12T06:00:11.889Z",
+  "runAt": "2026-12-12T14:57:13.039Z",
   "outcome": "success",
   "totals": {
-    "fetched": 185,
-    "afterFilter": 99,
-    "clusters": 92,
+    "fetched": 190,
+    "afterFilter": 198,
+    "clusters": 138,
     "linkRotDropped": 0,
-    "llmCallsUsed": 9
+    "llmCallsUsed": 11
   },
   "llmCallsToday": {
     "date": "2026-12-12",
-    "count": 9
+    "count": 20
   },
   "sources": [
     {
@@ -38,7 +38,7 @@
       "provider": "feed",
       "status": "failed",
       "articlesFetched": 0,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": null
@@ -50,7 +50,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T06:00:11.889Z",
+      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
       "disabledAt": null
     },
     {
@@ -190,7 +190,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T06:00:11.889Z",
+      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
       "disabledAt": null
     },
     {
@@ -280,17 +280,17 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T06:00:11.889Z",
+      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "gnews",
       "status": "ok",
-      "articlesFetched": 5,
+      "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T06:00:11.889Z",
+      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
       "disabledAt": null
     },
     {
@@ -300,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T06:00:11.889Z",
+      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
       "disabledAt": null
     },
     {
@@ -310,7 +310,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T06:00:11.889Z",
+      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T06:00:11.889Z",
+      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
       "disabledAt": null
     },
     {
@@ -330,16 +330,14 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T06:00:11.889Z",
+      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:outlookbusiness.com: no usable feed found",
     "feed:cnbctv18.com: no usable feed found",
     "briefing skipped for \"Anthropic raises automated AI research r\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Elon Musk: AI Agents To Consume 1,000 Ti\": This operation was aborted",
-    "briefing skipped for \"Palisade Research: AI Safety Lab and Its\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"LLM vs SLM: 5x Cheaper Tokens and When S\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "briefing skipped for \"Open AI team meets Telangana CM Revanth;\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefings: daily cap of 20 reached, 4 stories use plain snippets"
   ]
 }
