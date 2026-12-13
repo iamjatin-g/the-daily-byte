@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-12T14:57:13.039Z",
+  "runAt": "2026-12-13T04:47:07.874Z",
   "outcome": "success",
   "totals": {
-    "fetched": 190,
-    "afterFilter": 198,
-    "clusters": 138,
+    "fetched": 185,
+    "afterFilter": 78,
+    "clusters": 76,
     "linkRotDropped": 0,
-    "llmCallsUsed": 11
+    "llmCallsUsed": 12
   },
   "llmCallsToday": {
-    "date": "2026-12-12",
-    "count": 20
+    "date": "2026-12-13",
+    "count": 12
   },
   "sources": [
     {
@@ -34,23 +34,13 @@
       "disabledAt": "2026-12-11T15:29:27.729Z"
     },
     {
-      "name": "cnbctv18.com",
-      "provider": "feed",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 2,
-      "lastError": "no usable feed found",
-      "lastSuccessAt": null,
-      "disabledAt": null
-    },
-    {
       "name": "coingape.com",
       "provider": "feed",
       "status": "ok",
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
+      "lastSuccessAt": "2026-12-13T04:47:07.874Z",
       "disabledAt": null
     },
     {
@@ -58,10 +48,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 3,
-      "lastError": "no usable feed found",
+      "consecutiveFailures": 4,
+      "lastError": "HTTP 403 for https://deccanchronicle.com/",
       "lastSuccessAt": null,
-      "disabledAt": "2026-11-01T06:31:00.623Z"
+      "disabledAt": "2026-12-13T04:47:07.874Z"
     },
     {
       "name": "economictimes.indiatimes.com",
@@ -138,10 +128,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "lastError": "HTTP 403 for https://ndtvprofit.com/",
       "lastSuccessAt": null,
-      "disabledAt": "2026-11-22T07:10:16.601Z"
+      "disabledAt": "2026-12-13T04:47:07.874Z"
     },
     {
       "name": "news18.com",
@@ -190,7 +180,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
+      "lastSuccessAt": "2026-12-13T04:47:07.874Z",
       "disabledAt": null
     },
     {
@@ -280,7 +270,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
+      "lastSuccessAt": "2026-12-13T04:47:07.874Z",
       "disabledAt": null
     },
     {
@@ -290,7 +280,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
+      "lastSuccessAt": "2026-12-13T04:47:07.874Z",
       "disabledAt": null
     },
     {
@@ -300,7 +290,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
+      "lastSuccessAt": "2026-12-13T04:47:07.874Z",
       "disabledAt": null
     },
     {
@@ -310,17 +300,17 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
+      "lastSuccessAt": "2026-12-13T04:47:07.874Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "google-news",
       "status": "ok",
-      "articlesFetched": 40,
+      "articlesFetched": 35,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
+      "lastSuccessAt": "2026-12-13T04:47:07.874Z",
       "disabledAt": null
     },
     {
@@ -330,14 +320,15 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-12T14:57:13.039Z",
+      "lastSuccessAt": "2026-12-13T04:47:07.874Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:cnbctv18.com: no usable feed found",
-    "briefing skipped for \"Anthropic raises automated AI research r\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Open AI team meets Telangana CM Revanth;\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefings: daily cap of 20 reached, 4 stories use plain snippets"
+    "feed:ndtvprofit.com: HTTP 403 for https://ndtvprofit.com/",
+    "feed:deccanchronicle.com: HTTP 403 for https://deccanchronicle.com/",
+    "briefing skipped for \"White House weighs industry-funded AI sa\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Britain's AI safety watchdog laid out it\": LLM rate limit (HTTP 429)",
+    "briefings: rate limited, stopping for this run"
   ]
 }
