@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-15T10:14:09.021Z",
+  "runAt": "2026-12-15T19:41:52.524Z",
   "outcome": "success",
   "totals": {
-    "fetched": 170,
-    "afterFilter": 122,
-    "clusters": 116,
+    "fetched": 150,
+    "afterFilter": 98,
+    "clusters": 94,
     "linkRotDropped": 0,
-    "llmCallsUsed": 3
+    "llmCallsUsed": 7
   },
   "llmCallsToday": {
-    "date": "2026-12-15",
-    "count": 3
+    "date": "2026-12-16",
+    "count": 7
   },
   "sources": [
     {
@@ -48,10 +48,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-08T11:04:08.245Z"
+      "disabledAt": "2026-12-15T19:41:52.524Z"
     },
     {
       "name": "hindustantimes.com",
@@ -164,16 +164,6 @@
       "disabledAt": "2026-12-15T10:14:09.021Z"
     },
     {
-      "name": "thehindu.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 20,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-15T10:14:09.021Z",
-      "disabledAt": null
-    },
-    {
       "name": "thehitavada.com",
       "provider": "feed",
       "status": "disabled",
@@ -260,7 +250,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-15T10:14:09.021Z",
+      "lastSuccessAt": "2026-12-15T19:41:52.524Z",
       "disabledAt": null
     },
     {
@@ -270,7 +260,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-15T10:14:09.021Z",
+      "lastSuccessAt": "2026-12-15T19:41:52.524Z",
       "disabledAt": null
     },
     {
@@ -280,7 +270,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-15T10:14:09.021Z",
+      "lastSuccessAt": "2026-12-15T19:41:52.524Z",
       "disabledAt": null
     },
     {
@@ -290,7 +280,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-15T10:14:09.021Z",
+      "lastSuccessAt": "2026-12-15T19:41:52.524Z",
       "disabledAt": null
     },
     {
@@ -300,7 +290,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-15T10:14:09.021Z",
+      "lastSuccessAt": "2026-12-15T19:41:52.524Z",
       "disabledAt": null
     },
     {
@@ -310,16 +300,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-15T10:14:09.021Z",
+      "lastSuccessAt": "2026-12-15T19:41:52.524Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:scanx.trade: HTTP 403 for https://scanx.trade/",
-    "feed:news18.com: HTTP 403 for https://news18.com/",
-    "briefing skipped for \"Nvidia's Vera Rubin, TensorRT-LLM Set RL\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"LG earns AI safety certification for ind\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"One year since AI-171 crash, pilots body\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "feed:economictimes.indiatimes.com: no usable feed found",
+    "briefing skipped for \"Kohler opens first AI research lab in In\": This operation was aborted",
+    "briefing skipped for \"BoodleBox launches shared AI workspace B\": This operation was aborted",
+    "briefing skipped for \"And the Winner Is… Whoever the LLM Has H\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"How Gemini 4 is helping scientists accel\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
