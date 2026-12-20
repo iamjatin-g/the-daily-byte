@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-20T05:25:36.587Z",
+  "runAt": "2026-12-20T17:27:25.927Z",
   "outcome": "success",
   "totals": {
-    "fetched": 170,
-    "afterFilter": 72,
-    "clusters": 61,
+    "fetched": 190,
+    "afterFilter": 173,
+    "clusters": 126,
     "linkRotDropped": 0,
-    "llmCallsUsed": 13
+    "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-20",
-    "count": 13
+    "count": 16
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
       "provider": "feed",
       "status": "failed",
       "articlesFetched": 0,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastError": "HTTP 403 for https://analyticsindiamag.com/",
       "lastSuccessAt": null,
       "disabledAt": null
@@ -60,7 +60,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-20T05:25:36.587Z",
+      "lastSuccessAt": "2026-12-20T17:27:25.927Z",
       "disabledAt": null
     },
     {
@@ -92,6 +92,16 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-16T06:03:04.748Z"
+    },
+    {
+      "name": "in.mashable.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-20T17:27:25.927Z",
+      "disabledAt": null
     },
     {
       "name": "indianexpress.com",
@@ -132,16 +142,6 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-17T06:16:22.260Z"
-    },
-    {
-      "name": "moneycontrol.com",
-      "provider": "feed",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 1,
-      "lastError": "HTTP 403 for https://moneycontrol.com/",
-      "lastSuccessAt": null,
-      "disabledAt": null
     },
     {
       "name": "ndtv.com",
@@ -208,10 +208,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-11-28T20:26:32.321Z"
+      "disabledAt": "2026-12-20T17:27:25.927Z"
     },
     {
       "name": "theprint.in",
@@ -290,7 +290,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-20T05:25:36.587Z",
+      "lastSuccessAt": "2026-12-20T17:27:25.927Z",
       "disabledAt": null
     },
     {
@@ -300,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-20T05:25:36.587Z",
+      "lastSuccessAt": "2026-12-20T17:27:25.927Z",
       "disabledAt": null
     },
     {
@@ -310,7 +310,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-20T05:25:36.587Z",
+      "lastSuccessAt": "2026-12-20T17:27:25.927Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-20T05:25:36.587Z",
+      "lastSuccessAt": "2026-12-20T17:27:25.927Z",
       "disabledAt": null
     },
     {
@@ -330,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-20T05:25:36.587Z",
+      "lastSuccessAt": "2026-12-20T17:27:25.927Z",
       "disabledAt": null
     },
     {
@@ -340,18 +340,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-20T05:25:36.587Z",
+      "lastSuccessAt": "2026-12-20T17:27:25.927Z",
       "disabledAt": null
     }
   ],
   "errors": [
     "feed:analyticsindiamag.com: HTTP 403 for https://analyticsindiamag.com/",
-    "feed:moneycontrol.com: HTTP 403 for https://moneycontrol.com/",
-    "briefing skipped for \"Anthropic’s next Opus will block LLM pre\": This operation was aborted",
-    "briefing skipped for \"'AI Chernobyl': Why Indian researcher Ne\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Anthropic Blocks Claude Pre-Training Res\": This operation was aborted",
-    "briefing skipped for \"Who is Indian-American Goldman Sachs exe\": This operation was aborted",
-    "briefing skipped for \"Is Anthropic restricting AI research for\": This operation was aborted",
-    "briefings: rate limited, stopping for this run"
+    "feed:thehitavada.com: no usable feed found",
+    "briefing skipped for \"Google DeepMind researcher Neel Nanda qu\": This operation was aborted",
+    "briefing skipped for \"Anthropic to Block Pretraining Research \": This operation was aborted",
+    "briefing skipped for \"OpenAI: Researchers Miss Codex Research \": This operation was aborted",
+    "briefings: 3 failures in a row, stopping for this run"
   ]
 }
