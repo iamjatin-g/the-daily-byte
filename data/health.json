@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-21T21:13:00.439Z",
+  "runAt": "2026-12-22T06:53:12.230Z",
   "outcome": "success",
   "totals": {
-    "fetched": 170,
-    "afterFilter": 114,
-    "clusters": 106,
+    "fetched": 155,
+    "afterFilter": 219,
+    "clusters": 149,
     "linkRotDropped": 0,
-    "llmCallsUsed": 14
+    "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-22",
-    "count": 14
+    "count": 17
   },
   "sources": [
     {
@@ -54,16 +54,6 @@
       "disabledAt": "2026-12-21T05:58:15.559Z"
     },
     {
-      "name": "devdiscourse.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 20,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-21T21:13:00.439Z",
-      "disabledAt": null
-    },
-    {
       "name": "economictimes.indiatimes.com",
       "provider": "feed",
       "status": "disabled",
@@ -74,12 +64,12 @@
       "disabledAt": "2026-12-15T19:41:52.524Z"
     },
     {
-      "name": "financialexpress.com",
+      "name": "firstpost.com",
       "provider": "feed",
       "status": "failed",
       "articlesFetched": 0,
       "consecutiveFailures": 1,
-      "lastError": "HTTP 403 for https://financialexpress.com/",
+      "lastError": "HTTP 403 for https://firstpost.com/",
       "lastSuccessAt": null,
       "disabledAt": null
     },
@@ -102,6 +92,16 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-16T06:03:04.748Z"
+    },
+    {
+      "name": "hospimedica.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 5,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-22T06:53:12.230Z",
+      "disabledAt": null
     },
     {
       "name": "indianexpress.com",
@@ -128,10 +128,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-14T03:55:00.306Z"
+      "disabledAt": "2026-12-22T06:53:12.230Z"
     },
     {
       "name": "lokmattimes.com",
@@ -290,7 +290,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-21T21:13:00.439Z",
+      "lastSuccessAt": "2026-12-22T06:53:12.230Z",
       "disabledAt": null
     },
     {
@@ -300,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-21T21:13:00.439Z",
+      "lastSuccessAt": "2026-12-22T06:53:12.230Z",
       "disabledAt": null
     },
     {
@@ -310,7 +310,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-21T21:13:00.439Z",
+      "lastSuccessAt": "2026-12-22T06:53:12.230Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-21T21:13:00.439Z",
+      "lastSuccessAt": "2026-12-22T06:53:12.230Z",
       "disabledAt": null
     },
     {
@@ -330,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-21T21:13:00.439Z",
+      "lastSuccessAt": "2026-12-22T06:53:12.230Z",
       "disabledAt": null
     },
     {
@@ -340,16 +340,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-21T21:13:00.439Z",
+      "lastSuccessAt": "2026-12-22T06:53:12.230Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:financialexpress.com: HTTP 403 for https://financialexpress.com/",
-    "briefing skipped for \"Claude Opus 5.6 and Sonnet 5.6 Launch Wi\": output copies wording from a source",
-    "briefing skipped for \"Anthropic's AI research restrictions spa\": This operation was aborted",
-    "briefing skipped for \"Israel's Sheba Medical Center announces \": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"upGrad invests Rs 38 crore in Lymph Labs\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "feed:livemint.com: no usable feed found",
+    "feed:firstpost.com: HTTP 403 for https://firstpost.com/",
+    "briefing skipped for \"Anthropic Releases Opus 5.6 and Sonnet 5\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Is AI changing how you’re thinking about\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Harvard AI research fellowship 2027-28: \": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
