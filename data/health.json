@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-22T19:32:22.807Z",
-  "outcome": "success",
+  "runAt": "2026-12-23T06:20:35.323Z",
+  "outcome": "partial",
   "totals": {
-    "fetched": 175,
-    "afterFilter": 107,
-    "clusters": 98,
+    "fetched": 169,
+    "afterFilter": 225,
+    "clusters": 158,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-23",
-    "count": 3
+    "count": 6
   },
   "sources": [
     {
@@ -54,16 +54,6 @@
       "disabledAt": "2026-12-21T05:58:15.559Z"
     },
     {
-      "name": "devdiscourse.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 20,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-22T19:32:22.807Z",
-      "disabledAt": null
-    },
-    {
       "name": "economictimes.indiatimes.com",
       "provider": "feed",
       "status": "disabled",
@@ -72,16 +62,6 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-15T19:41:52.524Z"
-    },
-    {
-      "name": "firstpost.com",
-      "provider": "feed",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 2,
-      "lastError": "HTTP 403 for https://firstpost.com/",
-      "lastSuccessAt": null,
-      "disabledAt": null
     },
     {
       "name": "freepressjournal.in",
@@ -102,16 +82,6 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-16T06:03:04.748Z"
-    },
-    {
-      "name": "hospimedica.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 5,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-22T19:32:22.807Z",
-      "disabledAt": null
     },
     {
       "name": "indianexpress.com",
@@ -198,20 +168,30 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-12T06:00:11.889Z"
+      "disabledAt": "2026-12-23T06:20:35.323Z"
     },
     {
       "name": "scanx.trade",
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "lastError": "HTTP 403 for https://scanx.trade/",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-15T10:14:09.021Z"
+      "disabledAt": "2026-12-23T06:20:35.323Z"
+    },
+    {
+      "name": "thehindu.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-23T06:20:35.323Z",
+      "disabledAt": null
     },
     {
       "name": "thehitavada.com",
@@ -268,10 +248,10 @@
       "provider": "gdelt",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "lastError": "fetch failed",
       "lastSuccessAt": "2026-11-29T20:46:58.152Z",
-      "disabledAt": "2026-12-16T06:03:04.748Z"
+      "disabledAt": "2026-12-23T06:20:35.323Z"
     },
     {
       "name": "LLMs",
@@ -300,17 +280,17 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-22T19:32:22.807Z",
+      "lastSuccessAt": "2026-12-23T06:20:35.323Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "gnews",
       "status": "ok",
-      "articlesFetched": 10,
+      "articlesFetched": 9,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-22T19:32:22.807Z",
+      "lastSuccessAt": "2026-12-23T06:20:35.323Z",
       "disabledAt": null
     },
     {
@@ -320,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-22T19:32:22.807Z",
+      "lastSuccessAt": "2026-12-23T06:20:35.323Z",
       "disabledAt": null
     },
     {
@@ -330,7 +310,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-22T19:32:22.807Z",
+      "lastSuccessAt": "2026-12-23T06:20:35.323Z",
       "disabledAt": null
     },
     {
@@ -340,7 +320,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-22T19:32:22.807Z",
+      "lastSuccessAt": "2026-12-23T06:20:35.323Z",
       "disabledAt": null
     },
     {
@@ -350,16 +330,17 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-22T19:32:22.807Z",
+      "lastSuccessAt": "2026-12-23T06:20:35.323Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:news18.com: HTTP 403 for https://news18.com/",
-    "feed:firstpost.com: HTTP 403 for https://firstpost.com/",
-    "briefing skipped for \"Mistral Discovery Launches as Open AI Sc\": This operation was aborted",
-    "briefing skipped for \"Google Details Embedding-Free Topic Disc\": This operation was aborted",
-    "briefing skipped for \"When 2 cores are faster than 4: LLM deco\": This operation was aborted",
+    "gdelt:AI research: fetch failed",
+    "feed:scanx.trade: HTTP 403 for https://scanx.trade/",
+    "feed:outlookbusiness.com: no usable feed found",
+    "briefing skipped for \"France's Mistral AI launches scientific \": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Anthropic AI agents hid evidence, lied a\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Anthropic's AI safety controls may fail \": This operation was aborted",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
