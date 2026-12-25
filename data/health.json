@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-25T06:37:24.715Z",
-  "outcome": "success",
+  "runAt": "2026-12-25T18:54:46.208Z",
+  "outcome": "partial",
   "totals": {
-    "fetched": 168,
-    "afterFilter": 187,
-    "clusters": 137,
+    "fetched": 167,
+    "afterFilter": 78,
+    "clusters": 70,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
-    "date": "2026-12-25",
-    "count": 6
+    "date": "2026-12-26",
+    "count": 3
   },
   "sources": [
     {
@@ -34,16 +34,6 @@
       "disabledAt": "2026-12-02T11:04:51.507Z"
     },
     {
-      "name": "arabnews.com",
-      "provider": "feed",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 1,
-      "lastError": "HTTP 403 for https://arabnews.com/",
-      "lastSuccessAt": null,
-      "disabledAt": null
-    },
-    {
       "name": "business-standard.com",
       "provider": "feed",
       "status": "disabled",
@@ -58,7 +48,7 @@
       "provider": "feed",
       "status": "failed",
       "articlesFetched": 0,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": null
@@ -80,7 +70,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T06:37:24.715Z",
+      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
       "disabledAt": null
     },
     {
@@ -96,12 +86,12 @@
     {
       "name": "firstpost.com",
       "provider": "feed",
-      "status": "failed",
+      "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "lastError": "HTTP 403 for https://firstpost.com/",
       "lastSuccessAt": null,
-      "disabledAt": null
+      "disabledAt": "2026-12-25T18:54:46.208Z"
     },
     {
       "name": "freepressjournal.in",
@@ -138,10 +128,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-16T21:18:29.049Z"
+      "disabledAt": "2026-12-25T18:54:46.208Z"
     },
     {
       "name": "livemint.com",
@@ -296,10 +286,10 @@
     {
       "name": "machine learning",
       "provider": "gdelt",
-      "status": "ok",
-      "articlesFetched": 1,
-      "consecutiveFailures": 0,
-      "lastError": null,
+      "status": "failed",
+      "articlesFetched": 0,
+      "consecutiveFailures": 1,
+      "lastError": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
       "lastSuccessAt": "2026-12-25T06:37:24.715Z",
       "disabledAt": null
     },
@@ -310,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T06:37:24.715Z",
+      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
       "disabledAt": null
     },
     {
@@ -320,7 +310,7 @@
       "articlesFetched": 7,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T06:37:24.715Z",
+      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
       "disabledAt": null
     },
     {
@@ -330,7 +320,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T06:37:24.715Z",
+      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
       "disabledAt": null
     },
     {
@@ -340,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T06:37:24.715Z",
+      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
       "disabledAt": null
     },
     {
@@ -350,7 +340,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T06:37:24.715Z",
+      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
       "disabledAt": null
     },
     {
@@ -360,17 +350,18 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T06:37:24.715Z",
+      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
       "disabledAt": null
     }
   ],
   "errors": [
+    "gdelt:machine learning: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
     "feed:firstpost.com: HTTP 403 for https://firstpost.com/",
-    "feed:arabnews.com: HTTP 403 for https://arabnews.com/",
+    "feed:indiatoday.in: no usable feed found",
     "feed:cnbctv18.com: no usable feed found",
-    "briefing skipped for \"IIT Ropar, Stratinfinity Partner to Link\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"AI chatbots quickly abandon safe medical\": This operation was aborted",
-    "briefing skipped for \"South Korea says suspected AI hack expos\": This operation was aborted",
+    "briefing skipped for \"What Tech Billionaires Say About The Fut\": This operation was aborted",
+    "briefing skipped for \"LLMs vs. SLMs: How to Train AI Models Wi\": This operation was aborted",
+    "briefing skipped for \"Stanford Researcher Says Claude Opus Sil\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
