@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-25T18:54:46.208Z",
+  "runAt": "2026-12-26T06:21:01.472Z",
   "outcome": "partial",
   "totals": {
-    "fetched": 167,
-    "afterFilter": 78,
-    "clusters": 70,
+    "fetched": 187,
+    "afterFilter": 151,
+    "clusters": 108,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-26",
-    "count": 3
+    "count": 6
   },
   "sources": [
     {
@@ -38,20 +38,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "lastError": "HTTP 403 for https://business-standard.com/",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-11T15:29:27.729Z"
-    },
-    {
-      "name": "cnbctv18.com",
-      "provider": "feed",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 2,
-      "lastError": "no usable feed found",
-      "lastSuccessAt": null,
-      "disabledAt": null
+      "disabledAt": "2026-12-26T06:21:01.472Z"
     },
     {
       "name": "deccanchronicle.com",
@@ -64,13 +54,23 @@
       "disabledAt": "2026-12-21T05:58:15.559Z"
     },
     {
+      "name": "deccanherald.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "disabledAt": null
+    },
+    {
       "name": "devdiscourse.com",
       "provider": "feed",
       "status": "ok",
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
+      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
       "disabledAt": null
     },
     {
@@ -288,7 +288,7 @@
       "provider": "gdelt",
       "status": "failed",
       "articlesFetched": 0,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastError": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
       "lastSuccessAt": "2026-12-25T06:37:24.715Z",
       "disabledAt": null
@@ -300,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
+      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
       "disabledAt": null
     },
     {
@@ -310,7 +310,7 @@
       "articlesFetched": 7,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
+      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
+      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
       "disabledAt": null
     },
     {
@@ -330,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
+      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
       "disabledAt": null
     },
     {
@@ -340,7 +340,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
+      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
       "disabledAt": null
     },
     {
@@ -350,18 +350,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T18:54:46.208Z",
+      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
       "disabledAt": null
     }
   ],
   "errors": [
     "gdelt:machine learning: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
-    "feed:firstpost.com: HTTP 403 for https://firstpost.com/",
-    "feed:indiatoday.in: no usable feed found",
-    "feed:cnbctv18.com: no usable feed found",
-    "briefing skipped for \"What Tech Billionaires Say About The Fut\": This operation was aborted",
-    "briefing skipped for \"LLMs vs. SLMs: How to Train AI Models Wi\": This operation was aborted",
-    "briefing skipped for \"Stanford Researcher Says Claude Opus Sil\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "feed:business-standard.com: HTTP 403 for https://business-standard.com/",
+    "briefing skipped for \"In Memoriam: We lost a world without rog\": This operation was aborted",
+    "briefing skipped for \"South Korea May Pay Citizens to Learn AI\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"How Anugwolu and Okeke are using AI to d\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
