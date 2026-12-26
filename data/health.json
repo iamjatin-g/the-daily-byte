@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-26T06:21:01.472Z",
-  "outcome": "partial",
+  "runAt": "2026-12-26T17:47:30.365Z",
+  "outcome": "success",
   "totals": {
     "fetched": 187,
-    "afterFilter": 151,
-    "clusters": 108,
+    "afterFilter": 204,
+    "clusters": 165,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-26",
-    "count": 6
+    "count": 9
   },
   "sources": [
     {
@@ -60,7 +60,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     },
     {
@@ -70,7 +70,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     },
     {
@@ -286,11 +286,11 @@
     {
       "name": "machine learning",
       "provider": "gdelt",
-      "status": "failed",
+      "status": "ok",
       "articlesFetched": 0,
-      "consecutiveFailures": 2,
-      "lastError": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
-      "lastSuccessAt": "2026-12-25T06:37:24.715Z",
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     },
     {
@@ -300,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     },
     {
@@ -310,7 +310,7 @@
       "articlesFetched": 7,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     },
     {
@@ -330,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     },
     {
@@ -340,7 +340,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     },
     {
@@ -350,16 +350,14 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T06:21:01.472Z",
+      "lastSuccessAt": "2026-12-26T17:47:30.365Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "gdelt:machine learning: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
-    "feed:business-standard.com: HTTP 403 for https://business-standard.com/",
-    "briefing skipped for \"In Memoriam: We lost a world without rog\": This operation was aborted",
-    "briefing skipped for \"South Korea May Pay Citizens to Learn AI\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"How Anugwolu and Okeke are using AI to d\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"AI Q&A Part 1: Artificial intelligence h\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Nova maintainer rejects free GeForce GPU\": This operation was aborted",
+    "briefing skipped for \"Study finds 128,000 AI-made fake citatio\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
