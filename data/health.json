@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-27T18:10:30.958Z",
+  "runAt": "2026-12-28T07:05:52.370Z",
   "outcome": "partial",
   "totals": {
-    "fetched": 187,
-    "afterFilter": 157,
-    "clusters": 132,
+    "fetched": 172,
+    "afterFilter": 65,
+    "clusters": 62,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
-    "date": "2026-12-27",
-    "count": 6
+    "date": "2026-12-28",
+    "count": 3
   },
   "sources": [
     {
@@ -60,7 +60,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-27T18:10:30.958Z",
+      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
       "disabledAt": null
     },
     {
@@ -210,7 +210,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-27T18:10:30.958Z",
+      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
       "disabledAt": null
     },
     {
@@ -278,20 +278,20 @@
       "provider": "gdelt",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 11,
-      "lastError": "GDELT returned non-JSON: The specified phrase is too short.\n",
+      "consecutiveFailures": 12,
+      "lastError": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22LLMs%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-21T05:58:15.559Z"
+      "disabledAt": "2026-12-28T07:05:52.370Z"
     },
     {
       "name": "machine learning",
       "provider": "gdelt",
-      "status": "failed",
+      "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 2,
-      "lastError": "fetch failed",
+      "consecutiveFailures": 3,
+      "lastError": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
       "lastSuccessAt": "2026-12-26T17:47:30.365Z",
-      "disabledAt": null
+      "disabledAt": "2026-12-28T07:05:52.370Z"
     },
     {
       "name": "AI research",
@@ -300,17 +300,17 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-27T18:10:30.958Z",
+      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "gnews",
       "status": "ok",
-      "articlesFetched": 7,
+      "articlesFetched": 6,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-27T18:10:30.958Z",
+      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-27T18:10:30.958Z",
+      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
       "disabledAt": null
     },
     {
@@ -330,17 +330,17 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-27T18:10:30.958Z",
+      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "google-news",
       "status": "ok",
-      "articlesFetched": 40,
+      "articlesFetched": 26,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-27T18:10:30.958Z",
+      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
       "disabledAt": null
     },
     {
@@ -350,16 +350,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-27T18:10:30.958Z",
+      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "gdelt:machine learning: fetch failed",
-    "feed:indianexpress.com: HTTP 403 for https://indianexpress.com/",
-    "briefing skipped for \"'Godfather of AI' warns of 'bleak future\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"PlayStation’s new privacy policy lets So\": This operation was aborted",
-    "briefing skipped for \"Pope Leo’s encyclical key catalyst, guid\": This operation was aborted",
+    "gdelt:LLMs: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22LLMs%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
+    "gdelt:machine learning: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
+    "briefing skipped for \"China's draft ‌AI ‌law submitted ​to cou\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Anthropic Releases 222 Crypto Research N\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"NVIDIA garak LLM Scanner: Install, Probe\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
