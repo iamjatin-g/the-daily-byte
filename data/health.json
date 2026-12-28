@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-28T07:05:52.370Z",
-  "outcome": "partial",
+  "runAt": "2026-12-28T22:50:40.269Z",
+  "outcome": "success",
   "totals": {
-    "fetched": 172,
-    "afterFilter": 65,
-    "clusters": 62,
+    "fetched": 166,
+    "afterFilter": 123,
+    "clusters": 112,
     "linkRotDropped": 0,
-    "llmCallsUsed": 3
+    "llmCallsUsed": 15
   },
   "llmCallsToday": {
-    "date": "2026-12-28",
-    "count": 3
+    "date": "2026-12-29",
+    "count": 15
   },
   "sources": [
     {
@@ -60,7 +60,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
+      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
       "disabledAt": null
     },
     {
@@ -138,10 +138,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-17T06:16:22.260Z"
+      "disabledAt": "2026-12-28T22:50:40.269Z"
     },
     {
       "name": "ndtv.com",
@@ -204,16 +204,6 @@
       "disabledAt": "2026-12-23T06:20:35.323Z"
     },
     {
-      "name": "thehindu.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 20,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
-      "disabledAt": null
-    },
-    {
       "name": "thehitavada.com",
       "provider": "feed",
       "status": "disabled",
@@ -248,10 +238,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-17T06:16:22.260Z"
+      "disabledAt": "2026-12-28T22:50:40.269Z"
     },
     {
       "name": "tribuneindia.com",
@@ -262,6 +252,16 @@
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-24T19:04:13.947Z"
+    },
+    {
+      "name": "zeenews.india.com",
+      "provider": "feed",
+      "status": "failed",
+      "articlesFetched": 0,
+      "consecutiveFailures": 1,
+      "lastError": "robots.txt disallows or is unreadable",
+      "lastSuccessAt": null,
+      "disabledAt": null
     },
     {
       "name": "AI research",
@@ -300,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
+      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
       "disabledAt": null
     },
     {
@@ -310,7 +310,7 @@
       "articlesFetched": 6,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
+      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
+      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
       "disabledAt": null
     },
     {
@@ -330,17 +330,17 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
+      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "google-news",
       "status": "ok",
-      "articlesFetched": 26,
+      "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
+      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
       "disabledAt": null
     },
     {
@@ -350,16 +350,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T07:05:52.370Z",
+      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "gdelt:LLMs: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22LLMs%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
-    "gdelt:machine learning: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22machine%20learning%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
-    "briefing skipped for \"China's draft ‌AI ‌law submitted ​to cou\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Anthropic Releases 222 Crypto Research N\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"NVIDIA garak LLM Scanner: Install, Probe\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefings: 3 failures in a row, stopping for this run"
+    "feed:zeenews.india.com: robots.txt disallows or is unreadable",
+    "feed:lokmattimes.com: no usable feed found",
+    "feed:timesofindia.indiatimes.com: no usable feed found",
+    "briefing skipped for \"AI is so eager to please that chatbots w\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"seoClarity Upgrades Content Fusion as AI\": This operation was aborted",
+    "briefing skipped for \"France's Mistral AI startup gets hit by \": This operation was aborted"
   ]
 }
