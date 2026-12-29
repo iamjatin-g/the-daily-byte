@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-29T07:29:46.038Z",
+  "runAt": "2026-12-29T20:16:25.990Z",
   "outcome": "success",
   "totals": {
     "fetched": 166,
-    "afterFilter": 235,
-    "clusters": 161,
+    "afterFilter": 104,
+    "clusters": 98,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
-    "date": "2026-12-29",
-    "count": 18
+    "date": "2026-12-30",
+    "count": 3
   },
   "sources": [
     {
@@ -60,7 +60,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
+      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
       "disabledAt": null
     },
     {
@@ -254,16 +254,6 @@
       "disabledAt": "2026-12-24T19:04:13.947Z"
     },
     {
-      "name": "zeenews.india.com",
-      "provider": "feed",
-      "status": "failed",
-      "articlesFetched": 0,
-      "consecutiveFailures": 2,
-      "lastError": "robots.txt disallows or is unreadable",
-      "lastSuccessAt": null,
-      "disabledAt": null
-    },
-    {
       "name": "AI research",
       "provider": "gdelt",
       "status": "disabled",
@@ -300,7 +290,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
+      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
       "disabledAt": null
     },
     {
@@ -310,7 +300,7 @@
       "articlesFetched": 6,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
+      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
       "disabledAt": null
     },
     {
@@ -320,7 +310,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
+      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
       "disabledAt": null
     },
     {
@@ -330,7 +320,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
+      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
       "disabledAt": null
     },
     {
@@ -340,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
+      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
       "disabledAt": null
     },
     {
@@ -350,16 +340,14 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
+      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:zeenews.india.com: robots.txt disallows or is unreadable",
-    "feed:livemint.com: no usable feed found",
-    "briefing skipped for \"AI has uncovered 'avalanche' of potentia\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Meet Sarah Bradley, who became a Nasdaq \": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Aztec Fluids & Machinery Strengthens Dig\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"CodeWM-RL Trains Small LLMs to Write Exe\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"DOCS Deepens AI Partnership to Add Medic\": This operation was aborted",
+    "briefing skipped for \"Hosts of Korea’s State AI Chips Were All\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
