@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-28T22:50:40.269Z",
+  "runAt": "2026-12-29T07:29:46.038Z",
   "outcome": "success",
   "totals": {
     "fetched": 166,
-    "afterFilter": 123,
-    "clusters": 112,
+    "afterFilter": 235,
+    "clusters": 161,
     "linkRotDropped": 0,
-    "llmCallsUsed": 15
+    "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-29",
-    "count": 15
+    "count": 18
   },
   "sources": [
     {
@@ -60,7 +60,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
+      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
       "disabledAt": null
     },
     {
@@ -128,10 +128,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-22T06:53:12.230Z"
+      "disabledAt": "2026-12-29T07:29:46.038Z"
     },
     {
       "name": "lokmattimes.com",
@@ -258,7 +258,7 @@
       "provider": "feed",
       "status": "failed",
       "articlesFetched": 0,
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastError": "robots.txt disallows or is unreadable",
       "lastSuccessAt": null,
       "disabledAt": null
@@ -300,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
+      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
       "disabledAt": null
     },
     {
@@ -310,7 +310,7 @@
       "articlesFetched": 6,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
+      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
+      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
       "disabledAt": null
     },
     {
@@ -330,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
+      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
       "disabledAt": null
     },
     {
@@ -340,7 +340,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
+      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
       "disabledAt": null
     },
     {
@@ -350,16 +350,16 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-28T22:50:40.269Z",
+      "lastSuccessAt": "2026-12-29T07:29:46.038Z",
       "disabledAt": null
     }
   ],
   "errors": [
     "feed:zeenews.india.com: robots.txt disallows or is unreadable",
-    "feed:lokmattimes.com: no usable feed found",
-    "feed:timesofindia.indiatimes.com: no usable feed found",
-    "briefing skipped for \"AI is so eager to please that chatbots w\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"seoClarity Upgrades Content Fusion as AI\": This operation was aborted",
-    "briefing skipped for \"France's Mistral AI startup gets hit by \": This operation was aborted"
+    "feed:livemint.com: no usable feed found",
+    "briefing skipped for \"AI has uncovered 'avalanche' of potentia\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Meet Sarah Bradley, who became a Nasdaq \": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Aztec Fluids & Machinery Strengthens Dig\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefings: 3 failures in a row, stopping for this run"
   ]
 }
