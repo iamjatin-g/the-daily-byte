@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-29T20:16:25.990Z",
+  "runAt": "2026-12-30T06:56:08.658Z",
   "outcome": "success",
   "totals": {
-    "fetched": 166,
-    "afterFilter": 104,
-    "clusters": 98,
+    "fetched": 256,
+    "afterFilter": 262,
+    "clusters": 175,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
     "date": "2026-12-30",
-    "count": 3
+    "count": 6
   },
   "sources": [
     {
@@ -60,7 +60,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
       "disabledAt": null
     },
     {
@@ -188,10 +188,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-23T06:20:35.323Z"
+      "disabledAt": "2026-12-30T06:56:08.658Z"
     },
     {
       "name": "scanx.trade",
@@ -202,6 +202,26 @@
       "lastError": "HTTP 403 for https://scanx.trade/",
       "lastSuccessAt": null,
       "disabledAt": "2026-12-23T06:20:35.323Z"
+    },
+    {
+      "name": "thecherrycreeknews.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "disabledAt": null
+    },
+    {
+      "name": "thehindubusinessline.com",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "disabledAt": null
     },
     {
       "name": "thehitavada.com",
@@ -256,12 +276,12 @@
     {
       "name": "AI research",
       "provider": "gdelt",
-      "status": "disabled",
-      "articlesFetched": 0,
-      "consecutiveFailures": 6,
-      "lastError": "fetch failed",
-      "lastSuccessAt": "2026-11-29T20:46:58.152Z",
-      "disabledAt": "2026-12-23T06:20:35.323Z"
+      "status": "ok",
+      "articlesFetched": 50,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "disabledAt": null
     },
     {
       "name": "LLMs",
@@ -290,7 +310,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
       "disabledAt": null
     },
     {
@@ -300,7 +320,7 @@
       "articlesFetched": 6,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
       "disabledAt": null
     },
     {
@@ -310,7 +330,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
       "disabledAt": null
     },
     {
@@ -320,7 +340,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
       "disabledAt": null
     },
     {
@@ -330,7 +350,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
       "disabledAt": null
     },
     {
@@ -340,14 +360,15 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-29T20:16:25.990Z",
+      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "briefing skipped for \"CodeWM-RL Trains Small LLMs to Write Exe\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"DOCS Deepens AI Partnership to Add Medic\": This operation was aborted",
-    "briefing skipped for \"Hosts of Korea’s State AI Chips Were All\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "feed:outlookbusiness.com: no usable feed found",
+    "briefing skipped for \"Google says hacker stole code of two Gem\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Ambitious , not delusional : Australia b\": This operation was aborted",
+    "briefing skipped for \"Ambitious , not delusional : Australia b\": This operation was aborted",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }

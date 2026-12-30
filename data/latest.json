@@ -1,76 +1,904 @@
 {
-  "generatedAt": "2026-12-29T20:16:25.990Z",
+  "generatedAt": "2026-12-30T06:56:08.658Z",
   "lead": {
-    "id": "c77a99794c34641a",
-    "headline": "CodeWM-RL Trains Small LLMs to Write Executable World Models",
+    "id": "94c7dbc0cee92017",
+    "headline": "Google says hacker stole code of two Gemini AI models in data breach",
     "category": "models",
-    "publishedAt": "2026-12-29T18:30:06.000Z",
-    "score": 0.5385,
-    "publisherCount": 2,
+    "publishedAt": "2026-12-30T05:45:00.000Z",
+    "score": 0.8809,
+    "publisherCount": 13,
     "featured": true,
     "lead": true,
     "articles": [
       {
-        "id": "9262b50c40e48cf5",
-        "headline": "CodeWM-RL Trains Small LLMs to Write Executable World Models",
-        "source": "Emergent",
-        "domain": "unknown-emergent",
+        "id": "b2799fa27ad33f81",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "bworldonline.com",
+        "domain": "bworldonline.com",
         "category": "models",
-        "publishedAt": "2026-12-29T18:30:06.000Z",
+        "publishedAt": "2026-12-30T05:45:00.000Z",
         "snippet": "",
         "imageUrl": null,
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dmI3WjhLMzVZNF92a19iWjJLck8xYUlQWG9FWGRYSFo2VnJDaUg1cHVIWGZJalZXRmZqaXVHWHRXUEJqYlZFVkYxcE1wcEFId0FnU2VlSG1mSDhpSkxXcXFrdHU4Z3ZvbzhPWnFSOGx3VlZ3UjY2eg?oc=5",
-        "provider": "google-news"
+        "url": "https://bworldonline.com/technology/2026/12/30/803979/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+        "provider": "gdelt"
       },
       {
-        "id": "b51da73ef3ff5e98",
-        "headline": "CodeWM-RL Trains 4B LLMs to Write Executable World Models, 9B Build Matches Zero-Shot DeepSeek-V3",
-        "source": "AI Weekly",
-        "domain": "unknown-ai-weekly",
+        "id": "eaf5ed1700047e7e",
+        "headline": "Google says hacker stole code of two Gemini AI models",
+        "source": "itnews.com.au",
+        "domain": "itnews.com.au",
         "category": "models",
-        "publishedAt": "2026-12-29T16:57:41.000Z",
+        "publishedAt": "2026-12-30T00:30:00.000Z",
         "snippet": "",
-        "imageUrl": null,
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXgtMDNRQ2l3LS1qU3dfb3AzMDM3VjRSSXlua3ZMbWZwbW1taWVXN1VUXzRWdFdrOG9DZnBhaXRhT2gyNFFsbzBXLTFMWS1nVVpQSUNoaFNhdGduTTVrSWxJaHVxNHZDenlwcUYyX0NZWG05UUVQR3ZRRmR0czJOSERTaTFObnhSdWhIRVVPMnJ4Nmt3Mlk5Y0lld0U2OHpzMUptRUh3T0VyZw?oc=5",
-        "provider": "google-news"
+        "imageUrl": "https://i.nextmedia.com.au/News/googleheadquarters.jpg",
+        "url": "https://itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+        "provider": "gdelt"
+      },
+      {
+        "id": "6e4c6c709bcfdc06",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "freemalaysiatoday.com",
+        "domain": "freemalaysiatoday.com",
+        "category": "models",
+        "publishedAt": "2026-12-29T23:30:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/08/e1c8acb9-google-gemini.jpg",
+        "url": "https://freemalaysiatoday.com/category/business/2026/12/30/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+        "provider": "gdelt"
+      },
+      {
+        "id": "bb91d6a80e639ffc",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "channelnewsasia.com",
+        "domain": "channelnewsasia.com",
+        "category": "models",
+        "publishedAt": "2026-12-29T23:30:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://dam.mediacorp.sg/image/upload/s--bb-rvyA6--/c_crop,h_450,w_800,x_0,y_41/c_fill,g_auto,h_338,w_600/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T221309Z_3_LYNXMPEMBS11J_RTROPTP_3_TECH-USA-GERMANY-GOOGLE.JPG?itok=hJUeGNvx",
+        "url": "https://channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
+        "provider": "gdelt"
+      },
+      {
+        "id": "de79d12951bf5062",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "bdnews24.com",
+        "domain": "bdnews24.com",
+        "category": "models",
+        "publishedAt": "2026-12-29T22:15:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://media.assettype.com/bdnews24-english/2026-08-19/v2z58b9u/bdnews24_default_social_strip.jpg",
+        "url": "https://bdnews24.com/technology/0f63k29r71",
+        "provider": "gdelt"
+      },
+      {
+        "id": "2e4a2269f9859d38",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "geo.tv",
+        "domain": "geo.tv",
+        "category": "models",
+        "publishedAt": "2026-12-29T22:00:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://www.geo.tv/assets/uploads/updates/2026-12-29/696972_111057_updates.jpg",
+        "url": "https://geo.tv/latest/696972-google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+        "provider": "gdelt"
+      },
+      {
+        "id": "871496b7ac8dfe33",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "nbcnews.com",
+        "domain": "nbcnews.com",
+        "category": "models",
+        "publishedAt": "2026-12-29T22:00:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-09/260918-gemini-ai-vsb-1955-63a238.jpg",
+        "url": "https://nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+        "provider": "gdelt"
+      },
+      {
+        "id": "751c288af2e9a17e",
+        "headline": "Google Says Hacker Stole Code of 2 Gemini AI Models in Data Breach",
+        "source": "english.aawsat.com",
+        "domain": "english.aawsat.com",
+        "category": "models",
+        "publishedAt": "2026-12-29T21:15:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929606_0.jpeg.webp?VersionId=EfnImBCwDI8eWgMZCCfBH4uvmnyXRh2h",
+        "url": "https://english.aawsat.com/technology/5358219-google-says-hacker-stole-code-2-gemini-ai-models-data-breach",
+        "provider": "gdelt"
+      },
+      {
+        "id": "e2cce12f7e9d61ff",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "lufkindailynews.com",
+        "domain": "lufkindailynews.com",
+        "category": "models",
+        "publishedAt": "2026-12-29T21:15:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/0/9f/09f6d3e9-5b25-5fe4-8ebb-fb259e36a01f/6b33cf859482d.image.jpg?crop=1763%2C926%2C0%2C125",
+        "url": "https://lufkindailynews.com/news_reuters/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/article_37104ce0-5d51-569b-811f-927a7a14f900.html",
+        "provider": "gdelt"
+      },
+      {
+        "id": "a3b02f5f6c5aed32",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "abc.net.au",
+        "domain": "abc.net.au",
+        "category": "models",
+        "publishedAt": "2026-12-29T21:15:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://live-production.wcms.abc-cdn.net.au/505218c3be944530aaddf3f2462a5fc8?impolicy=wcms_watermark_news&cropH=1687&cropW=3000&xPos=0&yPos=202&imformat=generic",
+        "url": "https://abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+        "provider": "gdelt"
+      },
+      {
+        "id": "2a848c3a872dc5b2",
+        "headline": "Google says hacker stole code of two Gemini AI models",
+        "source": "odt.co.nz",
+        "domain": "odt.co.nz",
+        "category": "models",
+        "publishedAt": "2026-12-29T20:45:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://images.odt.co.nz/view/acePublic/alias/contentid/1w3hiru6m58nekadq8t/0/gettyimages-2309960642-594x594-jpg.jpeg?f=3%3A2",
+        "url": "https://odt.co.nz/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-lvbredqi",
+        "provider": "gdelt"
+      },
+      {
+        "id": "e766cf34fb2293fd",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "rnz.co.nz",
+        "domain": "rnz.co.nz",
+        "category": "models",
+        "publishedAt": "2026-12-29T20:00:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--6NkaGc5V--/t_tohu-badge-facebook/f_auto/q_auto/4JOC8CQ_AFP__20260517__dellatorre_notitle260517_npPgE__v1__HighRes__AnthropicClaudeAiProduct_jpg",
+        "url": "https://rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+        "provider": "gdelt"
+      },
+      {
+        "id": "29aab6b89a5753d2",
+        "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "livemint.com",
+        "domain": "livemint.com",
+        "category": "models",
+        "publishedAt": "2026-12-29T19:30:00.000Z",
+        "snippet": "",
+        "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/06/600x338/company_4_1733465206851_1733465215415.png",
+        "url": "https://livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+        "provider": "gdelt"
       }
     ],
     "briefing": null
   },
   "featured": [
     {
-      "id": "c77a99794c34641a",
-      "headline": "CodeWM-RL Trains Small LLMs to Write Executable World Models",
+      "id": "94c7dbc0cee92017",
+      "headline": "Google says hacker stole code of two Gemini AI models in data breach",
       "category": "models",
-      "publishedAt": "2026-12-29T18:30:06.000Z",
-      "score": 0.5385,
-      "publisherCount": 2,
+      "publishedAt": "2026-12-30T05:45:00.000Z",
+      "score": 0.8809,
+      "publisherCount": 13,
       "featured": true,
       "lead": true,
       "articles": [
         {
-          "id": "9262b50c40e48cf5",
-          "headline": "CodeWM-RL Trains Small LLMs to Write Executable World Models",
-          "source": "Emergent",
-          "domain": "unknown-emergent",
+          "id": "b2799fa27ad33f81",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "bworldonline.com",
+          "domain": "bworldonline.com",
           "category": "models",
-          "publishedAt": "2026-12-29T18:30:06.000Z",
+          "publishedAt": "2026-12-30T05:45:00.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dmI3WjhLMzVZNF92a19iWjJLck8xYUlQWG9FWGRYSFo2VnJDaUg1cHVIWGZJalZXRmZqaXVHWHRXUEJqYlZFVkYxcE1wcEFId0FnU2VlSG1mSDhpSkxXcXFrdHU4Z3ZvbzhPWnFSOGx3VlZ3UjY2eg?oc=5",
+          "url": "https://bworldonline.com/technology/2026/12/30/803979/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "eaf5ed1700047e7e",
+          "headline": "Google says hacker stole code of two Gemini AI models",
+          "source": "itnews.com.au",
+          "domain": "itnews.com.au",
+          "category": "models",
+          "publishedAt": "2026-12-30T00:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://i.nextmedia.com.au/News/googleheadquarters.jpg",
+          "url": "https://itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+          "provider": "gdelt"
+        },
+        {
+          "id": "6e4c6c709bcfdc06",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "freemalaysiatoday.com",
+          "domain": "freemalaysiatoday.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T23:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/08/e1c8acb9-google-gemini.jpg",
+          "url": "https://freemalaysiatoday.com/category/business/2026/12/30/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "bb91d6a80e639ffc",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "channelnewsasia.com",
+          "domain": "channelnewsasia.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T23:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--bb-rvyA6--/c_crop,h_450,w_800,x_0,y_41/c_fill,g_auto,h_338,w_600/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T221309Z_3_LYNXMPEMBS11J_RTROPTP_3_TECH-USA-GERMANY-GOOGLE.JPG?itok=hJUeGNvx",
+          "url": "https://channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
+          "provider": "gdelt"
+        },
+        {
+          "id": "de79d12951bf5062",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "bdnews24.com",
+          "domain": "bdnews24.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T22:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://media.assettype.com/bdnews24-english/2026-08-19/v2z58b9u/bdnews24_default_social_strip.jpg",
+          "url": "https://bdnews24.com/technology/0f63k29r71",
+          "provider": "gdelt"
+        },
+        {
+          "id": "2e4a2269f9859d38",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "geo.tv",
+          "domain": "geo.tv",
+          "category": "models",
+          "publishedAt": "2026-12-29T22:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.geo.tv/assets/uploads/updates/2026-12-29/696972_111057_updates.jpg",
+          "url": "https://geo.tv/latest/696972-google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "871496b7ac8dfe33",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "nbcnews.com",
+          "domain": "nbcnews.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T22:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-09/260918-gemini-ai-vsb-1955-63a238.jpg",
+          "url": "https://nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+          "provider": "gdelt"
+        },
+        {
+          "id": "751c288af2e9a17e",
+          "headline": "Google Says Hacker Stole Code of 2 Gemini AI Models in Data Breach",
+          "source": "english.aawsat.com",
+          "domain": "english.aawsat.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929606_0.jpeg.webp?VersionId=EfnImBCwDI8eWgMZCCfBH4uvmnyXRh2h",
+          "url": "https://english.aawsat.com/technology/5358219-google-says-hacker-stole-code-2-gemini-ai-models-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "e2cce12f7e9d61ff",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "lufkindailynews.com",
+          "domain": "lufkindailynews.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/0/9f/09f6d3e9-5b25-5fe4-8ebb-fb259e36a01f/6b33cf859482d.image.jpg?crop=1763%2C926%2C0%2C125",
+          "url": "https://lufkindailynews.com/news_reuters/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/article_37104ce0-5d51-569b-811f-927a7a14f900.html",
+          "provider": "gdelt"
+        },
+        {
+          "id": "a3b02f5f6c5aed32",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "abc.net.au",
+          "domain": "abc.net.au",
+          "category": "models",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/505218c3be944530aaddf3f2462a5fc8?impolicy=wcms_watermark_news&cropH=1687&cropW=3000&xPos=0&yPos=202&imformat=generic",
+          "url": "https://abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+          "provider": "gdelt"
+        },
+        {
+          "id": "2a848c3a872dc5b2",
+          "headline": "Google says hacker stole code of two Gemini AI models",
+          "source": "odt.co.nz",
+          "domain": "odt.co.nz",
+          "category": "models",
+          "publishedAt": "2026-12-29T20:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://images.odt.co.nz/view/acePublic/alias/contentid/1w3hiru6m58nekadq8t/0/gettyimages-2309960642-594x594-jpg.jpeg?f=3%3A2",
+          "url": "https://odt.co.nz/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-lvbredqi",
+          "provider": "gdelt"
+        },
+        {
+          "id": "e766cf34fb2293fd",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "rnz.co.nz",
+          "domain": "rnz.co.nz",
+          "category": "models",
+          "publishedAt": "2026-12-29T20:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--6NkaGc5V--/t_tohu-badge-facebook/f_auto/q_auto/4JOC8CQ_AFP__20260517__dellatorre_notitle260517_npPgE__v1__HighRes__AnthropicClaudeAiProduct_jpg",
+          "url": "https://rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "29aab6b89a5753d2",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "livemint.com",
+          "domain": "livemint.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T19:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/06/600x338/company_4_1733465206851_1733465215415.png",
+          "url": "https://livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e6892d4c9310e610",
+      "headline": "Ambitious , not delusional : Australia big AI gamble",
+      "category": "general",
+      "publishedAt": "2026-12-29T22:30:00.000Z",
+      "score": 0.7878,
+      "publisherCount": 15,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "20a833cd82d395ba",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "cootamundraherald.com.au",
+          "domain": "cootamundraherald.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.cootamundraherald.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://cootamundraherald.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "45ef3232452fffa7",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "irrigator.com.au",
+          "domain": "irrigator.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.irrigator.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://irrigator.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "0907c5772616ae24",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "gleninnesexaminer.com.au",
+          "domain": "gleninnesexaminer.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.gleninnesexaminer.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://gleninnesexaminer.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "72867799c4451a5c",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "armidaleexpress.com.au",
+          "domain": "armidaleexpress.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.armidaleexpress.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://armidaleexpress.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "75db63c252eb4e8b",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "maitlandmercury.com.au",
+          "domain": "maitlandmercury.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.maitlandmercury.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://maitlandmercury.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "5467dc2a841a075c",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "dungogchronicle.com.au",
+          "domain": "dungogchronicle.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.dungogchronicle.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://dungogchronicle.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "55c7392017442d83",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "areanews.com.au",
+          "domain": "areanews.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.areanews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://areanews.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "197846fc8c9e882e",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "southcoastregister.com.au",
+          "domain": "southcoastregister.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.southcoastregister.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://southcoastregister.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "aa4bc3f6d6741f03",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "inverelltimes.com.au",
+          "domain": "inverelltimes.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.inverelltimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://inverelltimes.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "0a1155035d71145b",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "moreechampion.com.au",
+          "domain": "moreechampion.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T20:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.moreechampion.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://moreechampion.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "395e7fe28db16316",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "greatlakesadvocate.com.au",
+          "domain": "greatlakesadvocate.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T20:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.greatlakesadvocate.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://greatlakesadvocate.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "8af20e5a28e8b6ff",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "southernhighlandnews.com.au",
+          "domain": "southernhighlandnews.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T20:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.southernhighlandnews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://southernhighlandnews.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "45cd5e4f8680eb0d",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "begadistrictnews.com.au",
+          "domain": "begadistrictnews.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.begadistrictnews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://begadistrictnews.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "d61fd2e27f9d5772",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "macleayargus.com.au",
+          "domain": "macleayargus.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.macleayargus.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://macleayargus.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "a9250a14317c7acf",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "standard.net.au",
+          "domain": "standard.net.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.standard.net.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://standard.net.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "4fdd8f9c1a499a03",
+      "headline": "Ambitious , not delusional : Australia big AI gamble",
+      "category": "general",
+      "publishedAt": "2026-12-29T19:30:00.000Z",
+      "score": 0.7589,
+      "publisherCount": 7,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "694c39242a5d01f6",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "mudgeeguardian.com.au",
+          "domain": "mudgeeguardian.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.mudgeeguardian.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://mudgeeguardian.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "745aad141a0baa09",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "portstephensexaminer.com.au",
+          "domain": "portstephensexaminer.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.portstephensexaminer.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://portstephensexaminer.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "f6074d274163db5b",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "lithgowmercury.com.au",
+          "domain": "lithgowmercury.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.lithgowmercury.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://lithgowmercury.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "8febd9c5879b128d",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "northerndailyleader.com.au",
+          "domain": "northerndailyleader.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.northerndailyleader.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://northerndailyleader.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "b8f4c96feaf84d3a",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "singletonargus.com.au",
+          "domain": "singletonargus.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.singletonargus.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://singletonargus.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "7db8025d08b81064",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "portnews.com.au",
+          "domain": "portnews.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.portnews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://portnews.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "8455292ed644befe",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "ulladullatimes.com.au",
+          "domain": "ulladullatimes.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.ulladullatimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://ulladullatimes.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "538a27f4686ca251",
+      "headline": "Hackers steal code of Google’s Carbon and Hydrogen models",
+      "category": "models",
+      "publishedAt": "2026-12-29T23:24:00.000Z",
+      "score": 0.5474,
+      "publisherCount": 3,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "a4482471f2775708",
+          "headline": "Hackers steal code of Google’s Carbon and Hydrogen models",
+          "source": "SiliconANGLE",
+          "domain": "unknown-siliconangle",
+          "category": "general",
+          "publishedAt": "2026-12-29T23:24:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkdWeXlGWVhULUhVQmRUWi1pQlVoYlZuc1d5Yl9RYVBxbEVMdXpSNlEzVGQwdktGTXJ4c0VZQnVRQWRWMDAzYmEtX2dCdWlUM1NKNFc4bjZRbVQwWUR6YnYzaXlaV2JveFpkZWpJbUNNc3pCWk92eTZ6MU1GRS1DMkpwcWwwbG45dUxIRk9RdUg3Y3NUejFWeQ?oc=5",
           "provider": "google-news"
         },
         {
-          "id": "b51da73ef3ff5e98",
-          "headline": "CodeWM-RL Trains 4B LLMs to Write Executable World Models, 9B Build Matches Zero-Shot DeepSeek-V3",
+          "id": "773c9540542c57b1",
+          "headline": "Google AI hack : Software code for Gemini 4 Hydrogen and Carbon models stolen in security breach",
+          "source": "brisbanetimes.com.au",
+          "domain": "brisbanetimes.com.au",
+          "category": "models",
+          "publishedAt": "2026-12-29T20:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/37c5ebc31ce21bc6a9caef797045b042170a102c",
+          "url": "https://brisbanetimes.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html",
+          "provider": "gdelt"
+        },
+        {
+          "id": "1aefbc5ae17c4d66",
+          "headline": "Google AI hack : Software code for Gemini 4 Hydrogen and Carbon models stolen in security breach",
+          "source": "smh.com.au",
+          "domain": "smh.com.au",
+          "category": "models",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/37c5ebc31ce21bc6a9caef797045b042170a102c",
+          "url": "https://smh.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "d0e3a2efbf0fe7c2",
+      "headline": "EXCLUSIVE-India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "category": "policy",
+      "publishedAt": "2026-12-30T06:44:05.000Z",
+      "score": 0.48,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "71bad38a52168e98",
+          "headline": "EXCLUSIVE-India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+          "source": "Devdiscourse News",
+          "domain": "devdiscourse.com",
+          "category": "policy",
+          "publishedAt": "2026-12-30T06:44:05.000Z",
+          "snippet": "India's central bank has ‌asked banks ​to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using…",
+          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fimagegallery%2F11_03_2020_13_36_53_1759644.jpg&width=1200",
+          "url": "https://devdiscourse.com/article/international/4026922-exclusive-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
+          "provider": "feed"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "bceac258316078d6",
+      "headline": "Millions turn to AI chatbots for mental health support, but are they safe?",
+      "category": "policy",
+      "publishedAt": "2026-12-30T06:43:24.000Z",
+      "score": 0.4798,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ceae2821261e09f3",
+          "headline": "Millions turn to AI chatbots for mental health support, but are they safe?",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "domain": "thehindubusinessline.com",
+          "category": "policy",
+          "publishedAt": "2026-12-30T06:43:24.000Z",
+          "snippet": "Growing reliance on artificial intelligence for emotional support is raising questions about safety, accountability, privacy and the future of professional care",
+          "imageUrl": "https://bl-i.thgim.com/public/info-tech/6kk5yh/article33113226.ece/alternates/LANDSCAPE_1200/BL18AI",
+          "url": "https://thehindubusinessline.com/news/variety/millions-turn-to-ai-chatbots-for-mental-health-support-but-are-they-safe/article71871320.ece",
+          "provider": "feed"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "a1c92061c0849410",
+      "headline": "PixelWorld Paper Reframes Physics Video Generation as LLM 'Pixel Programming', Beats 3D and Diffusion Pipelines",
+      "category": "research",
+      "publishedAt": "2026-12-30T06:32:56.000Z",
+      "score": 0.477,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "4e0f302bd8d5f936",
+          "headline": "PixelWorld Paper Reframes Physics Video Generation as LLM 'Pixel Programming', Beats 3D and Diffusion Pipelines",
           "source": "AI Weekly",
           "domain": "unknown-ai-weekly",
-          "category": "models",
-          "publishedAt": "2026-12-29T16:57:41.000Z",
+          "category": "research",
+          "publishedAt": "2026-12-30T06:32:56.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXgtMDNRQ2l3LS1qU3dfb3AzMDM3VjRSSXlua3ZMbWZwbW1taWVXN1VUXzRWdFdrOG9DZnBhaXRhT2gyNFFsbzBXLTFMWS1nVVpQSUNoaFNhdGduTTVrSWxJaHVxNHZDenlwcUYyX0NZWG05UUVQR3ZRRmR0czJOSERTaTFObnhSdWhIRVVPMnJ4Nmt3Mlk5Y0lld0U2OHpzMUptRUh3T0VyZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWkxcUJYb25IMzRpakhycHh2bENlaURZTXpWMHlob2hqWXdOdnphaGk4dU5mVktNb0g4cGJqejFTMkFfaWxVMjB3SjlEVnAzdGk1WWVGRHFHZmRZaHR4RGw0MEhSWjlhUWhoVFpvdHAxSXlNQ0ROVWQzczNFWHdhck5lR19sT0JZUlh0b19sYURmbF9xQ1hpcTZGeDNheXRMS01WYg?oc=5",
           "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "98712df0dcfb2e6c",
+      "headline": "Who is Halima Hussain Sayed? Indian teen in Kuwait who reported three astronomical transients, designed a cancer peptide and runs AI startup",
+      "category": "industry",
+      "publishedAt": "2026-12-30T06:23:00.000Z",
+      "score": 0.4743,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ac04442bc0f7a046",
+          "headline": "Who is Halima Hussain Sayed? Indian teen in Kuwait who reported three astronomical transients, designed a cancer peptide and runs AI startup",
+          "source": "Education Times",
+          "domain": "unknown-education-times",
+          "category": "industry",
+          "publishedAt": "2026-12-30T06:23:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxORlRtVndzLTFsUlpvc0x2a25PYjM2Tk9zTkZaa3RpYjZiZjBHM0x0Y0dicGNfU0w3RlpuUUJyLXBsLW9LbWxGOS03bUtkZXlVZWRCU2dQcnJfZFZiVlFUX1FuZTNtb3Q4MWlBa3Q0eGxhVjRhcVYwRTQxMl9CcmhzcXdxR0oxTzZiV3RLa2JmalFfQ3k3dkxKbG13ZUJIalNKX2toTTA1bzFuVlZfakgta0N6N2I3cEFmVGRCajBTamdwZWdIZC15a3AteXNqVGNxUnRrcllJZlM3dlhqckF5YWtPX2RMMmxvYlg4VktQRDY5NGU5dlNodDBZSGVyRFplOUU4S0ZSTkVxMU05anhxQ25kNDg2UktiRzJhY0pXaV9IWjN3V0RpdGJIcm3SAbICQVVfeXFMTVZqY0hQM2xfb21udTlsb3FlRVlFck44ZDl6M25iaXhUY3VUalRFRDVtVU9NTU41SnhTT0Z3SmZOblBlQl9ieFNpZXBCck1JdllFbmE0ci1La3VkX0k1VnA2cnRsTEpHcUlZS2dKNGVDRnUxMzhGU3BXa2lnMzd2OV9zODBHQWx6V0V1T2E2Yll1bFg3NEd4aE04MjVfRDFPUkdicG9JREc3MjJ0dm9HUHg1MEtOU2RaLXoyMFYzNEs2aV9IazNKWHlLNnhfRWRvS2hkaTAzWDFyODI0OXRyVnNlS3NlZlhWLVdoNWt5T3ExWmJqR2MzYXBSN0RrUjRlekJXZlAzUlR5UjlMVVlCbzl4bXNzZU1NMDJoSGQyaWxUNEVyNGZhYUw0OG9CSFhRczlR?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "0b42d3af1fdb8438",
+      "headline": "Blinded Panel Finds LLM Triage Performance Varied in Sleeve Surgery Advice",
+      "category": "models",
+      "publishedAt": "2026-12-30T06:15:11.000Z",
+      "score": 0.4722,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "935f58effb0f95f9",
+          "headline": "Blinded Panel Finds LLM Triage Performance Varied in Sleeve Surgery Advice",
+          "source": "Bioengineer.org",
+          "domain": "unknown-bioengineer-org",
+          "category": "models",
+          "publishedAt": "2026-12-30T06:15:11.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakRoRmk5VmdJYnJjVjJYWEprbVdfMzlfdW5PSkxrXzBWWkJlQ3ZFc0ZCTnp0aUVGc3E3b1MyaS1nTzBVdFdsdFdwREpvdmtCSzl4dGh2WGpmWHkxSVhlRjdGcUNkVmtkWFpNRzdxWTc0TTZhRWFzdF9ta010alFYVDNMRG9ISDlyS2ZDZG9zWTlFZ1Q1RHE1OGpHcmNxUzhN?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "13822393875650e4",
+      "headline": "South Korea’s certificates for high-impact AI products get no expiry date and no repeat audits, guide says",
+      "category": "general",
+      "publishedAt": "2026-12-30T06:02:30.000Z",
+      "score": 0.4688,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ec7d6d9c1d0158d8",
+          "headline": "South Korea’s certificates for high-impact AI products get no expiry date and no repeat audits, guide says",
+          "source": "CASRAI",
+          "domain": "unknown-casrai",
+          "category": "general",
+          "publishedAt": "2026-12-30T06:02:30.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTc5eUpOYVVwUjR3a0FlckQ2MndfYktqMGstdWcxSGhlNkllNlZLREJ6VVZJdnowMHhTT1JxenRMT0I4X0pjdmxwRXliNy1GUFJQcHRVODhCaGRtamIteENSWWNKWm9wT2k2Uk1sQkFmN0lwUUcxaUNGQ1lzNmFncHRXZWJPMThSTkd2NA?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "972845469ef68b27",
+      "headline": "AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks",
+      "category": "policy",
+      "publishedAt": "2026-12-30T05:01:00.000Z",
+      "score": 0.453,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "eb5f39a82e026bad",
+          "headline": "AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks",
+          "source": "The Daily Upside",
+          "domain": "unknown-the-daily-upside",
+          "category": "policy",
+          "publishedAt": "2026-12-30T05:01:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRTdUMEJvbDdYOEtlam5aRXFhZU5KaGlCTWVUaDlGQjh2TlROcUhEN3Z3Z1BKWUVOeWVsMHBnTUM3WVRzaVJxQ2doYTBKWVhNc0VNV29JSTlGWng4dVVNajZYdE1fdlBzYU05ZHJDc2NaNjVSQThQSkZiamNzN0l0QV9SckdERm92Y2d4YWd1S3VmUHVjSUk1QVR1OXhWU3p5a2ZwU2NUbklONWtuZ3hZMTQxZ3JIQVdkYnhocVhTQjU4aFdCYTduQjV5UGJkUmFFMXc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "87519f52e9136edc",
+      "headline": "2026 Business Research Trends: Analysis of 4423 Top Journal Papers | AI Spillover Effects, Rising Carbon Accounting & Declining Traditional Research Topics",
+      "category": "research",
+      "publishedAt": "2026-12-30T03:33:55.000Z",
+      "score": 0.4321,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "029bbc2287dcca8d",
+          "headline": "2026 Business Research Trends: Analysis of 4423 Top Journal Papers | AI Spillover Effects, Rising Carbon Accounting & Declining Traditional Research Topics",
+          "source": "eu.36kr.com",
+          "domain": "unknown-eu-36kr-com",
+          "category": "research",
+          "publishedAt": "2026-12-30T03:33:55.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNbFdTVno1WTQ4N2Fja0xkOTdLa0FEV18zdmJLb2JQN1lmUzhrZTZqSjRQZjFsZk5tejNFdEZqWEx1ZFY1X0FBTGhuU1A4ZFhhbWk0?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "f32260bd8570341f",
+      "headline": "arXiv . org Has Suspended New User Registration . UPDATE",
+      "category": "research",
+      "publishedAt": "2026-12-30T01:30:00.000Z",
+      "score": 0.4051,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "52c86754a85a2ec3",
+          "headline": "arXiv . org Has Suspended New User Registration . UPDATE",
+          "source": "science20.com",
+          "domain": "science20.com",
+          "category": "research",
+          "publishedAt": "2026-12-30T01:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://science20.com/files/styles/square_1200x1200/public/2026-12/screenshot-2026-12-25-221406.png?itok=5aZiV77i",
+          "url": "https://science20.com/quantum_gravity/20261225/arxivorg_has_suspended_new_user_registration_update-300225",
+          "provider": "gdelt"
         }
       ],
       "briefing": null
@@ -80,7 +908,7 @@
       "headline": "DOCS Deepens AI Partnership to Add Medical Research and UpToDate",
       "category": "industry",
       "publishedAt": "2026-12-29T16:30:00.000Z",
-      "score": 0.5099,
+      "score": 0.4012,
       "publisherCount": 2,
       "featured": true,
       "lead": false,
@@ -113,273 +941,11 @@
       "briefing": null
     },
     {
-      "id": "e7d1425c05dfe60d",
-      "headline": "Hosts of Korea’s State AI Chips Were All Hacked",
-      "category": "general",
-      "publishedAt": "2026-12-29T20:13:59.000Z",
-      "score": 0.4827,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "69de009a46043ae0",
-          "headline": "Hosts of Korea’s State AI Chips Were All Hacked",
-          "source": "CASRAI",
-          "domain": "unknown-casrai",
-          "category": "general",
-          "publishedAt": "2026-12-29T20:13:59.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTW16eGgzeGdFVkNCZnFtMzdJdGkwdl8xTXFKbU5MZDVLTDR5d3EwM2FZdmU4Ujk3TjRuRldyMVR3MGRIb1ZiVGt4U1BocnFlYWRtU1o3YWY4VHpfRnVJTGtPcExYd1dibzh0azZTNE5DZjV0YXp4LUZqX2FXS3lJRlE0WGw0TlF0ZVpSa2o4Sjk?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "de5e5e6a76993fd1",
-      "headline": "Anonymous AI Proof Claims Langlands Reciprocity",
-      "category": "general",
-      "publishedAt": "2026-12-29T20:08:51.000Z",
-      "score": 0.4812,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "5a393109172f841c",
-          "headline": "Anonymous AI Proof Claims Langlands Reciprocity",
-          "source": "CASRAI",
-          "domain": "unknown-casrai",
-          "category": "general",
-          "publishedAt": "2026-12-29T20:08:51.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORXlNZVZ6T0JUc2stcEg3ZGNrMVMxWDJZM1NtRUlRWHlEZVIwRW1EMDg1UmR0UVhTVUxuUDltdk9FaXVWSEhyNTFZWEh0RWJZeDE2NnBlMkdoUGFyaF9YSlRsaUN1TkFhZGxWbV94V3dJVW5MUHJCdHJZZ212VlVPNHRn?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "82ac2283fbaa987d",
-      "headline": "Researchers from Korea University teach AI to link brain structure and activity, improving depression classification",
-      "category": "research",
-      "publishedAt": "2026-12-29T20:03:45.000Z",
-      "score": 0.4798,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "8904097a2c34474d",
-          "headline": "Researchers from Korea University teach AI to link brain structure and activity, improving depression classification",
-          "source": "EurekAlert!",
-          "domain": "unknown-eurekalert",
-          "category": "research",
-          "publishedAt": "2026-12-29T20:03:45.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56UFBMMTBGcEZtM3IyVEQwQXprZkJSWjRHZFlLMFFoemRoT1ltWGdVQnQwbTJIM1lSLUdmcURJaHZNTnYwdkdTRk8wM3FiNXl3ZUFiSmw0dldST3Vr?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "4a49fb2b3d91546b",
-      "headline": "AI-free Haiku OS seeing lots of AI-related activity",
-      "category": "general",
-      "publishedAt": "2026-12-29T19:58:57.000Z",
-      "score": 0.4785,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "e8af31d27e634fea",
-          "headline": "AI-free Haiku OS seeing lots of AI-related activity",
-          "source": "The Register",
-          "domain": "unknown-the-register",
-          "category": "general",
-          "publishedAt": "2026-12-29T19:58:57.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEhaWF9ZZU5YbjNfS0F1UzNpc0R4LVV2VVZmakRNVUJ3b1J0RTBnWWlLTjVnRDFYUzZFbEZzVVVPTV9jSmhqNzVCV3FPZWphYUhMdVZDT01nblBaY2FnWTc4c0w5QzhBLU9RamVxbjdTdGJjbTZpLWVtNGIxNVcyQ3pORzI2MVAyc1R2U3kyb2JvUEhnQWxUQ1JqLVFOOU1JT3lfZ1RzZWhVX2xKM3h6VQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "7176cfde009aad0b",
-      "headline": "Federated LLM Tuning Reports Higher Accuracy With Gradient Masking",
-      "category": "models",
-      "publishedAt": "2026-12-29T19:31:51.000Z",
-      "score": 0.4712,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "39798049e60c514c",
-          "headline": "Federated LLM Tuning Reports Higher Accuracy With Gradient Masking",
-          "source": "Bioengineer.org",
-          "domain": "unknown-bioengineer-org",
-          "category": "models",
-          "publishedAt": "2026-12-29T19:31:51.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTGdIQmgzQWRwTzY1UWpLcEtuRFJmdmpoRHphSDdvdkhHaWZWOHQ4eUpnUVNQcnZIYVNaWkRON09QQjU4QjJCU0R6dnZnMGVOeWdLWWNPZ2FLdFdMeS1TdzVsbUduMzRrT2ZveW5rSjA2WEdCTmpVNEtIdHM2ektfN290blFwRGVZRW8yMk5ZbUpYaHBHMnc?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "dded6e00e39e6024",
-      "headline": "Aurelie Herbelot builds tiny chatbots from scratch to challenge monolithic LLMs",
-      "category": "models",
-      "publishedAt": "2026-12-29T19:31:04.000Z",
-      "score": 0.471,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "cf8cd3f3fae0ab33",
-          "headline": "Aurelie Herbelot builds tiny chatbots from scratch to challenge monolithic LLMs",
-          "source": "news.lavx.hu",
-          "domain": "unknown-news-lavx-hu",
-          "category": "models",
-          "publishedAt": "2026-12-29T19:31:04.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWnpVRlViYmgxTXhJSXFfWXE3VFV1QklTZGFha1ljZFlMbzZIMmpVU2E5ZVhoTlJQUE91RzZhOGQ2OTFlWG5qWVBiMHExRDRFUUt5bmF4cE5UOTJaNjk1akFPSVZvRVFiYXJKS3BNcDJpdEp1bFBJNmpxTmJsck1IT1RWR2xhdlZubXJQRGplVWFzZUNEV3hkMnJCWkV3TTYwX1p2QTZIRl9wYWFu?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "7bd9d1838df0a1b3",
-      "headline": "Popular sugar substitute linked to brain cell damage, increased stroke risk: Study",
-      "category": "research",
-      "publishedAt": "2026-12-29T17:11:11.000Z",
-      "score": 0.436,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "426b15f78674330e",
-          "headline": "Popular sugar substitute linked to brain cell damage, increased stroke risk: Study",
-          "source": "Devdiscourse News",
-          "domain": "devdiscourse.com",
-          "category": "research",
-          "publishedAt": "2026-12-29T17:11:11.000Z",
-          "snippet": "The new laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break…",
-          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fdevnews%2F29_12_2026_22_41_08_3158641.jpg&width=1200",
-          "url": "https://devdiscourse.com/article/health/4026837-popular-sugar-substitute-linked-to-brain-cell-damage-increased-stroke-risk-study",
-          "provider": "feed"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "8abeed32602d4cbe",
-      "headline": "Prayagraj: Police detain teacher-recruitment aspirants protesting over alleged AI-generated question papers",
-      "category": "research",
-      "publishedAt": "2026-12-29T17:09:05.000Z",
-      "score": 0.4356,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ac4efb1b0805d14e",
-          "headline": "Prayagraj: Police detain teacher-recruitment aspirants protesting over alleged AI-generated question papers",
-          "source": "Devdiscourse News",
-          "domain": "devdiscourse.com",
-          "category": "research",
-          "publishedAt": "2026-12-29T17:09:05.000Z",
-          "snippet": "Police on Tuesday detained teacher-recruitment aspirants protesting outside the Education Service Selection Commission in Prayagraj, demanding a re-examination over allegations that the TGT-PGT…",
-          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fdevnews%2F29_12_2026_22_39_01_7644761.jpg&width=1200",
-          "url": "https://devdiscourse.com/article/headlines/4026834-prayagraj-police-detain-teacher-recruitment-aspirants-protesting-over-alleged-ai-generated-question-papers",
-          "provider": "feed"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "8658276d6c4d8c13",
-      "headline": "From Fitness Bands to Smart Homes: The Data and AI Careers Behind India's Gadget Boom",
-      "category": "policy",
-      "publishedAt": "2026-12-29T16:07:18.000Z",
-      "score": 0.4215,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "56194edbd373ec8a",
-          "headline": "From Fitness Bands to Smart Homes: The Data and AI Careers Behind India's Gadget Boom",
-          "source": "Techloy",
-          "domain": "unknown-techloy",
-          "category": "policy",
-          "publishedAt": "2026-12-29T16:07:18.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVhFSjlwUjk4c1JTTlExaXhEN3k3UmhPdDZBZmZxWXdyRm5LYy13MnBtNnNORVh5dVd6UjEtM0pxV0JtSmZmUFJlX3U3THE3Q2hqUGcwNkdOV3R2LXd6VUs0M1A3T1B6QWtENUNVSWdGR29yZ0N6X3JJNjhqZElET3JuQlJleE16QnJ4enU1M2k4QlNTMEloeGFJdW5TVU5OLUhOR2ppc1Nqbllq?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "5b725610954bc797",
-      "headline": "UK watchdog tells consumers not to share bank details with AI agents",
-      "category": "policy",
-      "publishedAt": "2026-12-29T04:16:05.000Z",
-      "score": 0.39,
-      "publisherCount": 2,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "2d485453ab874939",
-          "headline": "UK watchdog tells consumers not to share bank details with AI agents",
-          "source": "The Indian Express",
-          "domain": "indianexpress.com",
-          "category": "policy",
-          "publishedAt": "2026-12-29T04:16:05.000Z",
-          "snippet": "Britain’s financial watchdog warned consumers against sharing banking passwords or login details with AI agents, as it intensifies scrutiny of popular AI bots that act autonomously to assist…",
-          "imageUrl": "https://images.indianexpress.com/2026/10/Tech-featured-image32.jpg",
-          "url": "https://indianexpress.com/shorts/technology/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-11025029",
-          "provider": "gnews"
-        },
-        {
-          "id": "b15f292810ef31fe",
-          "headline": "UK Financial Watchdog Warns People Not To Share Bank Details With AI Agents",
-          "source": "NDTV.com",
-          "domain": "ndtv.com",
-          "category": "policy",
-          "publishedAt": "2026-12-29T02:15:15.000Z",
-          "snippet": "The Financial Conduct Authority published research showing one in eight adults surveyed would be happy to let an AI agent invest $127 on their behalf without approving every trade",
-          "imageUrl": "https://c.ndtvimg.com/2026-12/owd43ydqa_uk_625x300_29_December_26.jpeg",
-          "url": "https://ndtv.com/world-news/uk-financial-watchdog-warns-people-not-to-share-bank-details-with-ai-agents-12524137",
-          "provider": "gnews"
-        }
-      ],
-      "briefing": null
-    },
-    {
       "id": "8b097d682903e3e5",
       "headline": "Amorphous Closes $2.3M Funding Round to Turn Patient Records Into Searchable Data With AI",
       "category": "industry",
       "publishedAt": "2026-12-29T09:58:37.000Z",
-      "score": 0.3526,
+      "score": 0.277,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
@@ -398,1328 +964,1602 @@
         }
       ],
       "briefing": null
-    },
-    {
-      "id": "0b5383715a6034f9",
-      "headline": "This software engineer is charging Rs 24 lakh a day to teach AI to bankers",
-      "category": "policy",
-      "publishedAt": "2026-12-29T07:58:44.000Z",
-      "score": 0.3349,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "e8d8baa8368ed299",
-          "headline": "This software engineer is charging Rs 24 lakh a day to teach AI to bankers",
-          "source": "India Today",
-          "domain": "indiatoday.in",
-          "category": "policy",
-          "publishedAt": "2026-12-29T07:58:44.000Z",
-          "snippet": "Wall Street Prompt is training bankers to use generative AI for research and company analysis. Strong demand reflects the finance industry's push to improve productivity and prepare employees for…",
-          "imageUrl": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ai--software-engineer--bank-ai-295707855-16x9_0.jpg?VersionId=_EGSfUIJzlpNMyGk6S9MjZ.jx.Pk5hc9",
-          "url": "https://indiatoday.in/technology/news/story/this-software-engineer-is-charging-rs-24-lakh-a-day-to-teach-ai-to-bankers-3070680-2026-12-29",
-          "provider": "gnews"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "fac5dd6811c26a3e",
-      "headline": "AI Grants for NGOs in India: Exploring CSR, Government and International Funding Opportunities",
-      "category": "industry",
-      "publishedAt": "2026-12-29T07:20:14.000Z",
-      "score": 0.3295,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "f072556ed837e5c3",
-          "headline": "AI Grants for NGOs in India: Exploring CSR, Government and International Funding Opportunities",
-          "source": "fundsforNGOs",
-          "domain": "unknown-fundsforngos",
-          "category": "industry",
-          "publishedAt": "2026-12-29T07:20:14.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUVlrTTBHOFdiU18xeWFVSlZSRmd1ODdUWVhTeUlVYzEybW1Zd29HbWhTOHZ5Z3Fzd0hoU0dBUXpzc0RqX21vTnI3ODV2MVZfTFlhZ1d1S3lQZ1Nsd2dFcEhPMUxSeGRRUUV6UnRkSnhIN1ZFdDRWR2hpUnJaeUNwMEFaVDBueC1MTHpWc3JlaEZ4RXV1R0Zlb2d4Z2ZqNkpBYk94NWZXeE0xWlFXNFkwU20zRjBTOXNCWkFnckFMbzg1bHRzbjh2SDAzejRwb2xWSFZMWkREX3pzMEg2a3NTekNtc3Byc1VxR1dUQk5VTE9mZ9IB9wFBVV95cUxQemZvX1FtMHpSSUZGanBPVnpJN0ZqSWhqZWlxUl9nMVEyN3FSekhYUEVkeEVUTmlQWVlnQVVGbHJGMFk2TkxzSmQxdTRtb2FiS3lCLVlGU0hfaHR3UzJ4cVg0aVNNUUlIU21NS251R1dyV0FvOVE5R2JzbXd2WF94ZHRRbnNSNUZNc2JHVExZTUJ4WmdoVWczeVBxY0JhSkxka0xvblpDTk9aVjRqcjdJYWpraVIxZ3F1TUZFNDNYOHAzMXdYdkRRdy1Ueno2TGxlNlhSM2wzcHN4WDd0dl9wb3VvUGxUa1M5ZnU3Yl9TZ3cyMTBmRTE0?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
     }
   ],
   "latest": [
     {
-      "id": "e7d1425c05dfe60d",
-      "headline": "Hosts of Korea’s State AI Chips Were All Hacked",
-      "category": "general",
-      "publishedAt": "2026-12-29T20:13:59.000Z",
-      "score": 0.4827,
+      "id": "d0e3a2efbf0fe7c2",
+      "headline": "EXCLUSIVE-India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "category": "policy",
+      "publishedAt": "2026-12-30T06:44:05.000Z",
+      "score": 0.48,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "69de009a46043ae0",
-          "headline": "Hosts of Korea’s State AI Chips Were All Hacked",
-          "source": "CASRAI",
-          "domain": "unknown-casrai",
-          "category": "general",
-          "publishedAt": "2026-12-29T20:13:59.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTW16eGgzeGdFVkNCZnFtMzdJdGkwdl8xTXFKbU5MZDVLTDR5d3EwM2FZdmU4Ujk3TjRuRldyMVR3MGRIb1ZiVGt4U1BocnFlYWRtU1o3YWY4VHpfRnVJTGtPcExYd1dibzh0azZTNE5DZjV0YXp4LUZqX2FXS3lJRlE0WGw0TlF0ZVpSa2o4Sjk?oc=5",
-          "provider": "google-news"
+          "id": "71bad38a52168e98",
+          "headline": "EXCLUSIVE-India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+          "source": "Devdiscourse News",
+          "domain": "devdiscourse.com",
+          "category": "policy",
+          "publishedAt": "2026-12-30T06:44:05.000Z",
+          "snippet": "India's central bank has ‌asked banks ​to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using…",
+          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fimagegallery%2F11_03_2020_13_36_53_1759644.jpg&width=1200",
+          "url": "https://devdiscourse.com/article/international/4026922-exclusive-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
+          "provider": "feed"
         }
       ],
       "briefing": null
     },
     {
-      "id": "de5e5e6a76993fd1",
-      "headline": "Anonymous AI Proof Claims Langlands Reciprocity",
-      "category": "general",
-      "publishedAt": "2026-12-29T20:08:51.000Z",
-      "score": 0.4812,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "5a393109172f841c",
-          "headline": "Anonymous AI Proof Claims Langlands Reciprocity",
-          "source": "CASRAI",
-          "domain": "unknown-casrai",
-          "category": "general",
-          "publishedAt": "2026-12-29T20:08:51.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORXlNZVZ6T0JUc2stcEg3ZGNrMVMxWDJZM1NtRUlRWHlEZVIwRW1EMDg1UmR0UVhTVUxuUDltdk9FaXVWSEhyNTFZWEh0RWJZeDE2NnBlMkdoUGFyaF9YSlRsaUN1TkFhZGxWbV94V3dJVW5MUHJCdHJZZ212VlVPNHRn?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "82ac2283fbaa987d",
-      "headline": "Researchers from Korea University teach AI to link brain structure and activity, improving depression classification",
-      "category": "research",
-      "publishedAt": "2026-12-29T20:03:45.000Z",
+      "id": "bceac258316078d6",
+      "headline": "Millions turn to AI chatbots for mental health support, but are they safe?",
+      "category": "policy",
+      "publishedAt": "2026-12-30T06:43:24.000Z",
       "score": 0.4798,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "8904097a2c34474d",
-          "headline": "Researchers from Korea University teach AI to link brain structure and activity, improving depression classification",
-          "source": "EurekAlert!",
-          "domain": "unknown-eurekalert",
+          "id": "ceae2821261e09f3",
+          "headline": "Millions turn to AI chatbots for mental health support, but are they safe?",
+          "source": "Business News Today: Latest Business News, Finance News",
+          "domain": "thehindubusinessline.com",
+          "category": "policy",
+          "publishedAt": "2026-12-30T06:43:24.000Z",
+          "snippet": "Growing reliance on artificial intelligence for emotional support is raising questions about safety, accountability, privacy and the future of professional care",
+          "imageUrl": "https://bl-i.thgim.com/public/info-tech/6kk5yh/article33113226.ece/alternates/LANDSCAPE_1200/BL18AI",
+          "url": "https://thehindubusinessline.com/news/variety/millions-turn-to-ai-chatbots-for-mental-health-support-but-are-they-safe/article71871320.ece",
+          "provider": "feed"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "a1c92061c0849410",
+      "headline": "PixelWorld Paper Reframes Physics Video Generation as LLM 'Pixel Programming', Beats 3D and Diffusion Pipelines",
+      "category": "research",
+      "publishedAt": "2026-12-30T06:32:56.000Z",
+      "score": 0.477,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "4e0f302bd8d5f936",
+          "headline": "PixelWorld Paper Reframes Physics Video Generation as LLM 'Pixel Programming', Beats 3D and Diffusion Pipelines",
+          "source": "AI Weekly",
+          "domain": "unknown-ai-weekly",
           "category": "research",
-          "publishedAt": "2026-12-29T20:03:45.000Z",
+          "publishedAt": "2026-12-30T06:32:56.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56UFBMMTBGcEZtM3IyVEQwQXprZkJSWjRHZFlLMFFoemRoT1ltWGdVQnQwbTJIM1lSLUdmcURJaHZNTnYwdkdTRk8wM3FiNXl3ZUFiSmw0dldST3Vr?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWkxcUJYb25IMzRpakhycHh2bENlaURZTXpWMHlob2hqWXdOdnphaGk4dU5mVktNb0g4cGJqejFTMkFfaWxVMjB3SjlEVnAzdGk1WWVGRHFHZmRZaHR4RGw0MEhSWjlhUWhoVFpvdHAxSXlNQ0ROVWQzczNFWHdhck5lR19sT0JZUlh0b19sYURmbF9xQ1hpcTZGeDNheXRMS01WYg?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "4a49fb2b3d91546b",
-      "headline": "AI-free Haiku OS seeing lots of AI-related activity",
-      "category": "general",
-      "publishedAt": "2026-12-29T19:58:57.000Z",
-      "score": 0.4785,
+      "id": "98712df0dcfb2e6c",
+      "headline": "Who is Halima Hussain Sayed? Indian teen in Kuwait who reported three astronomical transients, designed a cancer peptide and runs AI startup",
+      "category": "industry",
+      "publishedAt": "2026-12-30T06:23:00.000Z",
+      "score": 0.4743,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "e8af31d27e634fea",
-          "headline": "AI-free Haiku OS seeing lots of AI-related activity",
-          "source": "The Register",
-          "domain": "unknown-the-register",
-          "category": "general",
-          "publishedAt": "2026-12-29T19:58:57.000Z",
+          "id": "ac04442bc0f7a046",
+          "headline": "Who is Halima Hussain Sayed? Indian teen in Kuwait who reported three astronomical transients, designed a cancer peptide and runs AI startup",
+          "source": "Education Times",
+          "domain": "unknown-education-times",
+          "category": "industry",
+          "publishedAt": "2026-12-30T06:23:00.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEhaWF9ZZU5YbjNfS0F1UzNpc0R4LVV2VVZmakRNVUJ3b1J0RTBnWWlLTjVnRDFYUzZFbEZzVVVPTV9jSmhqNzVCV3FPZWphYUhMdVZDT01nblBaY2FnWTc4c0w5QzhBLU9RamVxbjdTdGJjbTZpLWVtNGIxNVcyQ3pORzI2MVAyc1R2U3kyb2JvUEhnQWxUQ1JqLVFOOU1JT3lfZ1RzZWhVX2xKM3h6VQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxORlRtVndzLTFsUlpvc0x2a25PYjM2Tk9zTkZaa3RpYjZiZjBHM0x0Y0dicGNfU0w3RlpuUUJyLXBsLW9LbWxGOS03bUtkZXlVZWRCU2dQcnJfZFZiVlFUX1FuZTNtb3Q4MWlBa3Q0eGxhVjRhcVYwRTQxMl9CcmhzcXdxR0oxTzZiV3RLa2JmalFfQ3k3dkxKbG13ZUJIalNKX2toTTA1bzFuVlZfakgta0N6N2I3cEFmVGRCajBTamdwZWdIZC15a3AteXNqVGNxUnRrcllJZlM3dlhqckF5YWtPX2RMMmxvYlg4VktQRDY5NGU5dlNodDBZSGVyRFplOUU4S0ZSTkVxMU05anhxQ25kNDg2UktiRzJhY0pXaV9IWjN3V0RpdGJIcm3SAbICQVVfeXFMTVZqY0hQM2xfb21udTlsb3FlRVlFck44ZDl6M25iaXhUY3VUalRFRDVtVU9NTU41SnhTT0Z3SmZOblBlQl9ieFNpZXBCck1JdllFbmE0ci1La3VkX0k1VnA2cnRsTEpHcUlZS2dKNGVDRnUxMzhGU3BXa2lnMzd2OV9zODBHQWx6V0V1T2E2Yll1bFg3NEd4aE04MjVfRDFPUkdicG9JREc3MjJ0dm9HUHg1MEtOU2RaLXoyMFYzNEs2aV9IazNKWHlLNnhfRWRvS2hkaTAzWDFyODI0OXRyVnNlS3NlZlhWLVdoNWt5T3ExWmJqR2MzYXBSN0RrUjRlekJXZlAzUlR5UjlMVVlCbzl4bXNzZU1NMDJoSGQyaWxUNEVyNGZhYUw0OG9CSFhRczlR?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "27d3fa912a7ecf66",
-      "headline": "Project Overview ‹ 12 Predictions for AI 2027",
-      "category": "general",
-      "publishedAt": "2026-12-29T19:41:55.000Z",
-      "score": 0.4739,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "d8fc9db9e6beebd8",
-          "headline": "Project Overview ‹ 12 Predictions for AI 2027",
-          "source": "MIT Media Lab",
-          "domain": "unknown-mit-media-lab",
-          "category": "general",
-          "publishedAt": "2026-12-29T19:41:55.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a2ZiUklCdlFxdWo0RU9zaW02dG9EUlU0WDBhZW9FUE5aNDNhZUgtbUw5aExyTXZJQ0VXVnZYZlJUUFVBeWNONnBhSlVNNy13VldOeXlUc3pzZTNvSzZzYnNtdXF2LVE5S0pTM0w4NA?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "7176cfde009aad0b",
-      "headline": "Federated LLM Tuning Reports Higher Accuracy With Gradient Masking",
+      "id": "0b42d3af1fdb8438",
+      "headline": "Blinded Panel Finds LLM Triage Performance Varied in Sleeve Surgery Advice",
       "category": "models",
-      "publishedAt": "2026-12-29T19:31:51.000Z",
-      "score": 0.4712,
+      "publishedAt": "2026-12-30T06:15:11.000Z",
+      "score": 0.4722,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "39798049e60c514c",
-          "headline": "Federated LLM Tuning Reports Higher Accuracy With Gradient Masking",
+          "id": "935f58effb0f95f9",
+          "headline": "Blinded Panel Finds LLM Triage Performance Varied in Sleeve Surgery Advice",
           "source": "Bioengineer.org",
           "domain": "unknown-bioengineer-org",
           "category": "models",
-          "publishedAt": "2026-12-29T19:31:51.000Z",
+          "publishedAt": "2026-12-30T06:15:11.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTGdIQmgzQWRwTzY1UWpLcEtuRFJmdmpoRHphSDdvdkhHaWZWOHQ4eUpnUVNQcnZIYVNaWkRON09QQjU4QjJCU0R6dnZnMGVOeWdLWWNPZ2FLdFdMeS1TdzVsbUduMzRrT2ZveW5rSjA2WEdCTmpVNEtIdHM2ektfN290blFwRGVZRW8yMk5ZbUpYaHBHMnc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakRoRmk5VmdJYnJjVjJYWEprbVdfMzlfdW5PSkxrXzBWWkJlQ3ZFc0ZCTnp0aUVGc3E3b1MyaS1nTzBVdFdsdFdwREpvdmtCSzl4dGh2WGpmWHkxSVhlRjdGcUNkVmtkWFpNRzdxWTc0TTZhRWFzdF9ta010alFYVDNMRG9ISDlyS2ZDZG9zWTlFZ1Q1RHE1OGpHcmNxUzhN?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "dded6e00e39e6024",
-      "headline": "Aurelie Herbelot builds tiny chatbots from scratch to challenge monolithic LLMs",
-      "category": "models",
-      "publishedAt": "2026-12-29T19:31:04.000Z",
-      "score": 0.471,
+      "id": "13822393875650e4",
+      "headline": "South Korea’s certificates for high-impact AI products get no expiry date and no repeat audits, guide says",
+      "category": "general",
+      "publishedAt": "2026-12-30T06:02:30.000Z",
+      "score": 0.4688,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "cf8cd3f3fae0ab33",
-          "headline": "Aurelie Herbelot builds tiny chatbots from scratch to challenge monolithic LLMs",
-          "source": "news.lavx.hu",
-          "domain": "unknown-news-lavx-hu",
-          "category": "models",
-          "publishedAt": "2026-12-29T19:31:04.000Z",
+          "id": "ec7d6d9c1d0158d8",
+          "headline": "South Korea’s certificates for high-impact AI products get no expiry date and no repeat audits, guide says",
+          "source": "CASRAI",
+          "domain": "unknown-casrai",
+          "category": "general",
+          "publishedAt": "2026-12-30T06:02:30.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWnpVRlViYmgxTXhJSXFfWXE3VFV1QklTZGFha1ljZFlMbzZIMmpVU2E5ZVhoTlJQUE91RzZhOGQ2OTFlWG5qWVBiMHExRDRFUUt5bmF4cE5UOTJaNjk1akFPSVZvRVFiYXJKS3BNcDJpdEp1bFBJNmpxTmJsck1IT1RWR2xhdlZubXJQRGplVWFzZUNEV3hkMnJCWkV3TTYwX1p2QTZIRl9wYWFu?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTc5eUpOYVVwUjR3a0FlckQ2MndfYktqMGstdWcxSGhlNkllNlZLREJ6VVZJdnowMHhTT1JxenRMT0I4X0pjdmxwRXliNy1GUFJQcHRVODhCaGRtamIteENSWWNKWm9wT2k2Uk1sQkFmN0lwUUcxaUNGQ1lzNmFncHRXZWJPMThSTkd2NA?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "303c8172c622ba79",
-      "headline": "Someone used Gemini 4 Neon to make Super Mario Bros. play itself with a neural network",
+      "id": "7cacf7011165a6cb",
+      "headline": "How an AI ‘nowcast’ could make our flights less turbulent",
+      "category": "general",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
+      "score": 0.4681,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "2c6ca42b7d48c8af",
+          "headline": "How an AI ‘nowcast’ could make our flights less turbulent",
+          "source": "The Guardian",
+          "domain": "unknown-the-guardian",
+          "category": "general",
+          "publishedAt": "2026-12-30T06:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSF9JY3dYOFVhN2NKeU94MVBXZkhzMTgza19pLXpUUjlqZjZjenp6dkhFYWFWZnVuTzRpVExqTm4zbU9tQ19sNkN4ZWFoLTEtT0NlajVQNkI5bkZYUUs0UGZiRWhHODNVdEVGOXdQRjNPTlN2RjJVNGdhV1VrVk9Yc2NzMEJkam16WG5XWjgwU0hxUG5WYWREdkEzRVkxUG40QmpwUG9n?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "085cabc490443721",
+      "headline": "AI agents are planning their own weddings. What they need is rules",
+      "category": "general",
+      "publishedAt": "2026-12-30T05:46:37.000Z",
+      "score": 0.4646,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "1c1e9de9731713b2",
+          "headline": "AI agents are planning their own weddings. What they need is rules",
+          "source": "The Observer",
+          "domain": "unknown-the-observer",
+          "category": "general",
+          "publishedAt": "2026-12-30T05:46:37.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQU9VRE9KYU96ZGJnR0VpdDg0WlhBcERqdFUwcEtITEJEZm45Q1N4SmtjaU9KN2diVENXV3h4LU9scVJ0S210YUhKaThpLTV0cTlqYmF0eG9sWHFqcDVhRFNTYUVBUWRScHZyLUJvODJkS1IwbG1tU1FSck0wY2hFamhHUFg1YTZrbk9NSDhaZDRFYlN4UDB2a29ZZ2JCUU5Rc2F1ZUNvbUhlYXdtNU9TUG9LNXRzNEFULVdxdQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "94c7dbc0cee92017",
+      "headline": "Google says hacker stole code of two Gemini AI models in data breach",
       "category": "models",
-      "publishedAt": "2026-12-29T19:14:25.000Z",
-      "score": 0.4666,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "f2b6667646971931",
-          "headline": "Someone used Gemini 4 Neon to make Super Mario Bros. play itself with a neural network",
-          "source": "XDA",
-          "domain": "unknown-xda",
-          "category": "models",
-          "publishedAt": "2026-12-29T19:14:25.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSmJXdWNlaFBiaTRQTmk4TkxFbGYtWWlPWmY2ZF9meXdRdXczWVpMUThHZWdyc3ZTcjR4dXhYcURkdV9JSWVaRTV2TDF3RzczQzJRQWh5Ny1YZmhEREhaVF9VWEN1NzZHOE9QN2RLTnl0NDNUWTIzT0ZOSGxfU2RPX3hLZXVrZGZNdmpMSWEwYkZWb3RGTGpWT1A2VWlDai1lcGJRX2diV2JtNUpGSHB6RGJLNVlZdXdN?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "10d3097e325b5a82",
-      "headline": "Swapped definitions reveal AI labelers may follow names, not rules",
-      "category": "general",
-      "publishedAt": "2026-12-29T19:04:36.000Z",
-      "score": 0.464,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "10a322c90b82607b",
-          "headline": "Swapped definitions reveal AI labelers may follow names, not rules",
-          "source": "news.lavx.hu",
-          "domain": "unknown-news-lavx-hu",
-          "category": "general",
-          "publishedAt": "2026-12-29T19:04:36.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQUhQWUVRQlMwUUYzdUJ2Tk9SSkFCTDZSVnY2NWFpTUdNUUZYVjREMjUtMFl2RFVDNHAtTU1ZdFZrNDB5blZiWmxCdEhKOXhIMF9ic0IxYTFENXVsTzUwazVKUF9COTBGNVljZWVEMzlobzEtcHBlbzdrb2p5WFlfVkEwalU4bGoyVE1kY0EyQWFTVkk1ZW9HWWVR?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "d1597d8d7e1351af",
-      "headline": "What Universities Must Teach Students in the AI Era",
-      "category": "general",
-      "publishedAt": "2026-12-29T18:51:55.000Z",
-      "score": 0.4608,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "fa22e38464e70b8a",
-          "headline": "What Universities Must Teach Students in the AI Era",
-          "source": "Time Magazine",
-          "domain": "unknown-time-magazine",
-          "category": "general",
-          "publishedAt": "2026-12-29T18:51:55.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGNWOHZMbjZWMmRjTWNod3A1NWQ5V1d4VlpQM1V4eUpNUHZZcmVwSjAzenhULTFWb2dhOEZXb0tIZW4yU3dBaXRIS3BUMFVJa1drYUVGaF9xWWxRRlEwVHZidmpjTWN2VGY0S0VabUhqdmlSUTNkeFhtN0QzcV9fYnpQSmxpc0Y1aXBoZEU2SkNJQQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "5cc81f6a4fe57a3b",
-      "headline": "Wand AI buys Quantillium to support AI-led company research and credit checks",
-      "category": "general",
-      "publishedAt": "2026-12-29T18:32:08.000Z",
-      "score": 0.4557,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "63e9f36251f33e35",
-          "headline": "Wand AI buys Quantillium to support AI-led company research and credit checks",
-          "source": "Superpower Daily",
-          "domain": "unknown-superpower-daily",
-          "category": "general",
-          "publishedAt": "2026-12-29T18:32:08.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaTdObG9jTG04a0syOV96LTNucjVvY0tOMURQVU9PZXRtR3poVml0OUtibjFFLWI3UnN5MTYzcWhac2hoMEF3WXoxaDVwZGQ5ZTRNZWlWaElJR2dmWGx0d0o5M3BVcllUTjh0VHB2TGFsbWxBaWhRbFExdEx0eEgxX1FZWC1EUEc5RGprUEtaQ19VR1l1cGk4ZFZEMHhxclNSb0hQcVZiNDk5clE5RDl5ZA?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "c77a99794c34641a",
-      "headline": "CodeWM-RL Trains Small LLMs to Write Executable World Models",
-      "category": "models",
-      "publishedAt": "2026-12-29T18:30:06.000Z",
-      "score": 0.5385,
-      "publisherCount": 2,
+      "publishedAt": "2026-12-30T05:45:00.000Z",
+      "score": 0.8809,
+      "publisherCount": 13,
       "featured": true,
       "lead": true,
       "articles": [
         {
-          "id": "9262b50c40e48cf5",
-          "headline": "CodeWM-RL Trains Small LLMs to Write Executable World Models",
-          "source": "Emergent",
-          "domain": "unknown-emergent",
+          "id": "b2799fa27ad33f81",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "bworldonline.com",
+          "domain": "bworldonline.com",
           "category": "models",
-          "publishedAt": "2026-12-29T18:30:06.000Z",
+          "publishedAt": "2026-12-30T05:45:00.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dmI3WjhLMzVZNF92a19iWjJLck8xYUlQWG9FWGRYSFo2VnJDaUg1cHVIWGZJalZXRmZqaXVHWHRXUEJqYlZFVkYxcE1wcEFId0FnU2VlSG1mSDhpSkxXcXFrdHU4Z3ZvbzhPWnFSOGx3VlZ3UjY2eg?oc=5",
-          "provider": "google-news"
+          "url": "https://bworldonline.com/technology/2026/12/30/803979/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+          "provider": "gdelt"
         },
         {
-          "id": "b51da73ef3ff5e98",
-          "headline": "CodeWM-RL Trains 4B LLMs to Write Executable World Models, 9B Build Matches Zero-Shot DeepSeek-V3",
-          "source": "AI Weekly",
-          "domain": "unknown-ai-weekly",
+          "id": "eaf5ed1700047e7e",
+          "headline": "Google says hacker stole code of two Gemini AI models",
+          "source": "itnews.com.au",
+          "domain": "itnews.com.au",
           "category": "models",
-          "publishedAt": "2026-12-29T16:57:41.000Z",
+          "publishedAt": "2026-12-30T00:30:00.000Z",
           "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXgtMDNRQ2l3LS1qU3dfb3AzMDM3VjRSSXlua3ZMbWZwbW1taWVXN1VUXzRWdFdrOG9DZnBhaXRhT2gyNFFsbzBXLTFMWS1nVVpQSUNoaFNhdGduTTVrSWxJaHVxNHZDenlwcUYyX0NZWG05UUVQR3ZRRmR0czJOSERTaTFObnhSdWhIRVVPMnJ4Nmt3Mlk5Y0lld0U2OHpzMUptRUh3T0VyZw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "82b55176b49863d4",
-      "headline": "AI cryptography crisis looms over 2027",
-      "category": "general",
-      "publishedAt": "2026-12-29T18:03:14.000Z",
-      "score": 0.4485,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
+          "imageUrl": "https://i.nextmedia.com.au/News/googleheadquarters.jpg",
+          "url": "https://itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+          "provider": "gdelt"
+        },
         {
-          "id": "73e3b8233c32ebcf",
-          "headline": "AI cryptography crisis looms over 2027",
-          "source": "Barracuda Blog",
-          "domain": "unknown-barracuda-blog",
-          "category": "general",
-          "publishedAt": "2026-12-29T18:03:14.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTHZfQ29fRnlaeS1oOTNSY3JaS2VIS0hyTHNYdWdmYVJwcFdaczhfTk5OSmNzUmE1VEJEdk1sUms5RkY5MjJOSmc5Y0JMNFQxSTVuQVdnUlVWQ3dndl9OWDVUTEtHcHZTbkhYUDlMcGhKZUNPQkpkTGlJRkFsRmhHVlpB?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "69dd7473c086085c",
-      "headline": "Gemini Code Breach: 2 Models Hit on Dec. 24-25",
-      "category": "models",
-      "publishedAt": "2026-12-29T17:50:42.000Z",
-      "score": 0.4455,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "f519f4aa1c01b6ad",
-          "headline": "Gemini Code Breach: 2 Models Hit on Dec. 24-25",
-          "source": "shattered.io",
-          "domain": "unknown-shattered-io",
+          "id": "6e4c6c709bcfdc06",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "freemalaysiatoday.com",
+          "domain": "freemalaysiatoday.com",
           "category": "models",
-          "publishedAt": "2026-12-29T17:50:42.000Z",
+          "publishedAt": "2026-12-29T23:30:00.000Z",
           "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlJ6RlM0ckl2Tlcwbjd5dWcxS2p4dFdyZDgtb2VNblVRem5LbUJPcmpTaWd6VEpWTE9Lc2hhWUJQR0FmV052TmttYUd6TEhuQTBVSGRGNXlUVElVaC10dHMycnpBTzlZR3h3Tjlkd1B0MlNobDVNZWxmT0ppSDlmYWJWN05KaE9pZkZmZm5CdmJjVGdWYjAtblE5bUFkM2pT?oc=5",
-          "provider": "google-news"
+          "imageUrl": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/08/e1c8acb9-google-gemini.jpg",
+          "url": "https://freemalaysiatoday.com/category/business/2026/12/30/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "bb91d6a80e639ffc",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "channelnewsasia.com",
+          "domain": "channelnewsasia.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T23:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--bb-rvyA6--/c_crop,h_450,w_800,x_0,y_41/c_fill,g_auto,h_338,w_600/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T221309Z_3_LYNXMPEMBS11J_RTROPTP_3_TECH-USA-GERMANY-GOOGLE.JPG?itok=hJUeGNvx",
+          "url": "https://channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
+          "provider": "gdelt"
+        },
+        {
+          "id": "de79d12951bf5062",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "bdnews24.com",
+          "domain": "bdnews24.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T22:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://media.assettype.com/bdnews24-english/2026-08-19/v2z58b9u/bdnews24_default_social_strip.jpg",
+          "url": "https://bdnews24.com/technology/0f63k29r71",
+          "provider": "gdelt"
+        },
+        {
+          "id": "2e4a2269f9859d38",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "geo.tv",
+          "domain": "geo.tv",
+          "category": "models",
+          "publishedAt": "2026-12-29T22:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.geo.tv/assets/uploads/updates/2026-12-29/696972_111057_updates.jpg",
+          "url": "https://geo.tv/latest/696972-google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "871496b7ac8dfe33",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "nbcnews.com",
+          "domain": "nbcnews.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T22:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-09/260918-gemini-ai-vsb-1955-63a238.jpg",
+          "url": "https://nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+          "provider": "gdelt"
+        },
+        {
+          "id": "751c288af2e9a17e",
+          "headline": "Google Says Hacker Stole Code of 2 Gemini AI Models in Data Breach",
+          "source": "english.aawsat.com",
+          "domain": "english.aawsat.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1929606_0.jpeg.webp?VersionId=EfnImBCwDI8eWgMZCCfBH4uvmnyXRh2h",
+          "url": "https://english.aawsat.com/technology/5358219-google-says-hacker-stole-code-2-gemini-ai-models-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "e2cce12f7e9d61ff",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "lufkindailynews.com",
+          "domain": "lufkindailynews.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/0/9f/09f6d3e9-5b25-5fe4-8ebb-fb259e36a01f/6b33cf859482d.image.jpg?crop=1763%2C926%2C0%2C125",
+          "url": "https://lufkindailynews.com/news_reuters/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach/article_37104ce0-5d51-569b-811f-927a7a14f900.html",
+          "provider": "gdelt"
+        },
+        {
+          "id": "a3b02f5f6c5aed32",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "abc.net.au",
+          "domain": "abc.net.au",
+          "category": "models",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://live-production.wcms.abc-cdn.net.au/505218c3be944530aaddf3f2462a5fc8?impolicy=wcms_watermark_news&cropH=1687&cropW=3000&xPos=0&yPos=202&imformat=generic",
+          "url": "https://abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+          "provider": "gdelt"
+        },
+        {
+          "id": "2a848c3a872dc5b2",
+          "headline": "Google says hacker stole code of two Gemini AI models",
+          "source": "odt.co.nz",
+          "domain": "odt.co.nz",
+          "category": "models",
+          "publishedAt": "2026-12-29T20:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://images.odt.co.nz/view/acePublic/alias/contentid/1w3hiru6m58nekadq8t/0/gettyimages-2309960642-594x594-jpg.jpeg?f=3%3A2",
+          "url": "https://odt.co.nz/business/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-lvbredqi",
+          "provider": "gdelt"
+        },
+        {
+          "id": "e766cf34fb2293fd",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "rnz.co.nz",
+          "domain": "rnz.co.nz",
+          "category": "models",
+          "publishedAt": "2026-12-29T20:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--6NkaGc5V--/t_tohu-badge-facebook/f_auto/q_auto/4JOC8CQ_AFP__20260517__dellatorre_notitle260517_npPgE__v1__HighRes__AnthropicClaudeAiProduct_jpg",
+          "url": "https://rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+          "provider": "gdelt"
+        },
+        {
+          "id": "29aab6b89a5753d2",
+          "headline": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "livemint.com",
+          "domain": "livemint.com",
+          "category": "models",
+          "publishedAt": "2026-12-29T19:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/06/600x338/company_4_1733465206851_1733465215415.png",
+          "url": "https://livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+          "provider": "gdelt"
         }
       ],
       "briefing": null
     },
     {
-      "id": "09a6b8154f834f23",
-      "headline": "Aerial Images Reveal Building Attributes",
+      "id": "c3556716b862fb05",
+      "headline": "My Say: Condiment or broth? Layering efficiency gains and value creation in AI adoption",
       "category": "general",
-      "publishedAt": "2026-12-29T17:48:00.000Z",
-      "score": 0.4448,
+      "publishedAt": "2026-12-30T05:30:00.000Z",
+      "score": 0.4603,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "43c96c4974922e93",
-          "headline": "Aerial Images Reveal Building Attributes",
-          "source": "Mirage News",
-          "domain": "unknown-mirage-news",
+          "id": "01092aaf41274baf",
+          "headline": "My Say: Condiment or broth? Layering efficiency gains and value creation in AI adoption",
+          "source": "The Edge Malaysia",
+          "domain": "unknown-the-edge-malaysia",
           "category": "general",
-          "publishedAt": "2026-12-29T17:48:00.000Z",
+          "publishedAt": "2026-12-30T05:30:00.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTBic0g0eHlJOHhDX1JoWmFlWlJsVzdVQXliMEp1bkNMcldrNXJHNzNCMEtka2RCYzNEbUFXNngtT2xxc1hqSjhWRGVpaEdFb213Q0dtR2ZGV2s1c2ZtUDRFcFlNNm5oTHBrQjFib3ZweWFDSFNOeHdMVDRRNUt6X2Zn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JUzJ4LWh1ZGtheFNsNk1SNER3eTNsOXlURVZ5eG1DLVMxVlBQWTlubFA5Tnh5bUVhNzBJUlo3NW9PMXZSWWpQS0h1ME5rOW5V?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "c0352b59f0247b6a",
-      "headline": "Geekom A10 Mega can run 100B-parameter LLMs with 192 GB RAM",
+      "id": "71535c5c1dba50bd",
+      "headline": "Anthropic Ends Claude Tracking Test After Privacy Backlash",
       "category": "models",
-      "publishedAt": "2026-12-29T17:47:07.000Z",
+      "publishedAt": "2026-12-30T05:18:52.000Z",
+      "score": 0.4575,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "2f44f990fbd0ddd9",
+          "headline": "Anthropic Ends Claude Tracking Test After Privacy Backlash",
+          "source": "Forbes Middle East",
+          "domain": "unknown-forbes-middle-east",
+          "category": "models",
+          "publishedAt": "2026-12-30T05:18:52.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOalhONGFwR2E0bldLekhCemJjTTNFcC1PbkZKS2NPSUZSSkliWUExSW5YWXdkaE11VFZlSmQ0RWZ6ckxEV1h2ZHpZMjczbWp3QzdPNDlOMHdKeUJfXzNHcDZBbUJhTDZEZGw3bDRIVFI1MXU1b1dNcjVBVzh1dGZYdm1WbG1mTzh3bU96Z1FSbU9CcFlWX3dlSFFSUkRsbGxfaFBOMmp1QmVGR09SajVxUzhvbVBRMTJNVE4zc212MmNYWXlYdnpGcmxkY09zbE8zZVdBUTB6VmNBem9fYmhmVC1KbmVna1NHTVN5UDl5S2M?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "055f8a997d633a13",
+      "headline": "The LLM Should Write the Machine, Not Be the Machine: Why Pure-Agent AI SOCs Will Lose",
+      "category": "models",
+      "publishedAt": "2026-12-30T05:13:20.000Z",
+      "score": 0.4561,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "efdd9c25d0510f95",
+          "headline": "The LLM Should Write the Machine, Not Be the Machine: Why Pure-Agent AI SOCs Will Lose",
+          "source": "Security Boulevard",
+          "domain": "unknown-security-boulevard",
+          "category": "models",
+          "publishedAt": "2026-12-30T05:13:20.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRUJSbWZ3Qk1SaTVEMC01b1VtZEt2OUFuZWoxbXJnSnNjX2pXTkktNU1RckdqMnl6ZWNRTGNFSnIzaWZvaXQxNklVRS10TEU4TmVDNXJEMHZHV0djYUlXcHRmdmR3TXM0cHFyeUZjc0dWLWhPQ25vT0RKMWpTMms0VFNRbDVLSGhnQV9Gb0wyMW9SdVFtaHAtNDNILVZVOEpSTTVSZzdCcUw4OEtTZk0wMjhxYTRBWEItT2FKeVNPVmd1c2M?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "972845469ef68b27",
+      "headline": "AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks",
+      "category": "policy",
+      "publishedAt": "2026-12-30T05:01:00.000Z",
+      "score": 0.453,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "eb5f39a82e026bad",
+          "headline": "AI Adoption Is Not Shaping Up Like Past Technological Leaps for Banks",
+          "source": "The Daily Upside",
+          "domain": "unknown-the-daily-upside",
+          "category": "policy",
+          "publishedAt": "2026-12-30T05:01:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRTdUMEJvbDdYOEtlam5aRXFhZU5KaGlCTWVUaDlGQjh2TlROcUhEN3Z3Z1BKWUVOeWVsMHBnTUM3WVRzaVJxQ2doYTBKWVhNc0VNV29JSTlGWng4dVVNajZYdE1fdlBzYU05ZHJDc2NaNjVSQThQSkZiamNzN0l0QV9SckdERm92Y2d4YWd1S3VmUHVjSUk1QVR1OXhWU3p5a2ZwU2NUbklONWtuZ3hZMTQxZ3JIQVdkYnhocVhTQjU4aFdCYTduQjV5UGJkUmFFMXc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "d6cb86088a4f12b4",
+      "headline": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "category": "models",
+      "publishedAt": "2026-12-30T05:00:04.000Z",
+      "score": 0.4528,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "635fdcc39cd89652",
+          "headline": "Security teams rate human threat hunters above LLMs for catching new attacks",
+          "source": "Help Net Security",
+          "domain": "unknown-help-net-security",
+          "category": "models",
+          "publishedAt": "2026-12-30T05:00:04.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYm9MSHo4dnhyeE8xNzZJc1pfd1QxM1Y3UWp3UmRscFFYM1NXb2Y1WGtSZFlfSjI3c1N5N0pFU3VLYmJ4VzU0QWVfdnhuTHhXMzJDV2hUcVA0YVBkajI1R1ZLS0lPOXA2VkJQVWpQUmxPNVVkNVBSQmprbFRMRUxpOTV3?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "51cc63cbe94eb8e3",
+      "headline": "Oxford AI Heart Scans Reveal Hidden Inflammation",
+      "category": "general",
+      "publishedAt": "2026-12-30T04:50:03.000Z",
+      "score": 0.4503,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "4bef51784ee96020",
+          "headline": "Oxford AI Heart Scans Reveal Hidden Inflammation",
+          "source": "remio",
+          "domain": "unknown-remio",
+          "category": "general",
+          "publishedAt": "2026-12-30T04:50:03.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOUdYT1k4eGMxakoxRjlkYzBfc2VnOTZMeVNldVlISnlrYmdiemhmSmkyNS1qLXhYRktPYVZ0MlR5cUJkUWVfTWhBVWhPSHAxQ0xrbUU4X1dqRW5fb29KMnJydEM2Z2xnY3BlVFhUNXZ2aDdyMU82UXRfLWZLcUhIQ2ZZT00?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "f09ad9f6623f37e6",
+      "headline": "AI in Security Operations: Use LLMs to Build Playbooks, Not Investigate Every Alert",
+      "category": "models",
+      "publishedAt": "2026-12-30T04:32:06.000Z",
+      "score": 0.4459,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "d4344dc3c59ffad5",
+          "headline": "AI in Security Operations: Use LLMs to Build Playbooks, Not Investigate Every Alert",
+          "source": "Windows Forum",
+          "domain": "unknown-windows-forum",
+          "category": "models",
+          "publishedAt": "2026-12-30T04:32:06.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaUxJVXB3dFJVaEZzUU81WVRfQ3l3OV9fMlJLWjdaVVZJQm40OEtPdVhCY2hSeW54RGpqQ2pkU3JGTDBVX1B3Q3dfQzRfVURETFlhUEMxS0pHaUY3RFQ4UG1hSXoxbzYwRzB5bEduT0RPMlNlYlpXbmEtRWxDR3JuMzI1d2d6Sm5HUjVIYWhXZ0V5QXNPc2doMWtTQURWZXJER1VfZ1ZRUFhUa2VWZHhTZ3RNU25MQm5Kd2lB?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "1617df9c96c74ed3",
+      "headline": "IIIT Surat, AICTE Offer Free AI Certificate Programme For Engineering Faculty",
+      "category": "general",
+      "publishedAt": "2026-12-30T04:26:59.000Z",
       "score": 0.4446,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "4d881bada833d888",
-          "headline": "Geekom A10 Mega can run 100B-parameter LLMs with 192 GB RAM",
-          "source": "news.lavx.hu",
-          "domain": "unknown-news-lavx-hu",
-          "category": "models",
-          "publishedAt": "2026-12-29T17:47:07.000Z",
+          "id": "6c2035e08e048531",
+          "headline": "IIIT Surat, AICTE Offer Free AI Certificate Programme For Engineering Faculty",
+          "source": "BW Education",
+          "domain": "unknown-bw-education",
+          "category": "general",
+          "publishedAt": "2026-12-30T04:26:59.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDFpMmE0Q1pWZXZUMDRvaDlXNlpaY3dDNGZRRWMxWjZuX0JJUzlrR1p6OHRJQjJoV2NEaUJHbWtDM05iUXN2RFVzdzB2TzJfWk11U0tFaE5wX1RQUUpJdW80SEZCdUZUM25jTFU3dWQ4TEtRa0tESFA1UllnbmVSOHFYREtvQTBtcGdDT0duVEtyQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVTdRR0RROEFDMEk0Wk1FMHlkZ3NOWDRKQTNtZS1hTGlIZWtfNjE2RS1DdVF4clFOeU0tdFJNWFZtVnIyamxraHF5WUNGd1VVZFI5QmJJeDVDLWZSUmpLelBGSmp0NW01OV9wSVZRdXVLQnhfeDJOLUFFcGpucmRlcjlUOWpuQjViMGt6dEMyQVUzV1JlcGpJRDRuNkdDdngteGFFM0tKRmViTzhDT2VNYnRqaVljMWhjQS1V?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "1f19a5eb855a993e",
-      "headline": "Conventional Statistical Models Beat Machine Learning and Deep Survival Models for Predicting Oncologic Outcome in 1,297 Patients With Head and Neck Cancer",
+      "id": "f8b284dc9104ba81",
+      "headline": "Google Labs is betting on small AI experiments to find its next big hit",
       "category": "general",
-      "publishedAt": "2026-12-29T17:39:06.000Z",
-      "score": 0.4427,
+      "publishedAt": "2026-12-30T04:00:00.000Z",
+      "score": 0.4382,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "3923012a543c4c8a",
-          "headline": "Conventional Statistical Models Beat Machine Learning and Deep Survival Models for Predicting Oncologic Outcome in 1,297 Patients With Head and Neck Cancer",
-          "source": "Cureus",
-          "domain": "unknown-cureus",
+          "id": "126879ab1220c0d8",
+          "headline": "Google Labs is betting on small AI experiments to find its next big hit",
+          "source": "latimes.com",
+          "domain": "latimes.com",
           "category": "general",
-          "publishedAt": "2026-12-29T17:39:06.000Z",
+          "publishedAt": "2026-12-30T04:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://california-times-brightspot.s3.amazonaws.com/79/c5/e3fe0060855968835743cbe6df2e/1x-1.jpg",
+          "url": "https://latimes.com/business/story/2026-12-29/google-labs-is-betting-on-small-ai-experiments-to-find-its-next-big-hit",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "ccf5123b9e321818",
+      "headline": "IDF Robotics Branch Starts as China Expands Research",
+      "category": "general",
+      "publishedAt": "2026-12-30T03:47:10.000Z",
+      "score": 0.4352,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "38eabeb0c8f1a358",
+          "headline": "IDF Robotics Branch Starts as China Expands Research",
+          "source": "remio",
+          "domain": "unknown-remio",
+          "category": "general",
+          "publishedAt": "2026-12-30T03:47:10.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOcmlPbzdjS0VZZnhXM2NndWJXN01RcjZaZ2x6a3IyZWl3QWNrcEt2aHZYbGN2ajc5TXdKdFFzbmo4WkZRS2dPT254bW5aTU5oN2hzaXZ3VVpiVTRpSEVMQnRma2tGeXlrWDk0eDg4Tm91RGhEMzB2MzdTOWhZeWJYR1dpTGw4TVYyUHRqVEx4c1AwbzBYTzRVbkFOYk5hYng0U3dvSHBMeEJieEdJYzV4SUZlOXk5bGJHZWNUZjYtMjA2bnVneDFGbmMySjEzaUNoamVhc0Y1X2JHNkUwSUllQW5WMkVSZ3dyLW1GRFQ4eWFsdzN5VDhTUVR0RGhDaUVTRlNSX1JHZXE3TE9WM1VjbEVxNWhCN2dYXy1pTEVR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNDBwcTdOWjNHWEZRcDR5N1lfY2Z5QTc2OVIyUDd0QmNfR0hIU0VwX0tjbnBQM1JpUV9BMGVxTzZsOTI3dVN5ODRFWGhQMGFxUEViYXJobE5QS1dLUGRKZE91aDBOZ2hqN2o0NU42OVYySzJFbFNoUG9YVXNyclByVDJ6Q0tTY1BpNlE?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "0e46ba8f5247f6ab",
-      "headline": "14 Artificial Intelligence Companies to Know in Dubai",
+      "id": "54a585d069c6fd32",
+      "headline": "Financial Data Shows Quantum Kernels Can Match Classical Support Vector Regressor",
       "category": "general",
-      "publishedAt": "2026-12-29T17:25:57.000Z",
-      "score": 0.4395,
+      "publishedAt": "2026-12-30T03:40:31.000Z",
+      "score": 0.4336,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "a286729698a788f9",
-          "headline": "14 Artificial Intelligence Companies to Know in Dubai",
-          "source": "Built In",
-          "domain": "unknown-built-in",
-          "category": "general",
-          "publishedAt": "2026-12-29T17:25:57.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuOHZRSzQwNk55UFBvX1B6c3M2c2lxY21qbml2QXNVUl94eTJDRGpzN25yVU53MExDdm8tMUstNkVVbUR0Qk1vd3FpSG9GUUNEQ0dLNEdRa1ZFNWx2dG9JUA?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "7bd9d1838df0a1b3",
-      "headline": "Popular sugar substitute linked to brain cell damage, increased stroke risk: Study",
-      "category": "research",
-      "publishedAt": "2026-12-29T17:11:11.000Z",
-      "score": 0.436,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "426b15f78674330e",
-          "headline": "Popular sugar substitute linked to brain cell damage, increased stroke risk: Study",
-          "source": "Devdiscourse News",
-          "domain": "devdiscourse.com",
-          "category": "research",
-          "publishedAt": "2026-12-29T17:11:11.000Z",
-          "snippet": "The new laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break…",
-          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fdevnews%2F29_12_2026_22_41_08_3158641.jpg&width=1200",
-          "url": "https://devdiscourse.com/article/health/4026837-popular-sugar-substitute-linked-to-brain-cell-damage-increased-stroke-risk-study",
-          "provider": "feed"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "e4e2ab795da2cd16",
-      "headline": "US STOCKS-Wall St slips as AI jitters, rising yields curb risk appetite",
-      "category": "general",
-      "publishedAt": "2026-12-29T17:09:38.000Z",
-      "score": 0.4357,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "632374a08624234a",
-          "headline": "US STOCKS-Wall St slips as AI jitters, rising yields curb risk appetite",
-          "source": "Devdiscourse News",
-          "domain": "devdiscourse.com",
-          "category": "general",
-          "publishedAt": "2026-12-29T17:09:38.000Z",
-          "snippet": "Wall Street's main indexes fell on Tuesday, with tech megacaps leading declines as nervousness over the AI trade was compounded by rising Treasury yields, while US military strikes in Cuba added to…",
-          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fimagegallery%2F25_06_2019_19_12_06_3802569.jpg&width=1200",
-          "url": "https://devdiscourse.com/article/international/4026835-us-stocks-wall-st-slips-as-ai-jitters-rising-yields-curb-risk-appetite",
-          "provider": "feed"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "8abeed32602d4cbe",
-      "headline": "Prayagraj: Police detain teacher-recruitment aspirants protesting over alleged AI-generated question papers",
-      "category": "research",
-      "publishedAt": "2026-12-29T17:09:05.000Z",
-      "score": 0.4356,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ac4efb1b0805d14e",
-          "headline": "Prayagraj: Police detain teacher-recruitment aspirants protesting over alleged AI-generated question papers",
-          "source": "Devdiscourse News",
-          "domain": "devdiscourse.com",
-          "category": "research",
-          "publishedAt": "2026-12-29T17:09:05.000Z",
-          "snippet": "Police on Tuesday detained teacher-recruitment aspirants protesting outside the Education Service Selection Commission in Prayagraj, demanding a re-examination over allegations that the TGT-PGT…",
-          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fdevnews%2F29_12_2026_22_39_01_7644761.jpg&width=1200",
-          "url": "https://devdiscourse.com/article/headlines/4026834-prayagraj-police-detain-teacher-recruitment-aspirants-protesting-over-alleged-ai-generated-question-papers",
-          "provider": "feed"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "e31d088f1189a4bc",
-      "headline": "Neural Networks Predict 3D Photonic Processor Response",
-      "category": "general",
-      "publishedAt": "2026-12-29T17:03:34.000Z",
-      "score": 0.4343,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "3691cb3d821422c7",
-          "headline": "Neural Networks Predict 3D Photonic Processor Response",
+          "id": "110987986062f355",
+          "headline": "Financial Data Shows Quantum Kernels Can Match Classical Support Vector Regressor",
           "source": "Quantum Zeitgeist",
           "domain": "unknown-quantum-zeitgeist",
           "category": "general",
-          "publishedAt": "2026-12-29T17:03:34.000Z",
+          "publishedAt": "2026-12-30T03:40:31.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVlVYXlNYW5fZHF1Y2tzS1VtN0FmVnFTNkR0M0Znb3U5ZW04OTFLWDBlLUJ2bnFJN0dneUpyczNxVE5aTUkxTUVkRXNxelJVLUlRU3RESEFPN3AxZzBwOC1ieXNQTURCZXM5VW0zeXljdnFxMGRTbklESTMyMkE1VEZUS0Z4MGxhR1dJcg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PTlJIaFBYXzFqZVZCd21hT2xOcW1rRHJtZlBTZHZ1b0Z5ak5ZTUZTcG5UZ2NQYUVqMUV6WnVITXgxZ3VRT01KZmU0U1g4OFVOa3A0RHFaRUdzVTJ3UGh5NHp6OGpFM19WN1d2dDd1Mnpmc05WakNYUWx0NXU?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "73bd060520c27f83",
-      "headline": "IIT Ropar's DeployAI Winter School concludes with focus on real-world AI applications",
-      "category": "general",
-      "publishedAt": "2026-12-29T16:57:14.000Z",
-      "score": 0.4328,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "4331659334add764",
-          "headline": "IIT Ropar's DeployAI Winter School concludes with focus on real-world AI applications",
-          "source": ":: India News Calling ::",
-          "domain": "unknown-india-news-calling",
-          "category": "general",
-          "publishedAt": "2026-12-29T16:57:14.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZnh5MXVtcmtnelJ3ZDFDUWpnUHh1dVBYSmhKb09MQmZuelhsNkJ5aWswc0lEdzBnNVlWOWRncWFMOTZYR1BfRTRSeGZKNEZ6bENXaVF6ZkdBVzM2UUNTX1g5bHVfVGQxV3ZjeTNOemNnNC1Jbk1iUTlSQWJUVG5RV19vNnpxcEFZR1lJbC1yNVViamczTVRjWW92OEpfcEk2NU80RDRpbGRvSG9qcXRUaFc0eHl2dl9QVXFBLUlCZlZnRldVTW1jUXRJcHVWZDNHc18zRldyZnc0UzhUU1BVUFZ4dw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "0447750adec5b8dc",
-      "headline": "Sony Interactive Entertainment Notifies Users of AI Training Terms",
-      "category": "general",
-      "publishedAt": "2026-12-29T16:52:04.000Z",
-      "score": 0.4316,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "f418472ed923c9de",
-          "headline": "Sony Interactive Entertainment Notifies Users of AI Training Terms",
-          "source": "Unite.AI",
-          "domain": "unknown-unite-ai",
-          "category": "general",
-          "publishedAt": "2026-12-29T16:52:04.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3VNd2U5QnZMZjI1aDhSZUtkNXlPaVVCdE0yTTZON2Vid19aQ0ZtTGw0ek1lR0dqX3RfanhydmQ3bDdkNk1VR1ZKTEJaWVhreTZnbW84cXI4UVlRZ0FaOHI3eU1FV0NJUExTV051eGNlTlFYMzJFQlpvcFVXYXBoVTJFbGRNTDlielNWcXgyeUxSUQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "eda745bbddabe130",
-      "headline": "Reuse Layer: What compounds when AI engineers leave the room",
-      "category": "general",
-      "publishedAt": "2026-12-29T16:52:04.000Z",
-      "score": 0.4316,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "9d79c579e266c7a0",
-          "headline": "Reuse Layer: What compounds when AI engineers leave the room",
-          "source": "Amazon Web Services",
-          "domain": "unknown-amazon-web-services",
-          "category": "general",
-          "publishedAt": "2026-12-29T16:52:04.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbG5WaHQ2VG5iOGp4NHFVVlVSeUVYRkJqbGVVTlpqVFVnazNibE11VEdSS3BCQ05UZE5RSUJ1Q0Zia2xpY3VZRFduYjFRcFNEcmlKS1pfQnE1T1NTSXZ3UlFtaTJUbHg4Mmt0U2wwSVE0NlhXQm5PeWZDanduWjVDODJVbm9YdUswbFJSVXhmZUZnZzM1d2xmZnQ0czdMczZ3Wm1CRzI5bEpjUQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "b5e51fdd7a566527",
-      "headline": "Advances in AI — December 2026",
-      "category": "general",
-      "publishedAt": "2026-12-29T16:50:01.000Z",
-      "score": 0.4311,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ac1dc559ab2a73a8",
-          "headline": "Advances in AI — December 2026",
-          "source": "Diagnostic Imaging",
-          "domain": "unknown-diagnostic-imaging",
-          "category": "general",
-          "publishedAt": "2026-12-29T16:50:01.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fQWxCcWRCQVRqcTZpVnpvMG5MX0pLbUZjTk1aSzNsYkFuNkNFSFVQWFNSQnFKU1NpMlBtNHJ3OEVNUWltZWxXeU96Z3VSeXFOQ0lfRlBvRTlVdHMzMnN5aS1YUGFndVpqd2gzd2xVRjdNcmEyX0E?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "a43199584f163ca3",
-      "headline": "The Multi-Agent Tax",
-      "category": "general",
-      "publishedAt": "2026-12-29T16:42:55.000Z",
-      "score": 0.4295,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "dcbaea2c26cd2c8a",
-          "headline": "The Multi-Agent Tax",
-          "source": "Communications of the ACM -",
-          "domain": "unknown-communications-of-the-acm",
-          "category": "general",
-          "publishedAt": "2026-12-29T16:42:55.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83bU5ja2RTRlZMT2Z2VjZ5OXdwbEZOYVRsY0w4YnhUbk5jMEZQSDFQWmtNQm5OMmlabWU5anRHMm8xVk1xbFpCYXRsdzIxYmpfSkhZSndBWGJTQjV2NGVN?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "6eec6a655fcb8a92",
-      "headline": "DOCS Deepens AI Partnership to Add Medical Research and UpToDate",
-      "category": "industry",
-      "publishedAt": "2026-12-29T16:30:00.000Z",
-      "score": 0.5099,
-      "publisherCount": 2,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "8f015e37d3c0f0a5",
-          "headline": "DOCS Deepens AI Partnership to Add Medical Research and UpToDate",
-          "source": "Zacks Investment Research",
-          "domain": "unknown-zacks-investment-research",
-          "category": "industry",
-          "publishedAt": "2026-12-29T16:30:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZzE1VG1lNmZ4VUt0Sll4WlhqTk5PZGVWQUxTR2FQQzBVU0Eta2dWanA3bkV3RFlKSG5XR0s5RVJxWmRwNklkLWZtNEhlSDAxaXhsc3VreTZORERrQkxraTNReWZvRFEydUtVckczRW5BOFYyYVo2ZWpFQzUxRjBVUXotZ1pnWXhPQ0pEZnM2M3EyT0hoTnVXcDBBSThoVmRBNnRWWkZDY3JxalYtU3hZTFFtY1VEVXFmdk96cmRmR1k5TTUtY3pzVDBMcVA4ZFhJVFhHZVVmbXJTSFZZREFyS3hOWlhUVjlhMHBNOFlvOWFYVjZfMkw2bWROd3hhMEU?oc=5",
-          "provider": "google-news"
-        },
-        {
-          "id": "54148752d256f160",
-          "headline": "DOCS Deepens AI Partnership to Add Medical Research and UpToDate",
-          "source": "TradingView",
-          "domain": "unknown-tradingview",
-          "category": "industry",
-          "publishedAt": "2026-12-29T15:26:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSFZYYVdJazB4R0ZhblR4LUZkZndwZXNWTE1LNlBFRlpyM2hyQUpiRDRTdUlBTEtqYzdFUTBnTk9qZ3dzTHdZRU92Tm9vUXhjTjUydHd5am9OejBQSHVlYmVzZkRBcktEOEVfbmd0UzZBNUNRMHZ1UjhkV1J4d0JDd21odWMyNXVxSmNWaGIxWkF2TGdKcTFoU0toODlZVVR0QXhCT3hXUzJpS0xWQUttYlY0bDVTSVVydHozbA?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "f2a6da3e52be7ff8",
-      "headline": "Update: Terahertz Spectroscopy",
-      "category": "general",
-      "publishedAt": "2026-12-29T16:07:30.000Z",
-      "score": 0.4216,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "55249587ec3bf91d",
-          "headline": "Update: Terahertz Spectroscopy",
-          "source": "Spectroscopy Online",
-          "domain": "unknown-spectroscopy-online",
-          "category": "general",
-          "publishedAt": "2026-12-29T16:07:30.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qX1g1dWloX25GalRVY0k1OHdiMGgxNW11VmFIN2FVajUxRDRLTll0WHZpNklZZ3AzaDRGZTBNVE1YZHIxNXhCcG9mYm9DNmhpa1d2WXV5el9PY0tXQ09YckYtWHNXTV9COFpIakRrYlpha3QwNWFTUw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "8658276d6c4d8c13",
-      "headline": "From Fitness Bands to Smart Homes: The Data and AI Careers Behind India's Gadget Boom",
-      "category": "policy",
-      "publishedAt": "2026-12-29T16:07:18.000Z",
-      "score": 0.4215,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "56194edbd373ec8a",
-          "headline": "From Fitness Bands to Smart Homes: The Data and AI Careers Behind India's Gadget Boom",
-          "source": "Techloy",
-          "domain": "unknown-techloy",
-          "category": "policy",
-          "publishedAt": "2026-12-29T16:07:18.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVhFSjlwUjk4c1JTTlExaXhEN3k3UmhPdDZBZmZxWXdyRm5LYy13MnBtNnNORVh5dVd6UjEtM0pxV0JtSmZmUFJlX3U3THE3Q2hqUGcwNkdOV3R2LXd6VUs0M1A3T1B6QWtENUNVSWdGR29yZ0N6X3JJNjhqZElET3JuQlJleE16QnJ4enU1M2k4QlNTMEloeGFJdW5TVU5OLUhOR2ppc1Nqbllq?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "d7946a783bac1168",
-      "headline": "15 Enterprise AI Companies in Paris to Know",
-      "category": "general",
-      "publishedAt": "2026-12-29T15:59:59.000Z",
-      "score": 0.4199,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "5ab08594a1f24a7b",
-          "headline": "15 Enterprise AI Companies in Paris to Know",
-          "source": "Built In",
-          "domain": "unknown-built-in",
-          "category": "general",
-          "publishedAt": "2026-12-29T15:59:59.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50S2FEVHpPVGJTQ2hnUW9RODVFUnFEOEJmcU9jTE1EaGZBN0ZvUF9YdXZJeHVkN0tsS2xBWkJCejJEQlpnMmhObjIzdFp0X2NiZzNwRmw1aDdPUEY1Q3ZPb2JjWFNWNjlpckVtTklQWWZVQjI0ZW5UYw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "ed6e2321b032bb0a",
-      "headline": "Code behind Gemini 4 stolen, Google shares few details",
+      "id": "2266bb465fc40a67",
+      "headline": "Sand AI Releases MAGI-2 Open Weights",
       "category": "models",
-      "publishedAt": "2026-12-29T15:59:13.000Z",
-      "score": 0.4198,
+      "publishedAt": "2026-12-30T03:34:24.000Z",
+      "score": 0.4322,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "9802a497431a0ce1",
-          "headline": "Code behind Gemini 4 stolen, Google shares few details",
-          "source": "Techzine Global",
-          "domain": "unknown-techzine-global",
+          "id": "3224e7aed9580040",
+          "headline": "Sand AI Releases MAGI-2 Open Weights",
+          "source": "remio",
+          "domain": "unknown-remio",
           "category": "models",
-          "publishedAt": "2026-12-29T15:59:13.000Z",
+          "publishedAt": "2026-12-30T03:34:24.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYU56U0JTZHA5eWFBSHlYMDR6Q2JZMG8zRkJkYWc3SzlLeEI2N3RCekxBdDdLbDI5RDdPTHNZa19VT3lMWGRwbjVXMUZZX2hVUklkYml5UzdITXdIM2JpYnZZQWhuOUExU0VqTHY1MGdNSzhNVHMwMFhWcUR1X3ZGcUotdUF0UWZXc2pHTnAwQ2YzcXQ2Wi1MV0U1VEx1OGdsN2c?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtbDlyQVpaeVUyd01uSU9qa05LUDlTeG1CaUN0cWo1dnJzR1lCMmR3a3YzOEpOcUxfZ2lCdnF2bE1SeVhtV1VNaFFsaEdJekJEWnV3WjFwZUszM01FZko1dTZqTjhMTmlNd3puQ3VqS1pIalBX?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "dc38032265bee12b",
-      "headline": "Delhi High Court voids judgment written with AI that gave one precedent two opposite meanings",
+      "id": "d20af9c7879f40f1",
+      "headline": "NTU CCDS 2026 Rankings: No. 1 for AI, Top 10 in Computer Science",
       "category": "general",
-      "publishedAt": "2026-12-29T15:53:43.000Z",
-      "score": 0.4186,
+      "publishedAt": "2026-12-30T03:34:13.000Z",
+      "score": 0.4322,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "9a3ce9e4162a14e9",
-          "headline": "Delhi High Court voids judgment written with AI that gave one precedent two opposite meanings",
-          "source": "CASRAI",
-          "domain": "unknown-casrai",
+          "id": "590a5bef7cb78d1f",
+          "headline": "NTU CCDS 2026 Rankings: No. 1 for AI, Top 10 in Computer Science",
+          "source": "Nanyang Technological University - NTU Singapore",
+          "domain": "unknown-nanyang-technological-university-ntu-sin",
           "category": "general",
-          "publishedAt": "2026-12-29T15:53:43.000Z",
+          "publishedAt": "2026-12-30T03:34:13.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEQxS0steTdHNHhETXRock5rSGMwQkVmM3dsV0lUQnAyeGUtaFJOMDNBeGhMdXdVM1c0S3p3aU93b29vaTZuMDJ0bHdHWS1xZG5NcVNQR01FWm5IV0pTRmIxQ3JJeG1MVmg0R3hLRVZ6N3lzd3JTZVZLYzMwWjlXdEtCLVlUQnZLZUVGWUQ1Wnc5UF9yc1FqRg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSktYZ3E2eV9MY1prS0dJaEN1ZEhNNFlvOG1mZTNXekFfOS1IcHFodEtNa1Bzb2hVdFJmVWl2ZFJQR3BjN2RvNnBnM0xSRWNoV1lKeE5BNVpValBzXzBRVmpfanowMnBUeVpIV2ZSWHZuclQtY1dOWEZGU3BhZmZqRVB3MGpjWWJJYzNUYkZhS2syd1o5N3pkbWFRWFVwZzZBRFNTcg?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "b2cc264ea513ea85",
-      "headline": "Five AI CEOs to Testify to Congress on 9 February",
-      "category": "general",
-      "publishedAt": "2026-12-29T15:43:59.000Z",
-      "score": 0.4164,
+      "id": "87519f52e9136edc",
+      "headline": "2026 Business Research Trends: Analysis of 4423 Top Journal Papers | AI Spillover Effects, Rising Carbon Accounting & Declining Traditional Research Topics",
+      "category": "research",
+      "publishedAt": "2026-12-30T03:33:55.000Z",
+      "score": 0.4321,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "029bbc2287dcca8d",
+          "headline": "2026 Business Research Trends: Analysis of 4423 Top Journal Papers | AI Spillover Effects, Rising Carbon Accounting & Declining Traditional Research Topics",
+          "source": "eu.36kr.com",
+          "domain": "unknown-eu-36kr-com",
+          "category": "research",
+          "publishedAt": "2026-12-30T03:33:55.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNbFdTVno1WTQ4N2Fja0xkOTdLa0FEV18zdmJLb2JQN1lmUzhrZTZqSjRQZjFsZk5tejNFdEZqWEx1ZFY1X0FBTGhuU1A4ZFhhbWk0?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "3f576c7a69f3f1e5",
+      "headline": "Why LLM Crypto Price Predictions Diverge: XRP vs. Ethereum Fact-Check",
+      "category": "models",
+      "publishedAt": "2026-12-30T03:32:23.000Z",
+      "score": 0.4318,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "56b303948959ca55",
-          "headline": "Five AI CEOs to Testify to Congress on 9 February",
-          "source": "CASRAI",
-          "domain": "unknown-casrai",
-          "category": "general",
-          "publishedAt": "2026-12-29T15:43:59.000Z",
+          "id": "2296e66ed0feff8a",
+          "headline": "Why LLM Crypto Price Predictions Diverge: XRP vs. Ethereum Fact-Check",
+          "source": "Phemex",
+          "domain": "unknown-phemex",
+          "category": "models",
+          "publishedAt": "2026-12-30T03:32:23.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzRoZWRNb1V0V0pRR3RYMXQ0elh2Z0Fxd0VWN01aVFBILWtvOG1UTnFhZ1ozMzVJYUdGOUZneDBMUEVEbTdCWDZuZHRfZ3lHUldaamJ0YzFSUGFlLVhnMmtuczU3Sm4wMi1neGg5bHlNN0dsVFgzTENjSThoS1BER1B3VDhxWUFBbnU4QWhpbHc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFZTcmpOWGFTTWNNeHNIUGpwYVp2SG9PR2xXeTU3c0E5emFQQVlXLUl2bE5vRjhLUXQ1X0ZVaW5tdVNOclJYSXJPZUxRd3ZTRk93cUR3QmFITzlUblJ0Zzk5VkFXOUJtUmgybWU3X0s1WkxjaXp2LXZLM0VwcFQxcVhn?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "bf128f1772d3e2d2",
-      "headline": "NVIDIA, Sheba, Sapir College partner to establish AI health lab in Sderot",
+      "id": "a990a98299677d3f",
+      "headline": "AI Q&A Part 1 | Artificial intelligence history, definitions and uses",
       "category": "general",
-      "publishedAt": "2026-12-29T15:35:19.000Z",
-      "score": 0.4146,
+      "publishedAt": "2026-12-30T03:15:00.000Z",
+      "score": 0.4278,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "ecdcfeb39609a959",
-          "headline": "NVIDIA, Sheba, Sapir College partner to establish AI health lab in Sderot",
-          "source": "The Jerusalem Post",
-          "domain": "unknown-the-jerusalem-post",
+          "id": "1c27a212adeab83c",
+          "headline": "AI Q&A Part 1 | Artificial intelligence history, definitions and uses",
+          "source": "The Tribune-Democrat",
+          "domain": "unknown-the-tribune-democrat",
           "category": "general",
-          "publishedAt": "2026-12-29T15:35:19.000Z",
+          "publishedAt": "2026-12-30T03:15:00.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WeGd5dkRkX1VhUTZOZm1uc090Y2FOLUpiX2ZyNnJkQVJ6QzF1cFFUV0FmSWl5OUFtLUVUSVRlbjJWRldPdXc5bEtMaFVhR1duaFN0amxncGctQ1JXT0cxVGFDQkdiVDJHQmJ5RA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOHlDMXJ4bG5kcDBoUFFhUGR3WnZyNWNNZms5WGlrclNETV9FVTZHUzhtWExiWGtOSnFITHlFb2Zlb1JpT3NrS0FaSjZxMDBjNVFnZE1Ucm5aYm9mTVFual96UFhxWlNNMmd6a3FzalRuaTZYWVM1RjVPRFUxbHVySFhLV0RDdElTdlZXWEJGUXBFamtsakw0ZmpRVlFLckh3bXRHU3o5TnA3YnZLcWVmcE1GcDZfaEtlaWE4akhaSWJKUE5EV2d0ei1nNk9oMXBSVW15dkZKbzZHQWdQRWpoN1hpSjlNTHZzbFFPQQ?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "1a56a4bb1f30f11a",
-      "headline": "AI is uncovering a potential fraud problem in scientific research",
+      "id": "dc53a1b3aa250983",
+      "headline": "Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims",
       "category": "general",
-      "publishedAt": "2026-12-29T15:34:23.000Z",
-      "score": 0.4144,
+      "publishedAt": "2026-12-30T02:45:00.000Z",
+      "score": 0.4211,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "cdaa155ecf1e3605",
-          "headline": "AI is uncovering a potential fraud problem in scientific research",
-          "source": "Yahoo Finance",
-          "domain": "unknown-yahoo-finance",
+          "id": "bfeeceb8553d978c",
+          "headline": "Who Stands to Lose the Most ?: Thomas Massie Questions Research Outages Amid AI Fraud Claims",
+          "source": "ibtimes.co.uk",
+          "domain": "ibtimes.co.uk",
           "category": "general",
-          "publishedAt": "2026-12-29T15:34:23.000Z",
+          "publishedAt": "2026-12-30T02:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://d.ibtimes.co.uk/en/full/1808020/thomas-massie.jpg",
+          "url": "https://ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "2066fbbada2e2cdf",
+      "headline": "Putting Physical Laws and Large Models in a Cooperative Game: Breaking Embodied AI’s 3D Impasse",
+      "category": "policy",
+      "publishedAt": "2026-12-30T02:38:53.000Z",
+      "score": 0.4197,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3f08371f795ec03e",
+          "headline": "Putting Physical Laws and Large Models in a Cooperative Game: Breaking Embodied AI’s 3D Impasse",
+          "source": "The University of Hong Kong (HKU)",
+          "domain": "unknown-the-university-of-hong-kong-hku",
+          "category": "policy",
+          "publishedAt": "2026-12-30T02:38:53.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEt1QUpCVFBpbG5NeGdmWWg1eENxWmlrWTR1aUxhMlVocy1mTnc0QzRBRXRpWW1XcHlneEJCZVJOMk5uUzI0b0xXMW1QQkRGLUNDT3k3QlhPdHBzSWE3YnNJT3U1OG9iQjBGcy1zRU5uWXFOQmtTSlNIZ2dpZWdqd2U0bVViMU9xdzNJSGFhX0FVMS1EYVZkcHY0Y2ZSWjVpdzZRWWxKYTBSY3hkVkZYM1l3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6TEMyN1pPOHJuOXlWN3VCVmhwaWFGcEJNV01jSW1QOVE3NzJsd3Fqdlk1cDMtU0dsYkEyZmZIMnpWTzJsMUw5RjZGbTJXLXAtZ2RsX0dtekZyVE92dmR2T2Z0WXN3Qjg?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "541f5bce5b2940dd",
-      "headline": "It Turns Out That in the Real World, People Are Getting Staggeringly Bad AI Health Advice for a Reason So Stupid That It Will Cause You Pain",
+      "id": "cb21174bd15883b8",
+      "headline": "Could Chinese IP theft destroy the US AI lead?",
       "category": "general",
-      "publishedAt": "2026-12-29T15:31:00.000Z",
+      "publishedAt": "2026-12-30T02:21:24.000Z",
+      "score": 0.4159,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "498edbdc296b27e5",
+          "headline": "Could Chinese IP theft destroy the US AI lead?",
+          "source": "Redwood Research",
+          "domain": "unknown-redwood-research",
+          "category": "general",
+          "publishedAt": "2026-12-30T02:21:24.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oZjVmazQzX21UbVFtaE1ZVXF6XzBnS3l3OUFSMXYwaGx1eVU1emE5bFhDdkpQX3pOMmhPNEJTMjZoNHVmSm02eVZhQVpLMXc5ZVpUcTdHdlBpUUt6em8taEk4OVNTZW00czFBaENZUWhwU2ZGYXVNVTExcw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "9a7c61ebcb69d2e0",
+      "headline": "Korean drugmaker Yuhan aims to complete AI drug platform in first half of 2027",
+      "category": "general",
+      "publishedAt": "2026-12-30T02:10:41.000Z",
       "score": 0.4137,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "f53cfb1d618e452c",
-          "headline": "It Turns Out That in the Real World, People Are Getting Staggeringly Bad AI Health Advice for a Reason So Stupid That It Will Cause You Pain",
-          "source": "Futurism",
-          "domain": "unknown-futurism",
+          "id": "a469eb053297cabb",
+          "headline": "Korean drugmaker Yuhan aims to complete AI drug platform in first half of 2027",
+          "source": "더파마뉴스",
+          "domain": "unknown-더파마뉴스",
           "category": "general",
-          "publishedAt": "2026-12-29T15:31:00.000Z",
+          "publishedAt": "2026-12-30T02:10:41.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaUN1RUNXRWlKYnctZ3dZa3dGTE52azJucE5MRVhnS2NkZ3VpRHVfSG1kTlM4bmU5c2pOeTVmeXltVFJ0NnlaU2JUMnNGWlhLY2pJeE9KQ1pLczR2Sy1QcXdKOXgxRlIyUGFpd2dKLVE3REx2b0ZDQlZNMnZUMmxRcnJZckhiMFNPeUVnZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX1BjNnlhX3BGVmN6M2d0Rzk1anBoZ3c4VTNNVk56YVF5NnZMX1NHUThvUTVvM21FMFZZTHI1Ym9yRkNHcjNyVTgwVUdMV2sxSTIxMEp1QTZHUlN3ZXltdDlYc3c1b1NqaFFxRFE1V1BmR3N5LWhmaFUzdGhnNFJ6U3JTWTU?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "8e89ef7c54d4c919",
-      "headline": "Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents",
+      "id": "37d10c877361ef8d",
+      "headline": "365 Bytes of Code Teach a Robot to Spin a Pen: OpenAI Researcher Jiayi Weng Validates the \"Heuristic Learning\" Approach",
       "category": "general",
-      "publishedAt": "2026-12-29T15:29:05.000Z",
-      "score": 0.4133,
+      "publishedAt": "2026-12-30T02:05:00.000Z",
+      "score": 0.4124,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "d2c577c3bd50a1ff",
-          "headline": "Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents",
-          "source": "Unite.AI",
-          "domain": "unknown-unite-ai",
+          "id": "58cb182ca5894228",
+          "headline": "365 Bytes of Code Teach a Robot to Spin a Pen: OpenAI Researcher Jiayi Weng Validates the \"Heuristic Learning\" Approach",
+          "source": "BigGo Finance",
+          "domain": "unknown-biggo-finance",
           "category": "general",
-          "publishedAt": "2026-12-29T15:29:05.000Z",
+          "publishedAt": "2026-12-30T02:05:00.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlMxZkNqXzMzU1A4RHFNTGFBSUtlRGJ3ZUw5TVE2RVA4NWRKMkotZFJsb0llX1hoY1FFcFlwUko5VWRnRlpGUDdOT21uVUNGeUtZb0wxeHpxaUZpVy1qRmVSSWI0RGxyU093OXdtaV9RWkpXVUxybVJkX0xIUGZLNVVpQk1SZXp2MDE1b0JIMUVOejR1?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oTWlsLVJaUVB6VVp1cTcxb0duYS1ySUx4UlhydFVLUVlDXzN6VXdoZGkzcVQxSkhoQzAzcUFLbjhWSUIxMThPMVRMT0U0VTVhQVVSU1duVDExSzc0clF4czMyQzdqdzJnc1M3d1h5TzJqenp1T1E?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "be0819d7b53f2d89",
-      "headline": "Google Discloses Gemini 4 Code Theft From Cloud Testing Environment",
-      "category": "models",
-      "publishedAt": "2026-12-29T15:07:04.000Z",
-      "score": 0.4086,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "7717d7c76e4cd495",
-          "headline": "Google Discloses Gemini 4 Code Theft From Cloud Testing Environment",
-          "source": "Unite.AI",
-          "domain": "unknown-unite-ai",
-          "category": "models",
-          "publishedAt": "2026-12-29T15:07:04.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUtiM3NHVXNNcnFKNjRTdE10VmYtMzVyRWZpbF9KMmoxSGpkZ2dxdjRBOVRTZ05qMlVIWjJneWlWb0lEN2c5SFBPX2xmdnRsb0xXZHl4VktiampPMFNDWnZjNC0zQm5MRnZhTFVEQjdGczMxTDdXcFFPSlBZUVFmNWljWTllMzVpUWVuMFdWX1BjQUU?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "b4b677e5bb05e350",
-      "headline": "AI research beyond Silicon Valley: Rochester’s next tech opportunity may be in South Africa",
+      "id": "9afde1f7d3db1ab9",
+      "headline": "Machine Learning Links Carbon Pore Structure to Supercapacitor Capacitance",
       "category": "general",
-      "publishedAt": "2026-12-29T15:05:32.000Z",
-      "score": 0.4083,
+      "publishedAt": "2026-12-30T01:42:12.000Z",
+      "score": 0.4077,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "9b97bba76c397b1e",
-          "headline": "AI research beyond Silicon Valley: Rochester’s next tech opportunity may be in South Africa",
-          "source": "Rochester Business Journal",
-          "domain": "unknown-rochester-business-journal",
+          "id": "9040b1fb2d43eb98",
+          "headline": "Machine Learning Links Carbon Pore Structure to Supercapacitor Capacitance",
+          "source": "Bioengineer.org",
+          "domain": "unknown-bioengineer-org",
           "category": "general",
-          "publishedAt": "2026-12-29T15:05:32.000Z",
+          "publishedAt": "2026-12-30T01:42:12.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT0tZWTVJN2ZwcVJTaTBBN0I3T0FNdGI3ZHJna09INDdWekN2cmZjRWNORzZoRlNBS01WZHAtaC1JRi0tX0RxNjBWTWljR3l4WFg5bUVfM0ZHdXpwbUs0dUtPTnkya0h5b2YzWVF4RkJ2VW1EVFVSMFJtUnVhaGZLczlqeGYwLThyd21XVEFLLURwbzJDZURBNjZ6UmwycFJaRW1JVnpqbEI3akc5aUFwX2Z5X1JzbV95?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamQzdHU4MHU4a2s4ZkJtNVJQVVRWQXdKQnVQb2RoR1djdkNNd2ZqQ3ZtZ0dEU3JwYk9YXzFUY2FUWVFTc0JoclBRN0sybHFoVFFFMEZTYXZtOEdDck1MS1k2MDFRNEpDb2UxSTBpbDZnaV85UXNzR2ZSczNieGkzWGJxZHgwcDF4b0VJc25fbk15dTZkUDhvbXBERnYxR0hq?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "3b2ba58a0c067522",
-      "headline": "Wand AI Buys Quantillium to Bring Financial Data to AI Workers",
+      "id": "f32260bd8570341f",
+      "headline": "arXiv . org Has Suspended New User Registration . UPDATE",
+      "category": "research",
+      "publishedAt": "2026-12-30T01:30:00.000Z",
+      "score": 0.4051,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "52c86754a85a2ec3",
+          "headline": "arXiv . org Has Suspended New User Registration . UPDATE",
+          "source": "science20.com",
+          "domain": "science20.com",
+          "category": "research",
+          "publishedAt": "2026-12-30T01:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://science20.com/files/styles/square_1200x1200/public/2026-12/screenshot-2026-12-25-221406.png?itok=5aZiV77i",
+          "url": "https://science20.com/quantum_gravity/20261225/arxivorg_has_suspended_new_user_registration_update-300225",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "d361d98322c9aefc",
+      "headline": "365 bytes of code, Weng Jiayi from OpenAI uses 6.3 Astra to make the robot spin a pen.",
       "category": "general",
-      "publishedAt": "2026-12-29T14:53:04.000Z",
-      "score": 0.4057,
+      "publishedAt": "2026-12-30T00:53:40.000Z",
+      "score": 0.3978,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "c6934ca30c32fea3",
-          "headline": "Wand AI Buys Quantillium to Bring Financial Data to AI Workers",
-          "source": "Unite.AI",
-          "domain": "unknown-unite-ai",
+          "id": "d6af64bb3f425e65",
+          "headline": "365 bytes of code, Weng Jiayi from OpenAI uses 6.3 Astra to make the robot spin a pen.",
+          "source": "eu.36kr.com",
+          "domain": "unknown-eu-36kr-com",
           "category": "general",
-          "publishedAt": "2026-12-29T14:53:04.000Z",
+          "publishedAt": "2026-12-30T00:53:40.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZDFVTUNtU0NNUzB1N0YzeXB0dDZ2ak5VVXRJSmt6Sm1Ld0dFdElPODhCSF9KcGItWXVpOU8ycWtOakJtS3lxV3lyeVplVVJGSkdYb0NQMUg5ZDNuN2JpWXUzWGx5aEZMMFdJeC1WY2dBcS1CbU5NdFJOZGw5RDY5OF8yTnJ4SlVySVNpZQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrUlViTGNZcHQ2U1ZjakNpQXNPcm1vYTh6MThBNV9JZlhfZGRDYlNXcl9KTXRZdnd3bkpzX3hvVlRIQUgtZm93U3N4ODVkajBsWEZV?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "10dcd724c9e20c0c",
-      "headline": "India tops AI research output but trails China in impact and inventions",
+      "id": "19bd6ca8d590f288",
+      "headline": "AI, Industry integration and global competition set to shape India’s higher education agenda in 2027",
       "category": "general",
-      "publishedAt": "2026-12-29T14:47:10.000Z",
-      "score": 0.4045,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "e4611f05f81b39ff",
-          "headline": "India tops AI research output but trails China in impact and inventions",
-          "source": "The Indian Express",
-          "domain": "unknown-the-indian-express",
-          "category": "general",
-          "publishedAt": "2026-12-29T14:47:10.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3psYkozVzBsckxwUnRUcDZ5MmpJRk9oLUw1TE1zbDNvUEdHZHZKcTBPYUpWWmV1Q1ZFelRscEJfUmQySzRSS0pMZkxCc1U5cUJsYXp4LW1JRHc2cHFaMnVIZVpwY185TldmektyQktNNVBVc3phRmVzUnM0bFdsbGxBN2JqV0NjU2VfYjM4Y1FrelVGbWV2NlRRYTA5VWQ5b1NoSEgzeVdSUmd1ZnQ4cUdLZ9IBugFBVV95cUxOZDRXM0p5UFlWRFlDVndMQkZVTmE4NWl4b2pMUnVUbEtQaWI1dXBNcU1QUkk4bTY0RWlUcFdnaXhOeDhZSUVnMlB1TzA0Zk9JcW1xaUJ0N01VcDJpODEydVFETHFya1lGSWJqNzJjd3VQWHpxblA3cHZnZF95M3lnNHVzTGZnUXgzNmVfUnU4Z0pkYWZSaGI2UWpfeDB3SjlRdzhNZEtYcjBUR2k1ZXlZc0g1S056QmFsclE?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "1ce3839f26817642",
-      "headline": "AI Doctor Clones Could Put Medical Trust At Risk",
-      "category": "general",
-      "publishedAt": "2026-12-29T14:33:50.000Z",
-      "score": 0.4018,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ec50fde17244e654",
-          "headline": "AI Doctor Clones Could Put Medical Trust At Risk",
-          "source": "Forbes",
-          "domain": "unknown-forbes",
-          "category": "general",
-          "publishedAt": "2026-12-29T14:33:50.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalJyYlRtZnRseWVobkpnZ0VRWnpaYXJXNkl5eng5Q1Mxb0k3SjZhcGdsLUZrT0NONmVGYjRJUUNqLUZsU2JUaEdaTTM5all1WHZIbnZKV0Z6ZVZldWNaLUhmZlZKWHZORWJkanBaSlYxeHNzTXBLNmZ3a0d5cTY5dEdUWEJiRDVkN3RGczF5cE42WmlodG1iS2U3Snhvc0VhczNMdWZB?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "f056d15c56bcc617",
-      "headline": "HyperAccel Brings Bertha 500, a Samsung 4nm Chip for LLM Inference, to CES 2027",
-      "category": "models",
-      "publishedAt": "2026-12-29T14:30:00.000Z",
-      "score": 0.401,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "5f3c94548479f423",
-          "headline": "HyperAccel Brings Bertha 500, a Samsung 4nm Chip for LLM Inference, to CES 2027",
-          "source": "Hardware Busters",
-          "domain": "unknown-hardware-busters",
-          "category": "models",
-          "publishedAt": "2026-12-29T14:30:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZWI1WHZsUWIwQkdQR2hFeDAxcnFaemZ3b3NnOVFOdERldnJEUTBaUHhDVUwySjZvLV9vNl9UTUVacHE2eEpyTkV3bEZxRWlrNjhsS0Y3cU1ZYlFZUkM3TlFicVVaR2lYdklEYXFKSGpyTE52SDNwUWU4OFVyeFE?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "e5fe20ce0e8861b7",
-      "headline": "AI Medical Advice Deteriorates When Users Push Back",
-      "category": "general",
-      "publishedAt": "2026-12-29T14:26:02.000Z",
-      "score": 0.4002,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "9c0271c76dc24437",
-          "headline": "AI Medical Advice Deteriorates When Users Push Back",
-          "source": "Psychology Today",
-          "domain": "unknown-psychology-today",
-          "category": "general",
-          "publishedAt": "2026-12-29T14:26:02.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYVQ3SE5Uc3FKMUxXWC1TMDFGQVA2Rlh2YVItTGNSXzJHV1QzTGFHUjFJcHJaaGc1eERMaXBsOXY1UGd3YUtPSEJSejVkS0c5UUhyQjctaUV6bzNSYjZ0ZllXdFMtYXBiY2tiVDZxcXA3WG05WkNGZWh3WFlOVUVsaGhGT3IyOWxnbTUxYXU5ZC1UUDBjVktUVkZWZWotWENkUmZ0QldzZUtGSzhXVk1samlnYVc5QQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "f9ec8ae2d95a83fa",
-      "headline": "Expert.ai: Five Global Information Leaders Renew Multi-Year Agreements in North America Worth Approximately €1.6 Million",
-      "category": "general",
-      "publishedAt": "2026-12-29T14:13:09.000Z",
+      "publishedAt": "2026-12-30T00:52:51.000Z",
       "score": 0.3976,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "0311565ac576dce4",
-          "headline": "Expert.ai: Five Global Information Leaders Renew Multi-Year Agreements in North America Worth Approximately €1.6 Million",
-          "source": "AiThority",
-          "domain": "unknown-aithority",
+          "id": "0e5dbd1be559383f",
+          "headline": "AI, Industry integration and global competition set to shape India’s higher education agenda in 2027",
+          "source": "ET Education",
+          "domain": "unknown-et-education",
           "category": "general",
-          "publishedAt": "2026-12-29T14:13:09.000Z",
+          "publishedAt": "2026-12-30T00:52:51.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaXNSX0VqV3FrZElvamZaTmRNYWFRX1BwWFgycDBvY284XzRiOHMzWjllMDlhZzVTMWJ5M1ozNkZfbWZjckhvTGlKNVcycVhjU29IQWcteTRGT2d5STk3VFFSWXMtcVd2MlFXMW1ZMm9zRmUzU1dpZVdCUFhLN05tMlpaS3VxTXBoYU9iNzBzUnk1VTNJZ3k4a2FzQVBMUmNkRlZPY1ZLZlA2dW9NTUxmMkpVbmtPLXlDNEZ6Nkk0OXlERVZ1OURMR3Rqa1E0eVJ3TXMwSUVLQ2laUmlhanktLXpjdFdjSDdBdG4wWnZIYzA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSEx2QkJROU5mQ0M4MzdnU2pJMFZLa09nZVM1cVY1cGM0SFlmbHZwZU1WWmVEV2didjVVaUVVOWp5bi1obXdidjBQMUtyNDBCVk1EMDJxd3Raa3RIdTVWVHI4RzM3OWw4bHJUUUh6NkVIU0lfcFlCcGpqalZ2NkVsSllQXzlhMHgtWlJpUGtxY2R2TDl0azFBZF9ZVnE5UzlfT2N1R21pR09qaGNvcjE4dS14dl9TOHpIdFFsS2V6cHFDbXUxMlR6WHRCZTFpSDZiczBfc2RkMzhucFZDTHkwS0lGZi11U2pnTDlxV3dUWXFXeVdLa3M3S0ZIOXlGS2FLTkN2XzRTMTc?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "d2d198beb0425f33",
-      "headline": "Survey: 59% of UK finance workers use AI agents once a week",
+      "id": "59f9afb8bcf668f1",
+      "headline": "DeepSeek AI - The economics of reasoning",
       "category": "general",
-      "publishedAt": "2026-12-29T14:12:16.000Z",
-      "score": 0.3975,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "c8c3ab2614e93634",
-          "headline": "Survey: 59% of UK finance workers use AI agents once a week",
-          "source": "Resultsense",
-          "domain": "unknown-resultsense",
-          "category": "general",
-          "publishedAt": "2026-12-29T14:12:16.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZm1FMTdvY1VSXzZmanU4NDgwb2tOcW5PUTJaR0pHeG1LTlRtbURIUVVSMjhRazd6bV90dnVSOFBVNmZZMVJRUUJrM3dSdFg3WHVXM3FrUEdubE42ME5hT19IVWlFRmRQWGVHeVZtM1RtNlNIajJscVRpR2Z6bXc4MXRCdFNQZktoQUltUTV6NVY2bEk?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "d403340d29b9cffb",
-      "headline": "Sylic – AI-Powered Crypto Research Platform, Wallet Analytics & Market Tracking",
-      "category": "general",
-      "publishedAt": "2026-12-29T13:58:42.000Z",
+      "publishedAt": "2026-12-30T00:38:22.000Z",
       "score": 0.3948,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "bdaa7f339bdcf510",
-          "headline": "Sylic – AI-Powered Crypto Research Platform, Wallet Analytics & Market Tracking",
-          "source": "Quasa.io",
-          "domain": "unknown-quasa-io",
+          "id": "2e8af85fd2dccfc5",
+          "headline": "DeepSeek AI - The economics of reasoning",
+          "source": "yespress.io",
+          "domain": "unknown-yespress-io",
           "category": "general",
-          "publishedAt": "2026-12-29T13:58:42.000Z",
+          "publishedAt": "2026-12-30T00:38:22.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObjN4azB4ZWo4V0RvOUZUWjU3clZDMnJORVJZX2dPNm1qcWhDQlBVN0l4cDE2NFBrbWZrVUM1N2wzb0ZtaS1Kem5YS3FFR1RYLWIxTWR0dVNiVXpLcDI4T05pbzVIV1hTd18zOGI1bE9PWUdqcUl4Um1nN2tpN0pXTTl6TmNuOXo4TUN1ZFc0cXBGOEhET0NySzM4X0l0Zw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBzWFdycGtneDdBWHZ0M0pFeDNyVGcxUGJNd2trR2YxejR4NC1kcnItU080S3ZpUks0S19ETUFEQ2VxbGxqVVE?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "04575dcd29c18b8c",
-      "headline": "Emerging applications of Artificial Intelligence and Data Analytics in oral healthcare",
+      "id": "b2abd755958eda38",
+      "headline": "AI Omissions : Something Just Doesnt Look Right",
       "category": "general",
-      "publishedAt": "2026-12-29T13:51:01.000Z",
-      "score": 0.3933,
+      "publishedAt": "2026-12-30T00:30:00.000Z",
+      "score": 0.3932,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "4828aa69717c7d61",
-          "headline": "Emerging applications of Artificial Intelligence and Data Analytics in oral healthcare",
-          "source": "BioSpectrum India",
-          "domain": "unknown-biospectrum-india",
+          "id": "daf8ba3412000b31",
+          "headline": "AI Omissions : Something Just Doesnt Look Right",
+          "source": "abovethelaw.com",
+          "domain": "abovethelaw.com",
           "category": "general",
-          "publishedAt": "2026-12-29T13:51:01.000Z",
+          "publishedAt": "2026-12-30T00:30:00.000Z",
           "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOanZWTFZuV19VYmp0dklUcTJLcEd3dS15YTJ6WTF4Q2JvN214cFVaZW00UjZwb1A1YXJBNUZLYVVEb2ZIZnlMdktxQTlCQWZPekIzVWZRZ2taclJXQVlpV1JyODJmR0VpUXBKSkkxX0JzZTRxdnQzalliUVJ6M2xfUmdCamlleTdVdndhVG40VmdXX21GQk9zaWdGNUlqNWlqMERuY1dLTEpfVUVnRV9uWS1ENl91ZW5BQ2k2S1FWUmpqQmFuTGxDNUlMZ1pSTk44c011cXl3?oc=5",
-          "provider": "google-news"
+          "imageUrl": "https://abovethelaw.com/wp-content/uploads/sites/4/2015/06/confused-confusion-puzzled-scratch-head.jpg",
+          "url": "https://abovethelaw.com/2026/12/ai-omissions-something-just-doesnt-look-right",
+          "provider": "gdelt"
         }
       ],
       "briefing": null
     },
     {
-      "id": "47ac91d062aebdfd",
-      "headline": "Jagiellonian University Details A Qudit Machine Learning Model",
+      "id": "63b6e593d114b07c",
+      "headline": "Alice & Bob Predicts AI Will Prove Quantum Speedup In 2027",
       "category": "general",
-      "publishedAt": "2026-12-29T13:49:12.000Z",
-      "score": 0.3929,
+      "publishedAt": "2026-12-30T00:19:35.000Z",
+      "score": 0.3911,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "603901b26adc22c2",
-          "headline": "Jagiellonian University Details A Qudit Machine Learning Model",
+          "id": "cc982bce9378201a",
+          "headline": "Alice & Bob Predicts AI Will Prove Quantum Speedup In 2027",
           "source": "Quantum Zeitgeist",
           "domain": "unknown-quantum-zeitgeist",
           "category": "general",
-          "publishedAt": "2026-12-29T13:49:12.000Z",
+          "publishedAt": "2026-12-30T00:19:35.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRDNTMWpMdUdHb3RKZUFlSWoyd0RjNGVpbjdoT1QwanRwVm1HMzVnbTJDa20wWmhiWHBMYmd2SXVTVzNfSWh2Yk9faktwaThUNkdMekloM1NKb2liYlFFWmNPRE8yZW5Fc2FwR2g3cGVRM1pKdFBvSmVlZXVUQzl1STZn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4cmxKT1R4UFFTUXd6c3lkRWtuTFRYbzFCclNUQ0UwZURyREh1TmdrTjJKbGNjTENPNDVab0pzVGFadkZvUHBkTUFtb3RRQk1vaE5Ldi1CUHNYdXBLMng1WEFtQ1VVZEtaV3BLRzhn?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "5892c3769160f12a",
+      "headline": "Google cries thief as attacker steals code from two AI models",
+      "category": "general",
+      "publishedAt": "2026-12-29T23:24:30.000Z",
+      "score": 0.3808,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "53e18b75c58c0b53",
+          "headline": "Google cries thief as attacker steals code from two AI models",
+          "source": "The Register",
+          "domain": "unknown-the-register",
+          "category": "general",
+          "publishedAt": "2026-12-29T23:24:30.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNldUUEp2RFhzZXVEZ1hhN1pzR0xPSld1aVkycXlzNE13WnlYYzZpM2tIaDV3YWVYRDVNa2F2MGNzXzdYNGNkb2E5UFRhSXVqNDlMc0pKQ3JYQ2xDaVl6LWhKWEpqZ3JlTXRQblhMcGo2eDAzdHdrTmRWYmdINGxDOWxNV0JPaG1DYWlkdllVMUtLd0VrdkhoYlVMNXl4ZUZqekdzMTNaTmI0SmJEQ0paVWZoamVHdVd4a2pGSw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "538a27f4686ca251",
+      "headline": "Hackers steal code of Google’s Carbon and Hydrogen models",
+      "category": "models",
+      "publishedAt": "2026-12-29T23:24:00.000Z",
+      "score": 0.5474,
+      "publisherCount": 3,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "a4482471f2775708",
+          "headline": "Hackers steal code of Google’s Carbon and Hydrogen models",
+          "source": "SiliconANGLE",
+          "domain": "unknown-siliconangle",
+          "category": "general",
+          "publishedAt": "2026-12-29T23:24:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkdWeXlGWVhULUhVQmRUWi1pQlVoYlZuc1d5Yl9RYVBxbEVMdXpSNlEzVGQwdktGTXJ4c0VZQnVRQWRWMDAzYmEtX2dCdWlUM1NKNFc4bjZRbVQwWUR6YnYzaXlaV2JveFpkZWpJbUNNc3pCWk92eTZ6MU1GRS1DMkpwcWwwbG45dUxIRk9RdUg3Y3NUejFWeQ?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "773c9540542c57b1",
+          "headline": "Google AI hack : Software code for Gemini 4 Hydrogen and Carbon models stolen in security breach",
+          "source": "brisbanetimes.com.au",
+          "domain": "brisbanetimes.com.au",
+          "category": "models",
+          "publishedAt": "2026-12-29T20:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/37c5ebc31ce21bc6a9caef797045b042170a102c",
+          "url": "https://brisbanetimes.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html",
+          "provider": "gdelt"
+        },
+        {
+          "id": "1aefbc5ae17c4d66",
+          "headline": "Google AI hack : Software code for Gemini 4 Hydrogen and Carbon models stolen in security breach",
+          "source": "smh.com.au",
+          "domain": "smh.com.au",
+          "category": "models",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/37c5ebc31ce21bc6a9caef797045b042170a102c",
+          "url": "https://smh.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "b735447c62a87f68",
+      "headline": "What we learned about AI in 2026: A roundup of UC Berkeley Haas research & insights",
+      "category": "general",
+      "publishedAt": "2026-12-29T23:21:59.000Z",
+      "score": 0.3803,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ee074bf664dbc405",
+          "headline": "What we learned about AI in 2026: A roundup of UC Berkeley Haas research & insights",
+          "source": "UC Berkeley Haas News",
+          "domain": "unknown-uc-berkeley-haas-news",
+          "category": "general",
+          "publishedAt": "2026-12-29T23:21:59.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2xaRWVJV1RPaGFlRTBDdjhjM0lOalB3MDczOGJocC1idlBUWS11ZWU1RS1aUmpzb00wUEJXdldzQW9SM09qZXBKSHJrSWhsbWJLcDNVN1BoVVpvSmJ6ZzlTQWdCdWY5RExDUjBiMlhjRmR0aWlOeWV3bXMtbkhBWGE0SG04Y0V2Tm52M0lzcjRDQ0ZPVlA2b1VFN2t3amFZc2JMOHV0dw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "5cc095fc486a7514",
+      "headline": "The future of data centers is tiny",
+      "category": "general",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "score": 0.4597,
+      "publisherCount": 2,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "d591ef9f3e07b5c8",
+          "headline": "The future of data centers is tiny",
+          "source": "wxow.com",
+          "domain": "wxow.com",
+          "category": "general",
+          "publishedAt": "2026-12-29T23:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/wxow.com/content/tncms/assets/v3/editorial/5/cc/5cc28c9b-e2c3-5382-9bd3-35477e107fa0/6b33e0b889372.image.jpg?crop=1701%2C893%2C0%2C162",
+          "url": "https://wxow.com/news/national/the-future-of-data-centers-is-tiny/article_3280af35-2424-5e6a-9e58-9fd5f44980e0.html",
+          "provider": "gdelt"
+        },
+        {
+          "id": "6dc2253fed3c6532",
+          "headline": "The future of data centers is tiny",
+          "source": "wpsdlocal6.com",
+          "domain": "wpsdlocal6.com",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:00:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/wpsdlocal6.com/content/tncms/assets/v3/editorial/4/12/412b86cb-63a3-414a-8921-b5961569a95e/6b3402514c33c.preview.jpg?crop=1701%2C893%2C0%2C162",
+          "url": "https://wpsdlocal6.com/news/the-future-of-data-centers-is-tiny/article_412b86cb-63a3-414a-8921-b5961569a95e.html",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "c1af9ba5172bfd41",
+      "headline": "Anthropic Just Handed Biology a To-Do List",
+      "category": "general",
+      "publishedAt": "2026-12-29T22:59:29.000Z",
+      "score": 0.3763,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "aa49d92f9e6d6712",
+          "headline": "Anthropic Just Handed Biology a To-Do List",
+          "source": "DER SPIEGEL - The German View",
+          "domain": "unknown-der-spiegel-the-german-view",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:59:29.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zNWtPU0FRSjJTb3NlUXdnTWFjR2Y0c2htQnFXazhlV0ZaNmM3bVF4ZmZodjJyX2JoblFEX29zQUNqa3RQcEJZOWh4WmdHNW5QSHhSNEp2SHQwQ3g2cHB4UHNaTFMtME5Ua0I2ZDA0c0lPTnho?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "838911c06e4a52b3",
+      "headline": "Who’s to Blame When AI Breaks?",
+      "category": "general",
+      "publishedAt": "2026-12-29T22:55:33.000Z",
+      "score": 0.3756,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "031b338f123688e2",
+          "headline": "Who’s to Blame When AI Breaks?",
+          "source": "Communications of the ACM -",
+          "domain": "unknown-communications-of-the-acm",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:55:33.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ua2ktaVZhZjNzWGg1NzhWcElXQUhXZnRZQlBNM3pSUkZCbS1ocDNDQmVpRnFTOWtUWGxKa09FQW5RN3l1a0tsQXRkTEJvREJTQnAxMmVKcDJjTkpTSmNvV1ZyTnEwQQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e6892d4c9310e610",
+      "headline": "Ambitious , not delusional : Australia big AI gamble",
+      "category": "general",
+      "publishedAt": "2026-12-29T22:30:00.000Z",
+      "score": 0.7878,
+      "publisherCount": 15,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "20a833cd82d395ba",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "cootamundraherald.com.au",
+          "domain": "cootamundraherald.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.cootamundraherald.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://cootamundraherald.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "45ef3232452fffa7",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "irrigator.com.au",
+          "domain": "irrigator.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.irrigator.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://irrigator.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "0907c5772616ae24",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "gleninnesexaminer.com.au",
+          "domain": "gleninnesexaminer.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.gleninnesexaminer.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://gleninnesexaminer.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "72867799c4451a5c",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "armidaleexpress.com.au",
+          "domain": "armidaleexpress.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.armidaleexpress.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://armidaleexpress.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "75db63c252eb4e8b",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "maitlandmercury.com.au",
+          "domain": "maitlandmercury.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.maitlandmercury.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://maitlandmercury.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "5467dc2a841a075c",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "dungogchronicle.com.au",
+          "domain": "dungogchronicle.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.dungogchronicle.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://dungogchronicle.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "55c7392017442d83",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "areanews.com.au",
+          "domain": "areanews.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.areanews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://areanews.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "197846fc8c9e882e",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "southcoastregister.com.au",
+          "domain": "southcoastregister.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.southcoastregister.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://southcoastregister.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "aa4bc3f6d6741f03",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "inverelltimes.com.au",
+          "domain": "inverelltimes.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.inverelltimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://inverelltimes.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "0a1155035d71145b",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "moreechampion.com.au",
+          "domain": "moreechampion.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T20:30:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.moreechampion.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://moreechampion.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "395e7fe28db16316",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "greatlakesadvocate.com.au",
+          "domain": "greatlakesadvocate.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T20:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.greatlakesadvocate.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://greatlakesadvocate.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "8af20e5a28e8b6ff",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "southernhighlandnews.com.au",
+          "domain": "southernhighlandnews.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T20:15:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.southernhighlandnews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://southernhighlandnews.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "45cd5e4f8680eb0d",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "begadistrictnews.com.au",
+          "domain": "begadistrictnews.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.begadistrictnews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://begadistrictnews.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "d61fd2e27f9d5772",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "macleayargus.com.au",
+          "domain": "macleayargus.com.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.macleayargus.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://macleayargus.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        },
+        {
+          "id": "a9250a14317c7acf",
+          "headline": "Ambitious , not delusional : Australia big AI gamble",
+          "source": "standard.net.au",
+          "domain": "standard.net.au",
+          "category": "general",
+          "publishedAt": "2026-12-29T19:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://www.standard.net.au/images/transform/v1/crop/frm/silverstone-feed-data/f66ad1b4-d403-4b3e-b2f2-044ebe44e790.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+          "url": "https://standard.net.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "05ae5e0065c3bc77",
+      "headline": "What AI Research Tools Can Do for Retail Traders, and What They Still Cannot",
+      "category": "general",
+      "publishedAt": "2026-12-29T22:29:00.000Z",
+      "score": 0.3709,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "7048438621866a7c",
+          "headline": "What AI Research Tools Can Do for Retail Traders, and What They Still Cannot",
+          "source": "Worcester Telegram",
+          "domain": "unknown-worcester-telegram",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:29:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWUlIZlpQZFF6OUtybmZiSXJjUklfenFlaGVWVTRNRXBMbUd1Zi0zb3NaTXV2VXlXd013NjU2UUphSHJ6cmNKZ0VYVEFCdHVlLVM5VTVjS1NFMGJIV3F5UnFSTWVFcUJ0VjNUMzR3VGdLdmZDUmY5QkhjMDdTMjdyZEZWNEVReFlFNFpWYmw1dm4yVGdYSWN6T2hxZGpyVEZUNGRIRWl1VFRnSHJFVXZVYWJHRmRTTlBTMDAtMjBCTHpWcExncUlBeFBtLWtHTVEyM0FiWTFJd0l5dmRlakNQVEZDOEpfVjdrdnpsS2tydw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e5cecd26cd13311b",
+      "headline": "AI and machine learning emerge as top learning priorities for executive education alumni",
+      "category": "general",
+      "publishedAt": "2026-12-29T22:15:57.000Z",
+      "score": 0.3687,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "9dc7a3ba51a5c60b",
+          "headline": "AI and machine learning emerge as top learning priorities for executive education alumni",
+          "source": "The Hans India",
+          "domain": "unknown-the-hans-india",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:15:57.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeHNlbERXeW9Wc253V2NobVJLNGQ0UDlCQTdPc2NOclM3Y3BHODJrRFk2TDN6RXdxQ0x5OTlUQktuWnpzV3Q2QUpOSVY0Mnc1Q3JYeUx0Z09aRUlKNk5SYlFDcTM0QTBPNk00blNBelNRblU1cHkzWHJVMUttOGk3cmdTQm8ybWVWX1pYclQxcThTZUk4d25Qb3A0VlR2YlVtRUhpVzVlNnVuLU4yNWdydHlJLXNoWVdIdDZQalZEU0RLbU1sV0FOVHI3amUwaFZlU1JlSW53QjTSAd4BQVVfeXFMTS0zbjJoVnBCX2pQdlFtc0J5Yno2OEtRS3NoTVhDdTF1TTdXaS1aLVI3cVB3UmtwY2g4T2x2RkVBNFpfcWNwSGZNRXR4ZkdTNEEzYUdkTXhqX19NQS1XWElTb0Jpa1F5aEtjaVlvSk1ldnBHY2x4XzNhT2FEaDY3N1pPZ0pnLV9CdGZMZzdoaXNFemZsNTJ6T21lcnpKWjludmRPNHg5NWZCanlXMVluUW83T0xpajlqYWFZbFYwZW5ocTZmbGYwWmJ6ejFLdU10cFZHaDdnWjcxRUl0RU1R?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "9bf81808a7d66576",
+      "headline": "How small language models can help bridge Africa’s AI language gap",
+      "category": "general",
+      "publishedAt": "2026-12-29T22:04:48.000Z",
+      "score": 0.3668,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "9437680dea2dbfd3",
+          "headline": "How small language models can help bridge Africa’s AI language gap",
+          "source": "Herald.co.zw",
+          "domain": "unknown-herald-co-zw",
+          "category": "general",
+          "publishedAt": "2026-12-29T22:04:48.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWm1aTlBteU1MVVhoaVNjYjk1S1FhNk5GRy02cWxCcTM3eVpRWF9vRWhydlQzUnItSy1iQ3JfdERNZkxRMTZfbHlVSHFVNzJKN2M1N2x2eEJ6Z19vNk0wS1pkR2xsNW5nRlhNQ3FCV3dnRDVzN25XeGJPYmpLNm1Ja3RzWkM4OWRDYXpTSy1rQ2R4X0gyZkM1RE5TUjBWQQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "19cd8c68b8e49b85",
+      "headline": "Why Anthropic Is a Bad Company",
+      "category": "general",
+      "publishedAt": "2026-12-29T21:45:00.000Z",
+      "score": 0.3634,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "316265e313d89da5",
+          "headline": "Why Anthropic Is a Bad Company",
+          "source": "osano.ai",
+          "domain": "osano.ai",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:45:00.000Z",
+          "snippet": "",
+          "imageUrl": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "provider": "gdelt"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "939e85ea5159b6b4",
+      "headline": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
+      "category": "general",
+      "publishedAt": "2026-12-29T21:42:00.000Z",
+      "score": 0.3629,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "d47c2b1c82b2867e",
+          "headline": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
+          "source": "The Motley Fool",
+          "domain": "unknown-the-motley-fool",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:42:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e4d64afd59f4ed68",
+      "headline": "Nvidia Faces Growing Competition In AI Market Amid Recent Troubles",
+      "category": "general",
+      "publishedAt": "2026-12-29T21:40:34.000Z",
+      "score": 0.3627,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "f55419e3631ed1ea",
+          "headline": "Nvidia Faces Growing Competition In AI Market Amid Recent Troubles",
+          "source": "Forbes Middle East",
+          "domain": "unknown-forbes-middle-east",
+          "category": "general",
+          "publishedAt": "2026-12-29T21:40:34.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcTdqZnNpRFF0eldwV1VtRXpLQUgwUXdDaS1zQ0ZMZURrTmN5VXFBT2xVcDNGOTR5WVN6eFBsQVc0dUxBbzVER2wtajNoX0ViU2RNel8zYUpTdmZ1ZVFhVVBGYkZCWlVFY2hNdnJRNDhubWtZMnNobkdrSGcwQnJoQ0hhSzh1aF92Z2JNZWhFRXlJN1pjR29UcVY4TDR5MzZ0NXpLWE91UGpaeDVGamlWNjkwZWhkM3NlV0gtbEloRVVEM3R2OWNqUTE0MEdDdEptMmdDX21B?oc=5",
           "provider": "google-news"
         }
       ],
