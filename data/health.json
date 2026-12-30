@@ -1,16 +1,16 @@
 {
-  "runAt": "2026-12-30T06:56:08.658Z",
-  "outcome": "success",
+  "runAt": "2026-12-30T19:48:48.211Z",
+  "outcome": "partial",
   "totals": {
-    "fetched": 256,
-    "afterFilter": 262,
-    "clusters": 175,
+    "fetched": 186,
+    "afterFilter": 102,
+    "clusters": 98,
     "linkRotDropped": 0,
     "llmCallsUsed": 3
   },
   "llmCallsToday": {
-    "date": "2026-12-30",
-    "count": 6
+    "date": "2026-12-31",
+    "count": 3
   },
   "sources": [
     {
@@ -60,7 +60,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "lastSuccessAt": "2026-12-30T19:48:48.211Z",
       "disabledAt": null
     },
     {
@@ -148,20 +148,20 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 8,
+      "consecutiveFailures": 9,
       "lastError": "HTTP 403 for https://ndtv.com/",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-18T05:41:16.916Z"
+      "disabledAt": "2026-12-30T19:48:48.211Z"
     },
     {
       "name": "ndtvprofit.com",
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "lastError": "HTTP 403 for https://ndtvprofit.com/",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-13T04:47:07.874Z"
+      "disabledAt": "2026-12-30T19:48:48.211Z"
     },
     {
       "name": "news18.com",
@@ -204,23 +204,13 @@
       "disabledAt": "2026-12-23T06:20:35.323Z"
     },
     {
-      "name": "thecherrycreeknews.com",
-      "provider": "feed",
-      "status": "ok",
-      "articlesFetched": 20,
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
-      "disabledAt": null
-    },
-    {
       "name": "thehindubusinessline.com",
       "provider": "feed",
       "status": "ok",
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "lastSuccessAt": "2026-12-30T19:48:48.211Z",
       "disabledAt": null
     },
     {
@@ -276,10 +266,10 @@
     {
       "name": "AI research",
       "provider": "gdelt",
-      "status": "ok",
-      "articlesFetched": 50,
-      "consecutiveFailures": 0,
-      "lastError": null,
+      "status": "failed",
+      "articlesFetched": 0,
+      "consecutiveFailures": 1,
+      "lastError": "fetch failed",
       "lastSuccessAt": "2026-12-30T06:56:08.658Z",
       "disabledAt": null
     },
@@ -310,7 +300,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "lastSuccessAt": "2026-12-30T19:48:48.211Z",
       "disabledAt": null
     },
     {
@@ -320,7 +310,7 @@
       "articlesFetched": 6,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "lastSuccessAt": "2026-12-30T19:48:48.211Z",
       "disabledAt": null
     },
     {
@@ -330,7 +320,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "lastSuccessAt": "2026-12-30T19:48:48.211Z",
       "disabledAt": null
     },
     {
@@ -340,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "lastSuccessAt": "2026-12-30T19:48:48.211Z",
       "disabledAt": null
     },
     {
@@ -350,7 +340,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "lastSuccessAt": "2026-12-30T19:48:48.211Z",
       "disabledAt": null
     },
     {
@@ -360,15 +350,17 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-30T06:56:08.658Z",
+      "lastSuccessAt": "2026-12-30T19:48:48.211Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:outlookbusiness.com: no usable feed found",
-    "briefing skipped for \"Google says hacker stole code of two Gem\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Ambitious , not delusional : Australia b\": This operation was aborted",
-    "briefing skipped for \"Ambitious , not delusional : Australia b\": This operation was aborted",
+    "gdelt:AI research: fetch failed",
+    "feed:ndtvprofit.com: HTTP 403 for https://ndtvprofit.com/",
+    "feed:ndtv.com: HTTP 403 for https://ndtv.com/",
+    "briefing skipped for \"'Judge-In-The-Loop Is Mandatory': Delhi \": This operation was aborted",
+    "briefing skipped for \"IIT Ropar ranks 4th in IIRF AI Instituti\": This operation was aborted",
+    "briefing skipped for \"US STOCKS-Wall Street slumps as AI uncer\": This operation was aborted",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
