@@ -1,15 +1,15 @@
 {
-  "runAt": "2026-12-31T06:58:06.796Z",
+  "runAt": "2026-12-31T20:03:19.068Z",
   "outcome": "partial",
   "totals": {
-    "fetched": 186,
-    "afterFilter": 209,
-    "clusters": 155,
+    "fetched": 206,
+    "afterFilter": 88,
+    "clusters": 83,
     "linkRotDropped": 0,
-    "llmCallsUsed": 3
+    "llmCallsUsed": 6
   },
   "llmCallsToday": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "count": 6
   },
   "sources": [
@@ -44,6 +44,16 @@
       "disabledAt": "2026-12-26T06:21:01.472Z"
     },
     {
+      "name": "businesstoday.in",
+      "provider": "feed",
+      "status": "ok",
+      "articlesFetched": 20,
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
+      "disabledAt": null
+    },
+    {
       "name": "deccanchronicle.com",
       "provider": "feed",
       "status": "disabled",
@@ -60,7 +70,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-31T06:58:06.796Z",
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
       "disabledAt": null
     },
     {
@@ -210,7 +220,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-31T06:58:06.796Z",
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
       "disabledAt": null
     },
     {
@@ -258,20 +268,20 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 11,
+      "consecutiveFailures": 12,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-24T19:04:13.947Z"
+      "disabledAt": "2026-12-31T20:03:19.068Z"
     },
     {
       "name": "AI research",
       "provider": "gdelt",
-      "status": "failed",
+      "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 2,
-      "lastError": "HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22AI%20research%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
+      "consecutiveFailures": 3,
+      "lastError": "fetch failed",
       "lastSuccessAt": "2026-12-30T06:56:08.658Z",
-      "disabledAt": null
+      "disabledAt": "2026-12-31T20:03:19.068Z"
     },
     {
       "name": "LLMs",
@@ -300,7 +310,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-31T06:58:06.796Z",
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
       "disabledAt": null
     },
     {
@@ -310,7 +320,7 @@
       "articlesFetched": 6,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-31T06:58:06.796Z",
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
       "disabledAt": null
     },
     {
@@ -320,7 +330,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-31T06:58:06.796Z",
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
       "disabledAt": null
     },
     {
@@ -330,7 +340,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-31T06:58:06.796Z",
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
       "disabledAt": null
     },
     {
@@ -340,7 +350,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-31T06:58:06.796Z",
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
       "disabledAt": null
     },
     {
@@ -350,16 +360,18 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-31T06:58:06.796Z",
+      "lastSuccessAt": "2026-12-31T20:03:19.068Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "gdelt:AI research: HTTP 429 for https://api.gdeltproject.org/api/v2/doc/doc?query=%22AI%20research%22%20sourcelang%3Aenglish&mode=artlist&format=json&maxrecords=50&timespan=1d&sort=datedesc",
-    "feed:analyticsindiamag.com: HTTP 403 for https://analyticsindiamag.com/",
-    "briefing skipped for \"SageMaker HyperPod Inference Recommendat\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"IIT Ropar secures 4th rank in AI, stands\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "briefing skipped for \"Wars, hacks and the AI race top investor\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "gdelt:AI research: fetch failed",
+    "feed:tribuneindia.com: no usable feed found",
+    "briefing skipped for \"Northwestern Law LLM in Taxation Program\": This operation was aborted",
+    "briefing skipped for \"South Korea Opens Call for 3,072 AI GPUs\": This operation was aborted",
+    "briefing skipped for \"Sans AI Type Face Is AI Resistant\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"PE-VC investments reach a four-year high\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"Conversational AI In Healthcare Market S\": This operation was aborted",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
