@@ -1,27 +1,891 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T20:03:19.068Z",
+  "generatedAt": "2027-01-01T07:22:45.217Z",
   "clusters": [
     {
-      "id": "6d773eae2762079c",
-      "headline": "Northwestern Law LLM in Taxation Program Virtual Information Session",
-      "category": "models",
-      "publishedAt": "2026-12-31T20:00:00.000Z",
-      "score": 0.4824,
-      "publisherCount": 1,
+      "id": "b7f7d99602544942",
+      "headline": "‘This Is a National Emergency’: Bernie Sanders Demands AI Development Pause as Chuck Schumer Warns of Threats to Banking and Critical Infrastructure",
+      "category": "policy",
+      "publishedAt": "2027-01-01T03:57:40.000Z",
+      "score": 0.5148,
+      "publisherCount": 2,
       "featured": true,
       "lead": true,
       "articles": [
         {
-          "id": "3e076f8f3f61e1b2",
-          "headline": "Northwestern Law LLM in Taxation Program Virtual Information Session",
-          "source": "TaxProf Blog",
-          "domain": "unknown-taxprof-blog",
-          "category": "models",
-          "publishedAt": "2026-12-31T20:00:00.000Z",
+          "id": "633f3c71c63e408b",
+          "headline": "‘This Is a National Emergency’: Bernie Sanders Demands AI Development Pause as Chuck Schumer Warns of Threats to Banking and Critical Infrastructure",
+          "source": "Benzinga",
+          "domain": "unknown-benzinga",
+          "category": "policy",
+          "publishedAt": "2027-01-01T03:57:40.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeng5bFQ5bVRoRnptUGlwRFo5cVRGTkRjZFJoVzRwbllIQzNOc0R6OEpCdk1fZXVSd2s0azB5S0o4M0dEOWwwSkxmUk5NZWlOOUo2T1VJd1RYZTFsNVpndFNTYXVXQzgxSlI0UmFxYWZabmp5SGJSQmdhODRKOE5JNW1zVmx0R2tzS3JtV2lUaU9GbWd5cDlQWnBMbVlFdTRpRWFlM2FWRVQxUjB6Rnc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZElEMldTYmZJX3N3eE43SnF2b3VVM2NXWlZ2VTFIbWx1d1ZXWTFOT0R2WU9uVF9zSGtDczlvaHRfMS1MYUxDTWt6a09YSFBVdUdTbHVCQ3RPakg0WGN3UDRoZmFkdTg2SXNrcGo1T2JETlpZQ3N1SU00dGFFSkNHTG1oN3VITEY0RUFNR3IxZWRZSHZOOEdHTERQS0xFVjFxa19yT19XR0JNRV9ZSF9GRVBWelNBU2dfaFBEM1pCalVJbmlZTnVJ?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "b5b7088bddd5fe31",
+          "headline": "‘This Is a National Emergency’: Bernie Sanders Demands AI Development Pause as Chuck Schumer Warns of Threats to Banking and Critical Infrastructure",
+          "source": "TradingView",
+          "domain": "unknown-tradingview",
+          "category": "policy",
+          "publishedAt": "2027-01-01T03:57:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPbVNaZDhGWW9iSXBvZ0xtS1c5c0JYU0t2Z2dyc1VlRWN4MnlSNWtGZy1NYkdEclNaQ0VKSzhwQ3pfUmlyOTltU0Fvdk5vejJFU1JzUS10LWl0NFF4eEZrZUdQUEd3M0dXOFNvVFFEU1drNkdhSUtfbVZZbXpQV1pUVVh4OEFXd2RhYl9lb1JKOFpsSVJWQ0FFM01GMFNHa25FZ3lYT2haZzRYRkdhTWI5dndmd1VPazBTclM3WkM2MWxTWk83TEsxTzA2OVRzM1lwc25Fdl9nYmwzMzQxaFRzejdWVG1NUnNONzlRNTBmT0daam5jbzZIWVZrRmMxRjUyU0x5czJkZkNOWm54SFNTeWRrR1RzMVpNNldFVTdra1VSS3hPakVKQkZfbzI?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "According to reports from Benzinga and TradingView, Senator Bernie Sanders has urged a temporary halt to artificial intelligence work, characterizing the issue as an urgent domestic crisis. Concurrently, Senator Chuck Schumer cautioned that advanced systems pose hazards to the financial sector and key public utilities.",
+        "whyItMatters": "Government calls for development halts could introduce strict regulatory hurdles for upcoming machine learning deployments and research pipelines.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "71cd99338fb1fb2c",
+      "headline": "A Gradient-free Approach To Quantum Machine Learning Is Proven To Converge",
+      "category": "general",
+      "publishedAt": "2027-01-01T06:55:36.000Z",
+      "score": 0.4759,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "e8cd694aae8db12e",
+          "headline": "A Gradient-free Approach To Quantum Machine Learning Is Proven To Converge",
+          "source": "Quantum Zeitgeist",
+          "domain": "unknown-quantum-zeitgeist",
+          "category": "general",
+          "publishedAt": "2027-01-01T06:55:36.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3Vxc3Jya2JDVW1xcWxEeFJCakFodlNzWFBvLU5uV091MUdIU2RvbUxNQU1sUzV6WDRWVXFoaTFybGI0dnFhMnRtRVNkYkhNd09tclk0QXcwNkVXaHhNZ1BienNBZnhVLWFqdzZPZEpLaVV3U0RpSUZYUXRRa3FLTw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "A gradient-free method designed for quantum machine learning has been formally proven to reach convergence. This development establishes theoretical proof that optimization can succeed without calculating gradients in quantum settings.",
+        "whyItMatters": "Theoretical proof of convergence provides machine learning researchers with viable, non-gradient pathways for developing and training quantum algorithms.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "7bb44b04184252f3",
+      "headline": "Physics-Informed ML Detects, Reports Anomalies in Subsurface Data",
+      "category": "general",
+      "publishedAt": "2027-01-01T06:05:06.000Z",
+      "score": 0.4625,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "2e31333e9d8166e8",
+          "headline": "Physics-Informed ML Detects, Reports Anomalies in Subsurface Data",
+          "source": "JPT Homepage",
+          "domain": "unknown-jpt-homepage",
+          "category": "general",
+          "publishedAt": "2027-01-01T06:05:06.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0dWekgyaHNJX0U1d0dORXJod0drcU1qU3pqYl9ueVo0QVVLSW5QXzl0LVUza0pMQ2dxdjcyR1ZTYTJ0X0tiS01JaGFEVVdiVmlZM21FV1hjZFdCQi0xZlV4SkpEVHB5Z0lETkhHZ2hMLVhVajJucUdtb3c0OERudkRlaTRUbzJ2dVI1NVpLZnhaYWZzS2lhWlRINA?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "Physics-informed machine learning techniques are being implemented to recognize anomalies within subsurface data. Additionally, the approach is designed to report these identified subsurface irregularities.",
+        "whyItMatters": "It highlights practical applications of physics-informed machine learning for detecting anomalies in complex subsurface datasets.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "a88f7778b66b8122",
+      "headline": "Coupled Capacitance-Resistance-Model and ML Workflow Optimizes CO₂ EOR",
+      "category": "general",
+      "publishedAt": "2027-01-01T06:05:06.000Z",
+      "score": 0.4625,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ae2941a0aeeb7177",
+          "headline": "Coupled Capacitance-Resistance-Model and ML Workflow Optimizes CO₂ EOR",
+          "source": "JPT Homepage",
+          "domain": "unknown-jpt-homepage",
+          "category": "general",
+          "publishedAt": "2027-01-01T06:05:06.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaDRYUEJ5OUVGbVU0Zy1lMDhiajlUT1hXRkx6LURNaFRtanRPdWVJSVBoRjVrbkpQeVVyeGd2UmxYaE43TXRCSmlFcWxueDVQTVktY0dJMWpIQWdvVVdiSHRDSzF0eUwxMWIxT0haRFlzd1o3MkU5ZGhBRWtJYnhGYmFPb04wNHA1T3B1UXRFbENEOG5NZ2tqUlFVTjliQjlZRTF4ZmdfeFVBUkl6dUE?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "A new process combines a machine learning workflow with a capacitance-resistance model. The integrated approach is designed to optimize carbon dioxide enhanced oil recovery.",
+        "whyItMatters": "It demonstrates how machine learning workflows can be integrated with traditional physical models to improve industrial optimization processes.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "ab59bc7374d75c03",
+      "headline": "Data Science, Analytics, and Artificial Intelligence",
+      "category": "general",
+      "publishedAt": "2027-01-01T06:05:06.000Z",
+      "score": 0.4625,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "d17e946f01a49936",
+          "headline": "Data Science, Analytics, and Artificial Intelligence",
+          "source": "JPT Homepage",
+          "domain": "unknown-jpt-homepage",
+          "category": "general",
+          "publishedAt": "2027-01-01T06:05:06.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "343e38cf68a78994",
+      "headline": "Adani Green Energy Limited Signs TotalEnergies Term Sheets for 7 GW | Market News & Analysis",
+      "category": "general",
+      "publishedAt": "2027-01-01T05:39:04.000Z",
+      "score": 0.4559,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "a3053587f62cb32b",
+          "headline": "Adani Green Energy Limited Signs TotalEnergies Term Sheets for 7 GW | Market News & Analysis",
+          "source": "Multibagg AI",
+          "domain": "unknown-multibagg-ai",
+          "category": "general",
+          "publishedAt": "2027-01-01T05:39:04.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaHpIRURSaGcyaXVBcFVoZHN6ZjV2R09yVFV6VFAyNHpJcGFPWFNleldxTUJ0MkpaVE9OWEswdXpDaVRSdzJ6cWQyS2R4MmRLZXJUNk52RGtVS3REOThfN05BQ294UC1Vb1MyWW9UN1dKSzFkelVsWkZRZWRPUTBlN1NsdHBZNDFqeHE1Sw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "9c05acdcaac4b68f",
+      "headline": "30 minutes to 10 seconds: How Xurya puts AI to work in renewable energy",
+      "category": "general",
+      "publishedAt": "2027-01-01T05:16:55.000Z",
+      "score": 0.4503,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "a22647665306c823",
+          "headline": "30 minutes to 10 seconds: How Xurya puts AI to work in renewable energy",
+          "source": "ACV Capital",
+          "domain": "unknown-acv-capital",
+          "category": "general",
+          "publishedAt": "2027-01-01T05:16:55.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KQTBCN3V5LXI4VnY5a21YTHRnX2NsZlRDLXBEbGQwZ3ZjZWtzWnZYb3hWRDk2Y0tmbkRlaFZjd05RaFhTZVZhZ2dUd2dsd3c4SzRzVGZ1akNsRFB3VXpINGxjX2tVTlNUcFJpaTYzZVhFQ3NzMVVkNVdXNU9MekE?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "f1c530bfe03dade8",
+      "headline": "What will 2027 be like?",
+      "category": "general",
+      "publishedAt": "2027-01-01T05:01:01.000Z",
+      "score": 0.4464,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "23802f886a56978d",
+          "headline": "What will 2027 be like?",
+          "source": "Marginal REVOLUTION",
+          "domain": "unknown-marginal-revolution",
+          "category": "general",
+          "publishedAt": "2027-01-01T05:01:01.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0I3ck11Z2xwWXJHVHR1dTBZSjdyRVlYTVd0T2dIbjJJR3VrYmdlMHZzV0dGQzdIb1pPM0hla255NjF0NTB3d2IwSWdzTzdjX0RYMVdsVXFXNXpkT1hHcFEzYmRyRjA5UFZfaVhGOFVBR0ZucjRQWUF6Q1A5emxHUTFYNl85Q2ZCdXpsSTFB?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e474004732613c29",
+      "headline": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+      "category": "general",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "score": 0.4462,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "bdbd8020402b2465",
+          "headline": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+          "source": "The Guardian",
+          "domain": "unknown-the-guardian",
+          "category": "general",
+          "publishedAt": "2027-01-01T05:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVC14WV9keWJGam02bjk0bWZiZGxvTDJXNndxaGRUTF85cnNuazEzWjZrLW9UZXlGNFQxRkptQzFLbjZHZFVRYVB5a3lHWktGSGRqQ0xMdTJIQ0tIM3hmMzFETkVyVmMwSG5QQkY1dERCZmhnZmpUVW9FODN4eER6UVJmRk9QbXVlQmIyQzQ1ZVZaSkFUbWN4UEVDbkQ0REhXVE91OFA4ZHZMT0F4dzJYT0FKekx1LUVRQmlyRjdKbmNlRm8?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "d033701b7a7efa81",
+      "headline": "IT Q3 preview: Rupee appreciation to weight on margins; PL downgrades TCS, Wirpo, HCL Tech, LTTS",
+      "category": "general",
+      "publishedAt": "2027-01-01T04:35:34.000Z",
+      "score": 0.4403,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "82085efdd1031345",
+          "headline": "IT Q3 preview: Rupee appreciation to weight on margins; PL downgrades TCS, Wirpo, HCL Tech, LTTS",
+          "source": "Business News India: Latest Business News Today, Share Market, Economy",
+          "domain": "businesstoday.in",
+          "category": "general",
+          "publishedAt": "2027-01-01T04:35:34.000Z",
+          "snippet": "PL Capital expects subdued Q3FY27 growth for IT companies amid rupee appreciation, furloughs and AI spending pressures. Check its forecasts and preferred stocks.",
+          "imageUrl": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202701/6b372b77bc29a-the-nifty-it-index-gained-about-12-13-during-q3fy27--largely-led-by-tier-i-companies--while-its-two-012838574-16x9.png",
+          "url": "https://businesstoday.in/markets/stocks/story/it-q3-preview-rupee-appreciation-to-weight-on-margins-pl-downgrades-tcs-wirpo-hcl-tech-ltts-576726-2027-01-01",
+          "provider": "feed"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "a2b74818748074dc",
+      "headline": "SpaceX Super Intelligence Debuts Grok 5 Beta With 50% API Discount",
+      "category": "general",
+      "publishedAt": "2026-12-31T21:22:05.000Z",
+      "score": 0.4387,
+      "publisherCount": 2,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "aaf8e28e1a2e7944",
+          "headline": "SpaceX Super Intelligence Debuts Grok 5 Beta With 50% API Discount",
+          "source": "Unite.AI",
+          "domain": "unknown-unite-ai",
+          "category": "general",
+          "publishedAt": "2026-12-31T21:22:05.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDZVV1Jpb0hid19kLVUwZWJYamRlb1JuWVB0V1d4YUZWdWF1UEN3eTR2RVdXaGhjc3BhMVRNaTR4WkVjNnZWVXNIQUdMVUtpenVvRG5yMkVBNzkwVzhsZUM1ZXNDZVpFRHFWMy1KaE5Sb3MyUjZFQkh0anVwbVVKUzNPU04yRllvT1M4S2tNR3k?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "f0c3a9c0260d40ca",
+          "headline": "Introducing Grok 5 | SpaceX Super Intelligence",
+          "source": "spacexsi.com",
+          "domain": "unknown-spacexsi-com",
+          "category": "general",
+          "publishedAt": "2026-12-31T20:45:40.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "fd216153df4444ef",
+      "headline": "Perplexity Computer $25 Free Credits: How to Claim and the Catches — Free and Cheap LLM",
+      "category": "models",
+      "publishedAt": "2027-01-01T04:25:10.000Z",
+      "score": 0.4378,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "6306061631c8e013",
+          "headline": "Perplexity Computer $25 Free Credits: How to Claim and the Catches — Free and Cheap LLM",
+          "source": "Howl.Link",
+          "domain": "unknown-howl-link",
+          "category": "models",
+          "publishedAt": "2027-01-01T04:25:10.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RU3ktMjUtNm5YbHgteHcyd2tYS3R4dldDWkVJemVoTTdPZTQ3UGxRRmctM3Y5d1BNWm5r?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "Perplexity Computer is offering twenty-five dollars in complimentary credits for users exploring affordable language model services. Guides explain the steps required to obtain the balance while pointing out specific limitations associated with the offer.",
+        "whyItMatters": "Promotional credits offer researchers and developers more affordable access to test and evaluate emerging large language models.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "61d9fb044ff18c97",
+      "headline": "Grok 5 Tops FrontierRSI Test of AI Research and Engineering Tasks",
+      "category": "general",
+      "publishedAt": "2027-01-01T03:58:00.000Z",
+      "score": 0.4315,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "34630ccd50acd208",
+          "headline": "Grok 5 Tops FrontierRSI Test of AI Research and Engineering Tasks",
+          "source": "TOKENPOST",
+          "domain": "unknown-tokenpost",
+          "category": "general",
+          "publishedAt": "2027-01-01T03:58:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNmlHQ044Y2JHYmpQZkppbDFiSUc4WU9iUVpneU91X0Fuc3cwbkY1bGw3SkdxVWVXcFlydTVpOUpXTXUyMHNLZ0lfeTlWWWpTSWxmR2dfMUg2M2s?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "6f067821c109cf63",
+      "headline": "webProgramBench: No Frontier LLM Hits 95% Rebuild on 40 Apps",
+      "category": "models",
+      "publishedAt": "2027-01-01T03:54:48.000Z",
+      "score": 0.4308,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "5c60b48afc5a3a14",
+          "headline": "webProgramBench: No Frontier LLM Hits 95% Rebuild on 40 Apps",
+          "source": "AI Weekly",
+          "domain": "unknown-ai-weekly",
+          "category": "models",
+          "publishedAt": "2027-01-01T03:54:48.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMEQ5WEtuZEp4MUxrWDF5bnZBckJPaEtobEZlb3lNYjUtWkx4X1pHQThFSWhoZC1MMGpmbU45T21lTmZQbGpKQXZGRkxhZExpd0E5cDJJNlhqRmVVbVBwb3FJV1FrTlZ0U3VqTzlkVlF4WGE3aGdNVjlmZ01YRV96bG12WFo0ZC1lcW5VdUV3?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "A benchmark called webProgramBench evaluated the capabilities of leading large language models across forty applications. The assessment found that no frontier system managed to reach a ninety-five percent success rate when attempting to rebuild them.",
+        "whyItMatters": "The findings highlight ongoing performance limits in frontier language models when attempting comprehensive software application reconstruction.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "77a45f01f979a0b7",
+      "headline": "wsp-compiler Hits 0.962 on WeightBench Without LLMs or Gradients",
+      "category": "models",
+      "publishedAt": "2027-01-01T03:54:48.000Z",
+      "score": 0.4308,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "41a0c499fb47d68c",
+          "headline": "wsp-compiler Hits 0.962 on WeightBench Without LLMs or Gradients",
+          "source": "AI Weekly",
+          "domain": "unknown-ai-weekly",
+          "category": "models",
+          "publishedAt": "2027-01-01T03:54:48.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEc1MURyTmVmbkRlNmtMLUhleUJPX2dmNmlISU1HblFjMEszVE9TbnVMVlc0MFJHQ1c3MEJfYW16Y1hSdjQ4eDhDZG9ZSThRMElMQmhpR1o1UHNRNmh0QlR0N0NRSld6bDd0OU8xeGlGN0xyVXB0RGpGaEx2d1BPd3AyclpkSmlrd3pXelNhLTl3TVFX?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "The wsp-compiler system attained a score of 0.962 on the WeightBench benchmark. Notably, this result was accomplished without relying on large language models or gradient-based methods.",
+        "whyItMatters": "It shows that strong benchmark results can be achieved without depending on standard gradient optimization or large language models.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "ac01f770fcedad86",
+      "headline": "Learn AI Agent: 308 Blog Posts Ranked by Reader Interest",
+      "category": "general",
+      "publishedAt": "2027-01-01T03:45:45.000Z",
+      "score": 0.4287,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "816cc1f0779f8323",
+          "headline": "Learn AI Agent: 308 Blog Posts Ranked by Reader Interest",
+          "source": "HackerNoon",
+          "domain": "unknown-hackernoon",
+          "category": "general",
+          "publishedAt": "2027-01-01T03:45:45.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcWxkdW1FMk5BNUNGZkdISmdJYWxfMHJrVUpKSkYxVmdVbmVPcExlY3l5THRaZHpCeG1mQnNQTF95YzcyeExILUhxMTMwc2R2d0hscTNPMGhqYWZjOU5TYmFJYmxzOTFXWlBiczVYeTdFb29Ub2gxckZsUF9LZ056Z1RMQTU?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "4027615fa2fea1af",
+      "headline": "@rasbt says “The State of LLMs 2026” is finished",
+      "category": "models",
+      "publishedAt": "2027-01-01T03:38:05.000Z",
+      "score": 0.427,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "528b102227eca380",
+          "headline": "@rasbt says “The State of LLMs 2026” is finished",
+          "source": "Digg",
+          "domain": "unknown-digg",
+          "category": "models",
+          "publishedAt": "2027-01-01T03:38:05.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9vV0lreXVaTjVzRGZLUjNKM3loUVV4R2RhLUhFVVpzbkNqN3FOMEptYmVveGFtdURZZldzWURXcGxZUQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "af844e1efdb634c8",
+      "headline": "Machine Learning Tool Improves Specificity in Aortic Syndrome Assessment",
+      "category": "general",
+      "publishedAt": "2027-01-01T03:22:30.000Z",
+      "score": 0.4235,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "e043947e953da8de",
+          "headline": "Machine Learning Tool Improves Specificity in Aortic Syndrome Assessment",
+          "source": "Bioengineer.org",
+          "domain": "unknown-bioengineer-org",
+          "category": "general",
+          "publishedAt": "2027-01-01T03:22:30.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMFl5cVo3RjdCRjJLVUI5aGhEUkFYbm1fa1ItYkRkY1VFY3cyeDMzNUE4OWlOeXhua25CRE5EclZINXJrbkowMXprcWc1endaSWZobWxaQVNGR0llU19ULWp5TDUtYzI0NUxZdHF6MEdIekZkZ1VrdnBGSW9OY0pFb0NFaGFNZzhQWXVMZm5QbVJaSFJuU2pwcVZqTDIydw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "f191843bb2636296",
+      "headline": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
+      "category": "models",
+      "publishedAt": "2027-01-01T03:13:01.000Z",
+      "score": 0.4214,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "5d1fba857cfd2570",
+          "headline": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
+          "source": "Unite.AI",
+          "domain": "unknown-unite-ai",
+          "category": "models",
+          "publishedAt": "2027-01-01T03:13:01.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU12ZmMyMG9fc3pKUHRsWW5fa0lQOUxkZGFBUkt3WlhBWkdyalRfNnRrSHU1bl9waGNYRmtRUkZzTUp6eldScHZ1ZUNseWdfNzBrREp1U1QyUGFfcnFvOU5Bc25pVEdnbXhjT3MzQkpIcVlZRmFNZ0FYYnBRNmdUeFUxNEJFc2lIcHhEVQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "56f2f65852a21bde",
+      "headline": "Tech billionaires build bunkers, AI goes rogue: How real are AI fears?",
+      "category": "general",
+      "publishedAt": "2027-01-01T02:54:03.000Z",
+      "score": 0.4173,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "7935b59eacef5624",
+          "headline": "Tech billionaires build bunkers, AI goes rogue: How real are AI fears?",
+          "source": "The Korea Times",
+          "domain": "unknown-the-korea-times",
+          "category": "general",
+          "publishedAt": "2027-01-01T02:54:03.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcTIxYkV2UUtpazZhYXBJRHE2OGppcGFIWWVndTVFbGpKN1IwZUlPLUw2MTQ4NWpDV3RfSFBJeDVuY0FkR2pWQXdnYmJaaURSTWV4QjY4clEtOUJQY25wVnZucUc0SkRSd2pHTU82ZWZFTU9DcTgxRVhZanRyU3gwZ1djWmV2MzVjUUZSS3ZieHRLdk92WkVoRWctTmtPQnJVeHMxQjN5SGtYdUx1WFlrTUI1S05FVWRVUkx2dVZjTE1IaGNlRUdXUzAza9IBywFBVV95cUxQcTIxYkV2UUtpazZhYXBJRHE2OGppcGFIWWVndTVFbGpKN1IwZUlPLUw2MTQ4NWpDV3RfSFBJeDVuY0FkR2pWQXdnYmJaaURSTWV4QjY4clEtOUJQY25wVnZucUc0SkRSd2pHTU82ZWZFTU9DcTgxRVhZanRyU3gwZ1djWmV2MzVjUUZSS3ZieHRLdk92WkVoRWctTmtPQnJVeHMxQjN5SGtYdUx1WFlrTUI1S05FVWRVUkx2dVZjTE1IaGNlRUdXUzAzaw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "44f30fa5b0d42999",
+      "headline": "Huawei Ascend Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Past 5,000 Tokens/s",
+      "category": "general",
+      "publishedAt": "2027-01-01T02:45:50.000Z",
+      "score": 0.4155,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "922648f300f9aa1d",
+          "headline": "Huawei Ascend Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Past 5,000 Tokens/s",
+          "source": "news.lavx.hu",
+          "domain": "unknown-news-lavx-hu",
+          "category": "general",
+          "publishedAt": "2027-01-01T02:45:50.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUtyazFPQnNUSWJ2dDlBM1c1Tjg4eXZvcWhZa1FiRGdHclVsSl9TdEJxbGZwRXp6WXNlU0FUOVhfR05FMGZ2TTlhOWt2UnUzb3paMUpRRF81YlpxQXNyM3F5Y3lDRzlyZHcwd2JVNkVaNG1fMEhCSFBwbEdpV3o3SnlFb3Fzek5LZGZnY09VREF0Tmp6eGp6Q3QxTXRLcV9udk5YOGd1eDBvLTA?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "60dfecf2d9154003",
+      "headline": "AI, Data Analytics Key To Preventing Student Dropouts",
+      "category": "general",
+      "publishedAt": "2027-01-01T02:40:03.000Z",
+      "score": 0.4142,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "6f1673930131ffd9",
+          "headline": "AI, Data Analytics Key To Preventing Student Dropouts",
+          "source": "PenangToday",
+          "domain": "unknown-penangtoday",
+          "category": "general",
+          "publishedAt": "2027-01-01T02:40:03.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2xvMEFnYmdvRkZUVVZaR3plWXdJLVNqS1dSX3FGbEM1ZjBVeFhzTW5xQVlNYWVNUUhiVlc5TWJEYS15RmlHeFJSdlJkMDR6eWgwTUVQS3dLUjJmUkJaMzhaWEIzdldsaDZKTGJ4QzVLVjd2eVRVVmpFNVM3eGtTbm9kZzVWdTdqcldvXzBQNmc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "52d9b76085372288",
+      "headline": "Accelerating Next-Gen LLM Development: Can Memory and Personalization Unlock AGI Breakthroughs?",
+      "category": "models",
+      "publishedAt": "2027-01-01T01:18:51.000Z",
+      "score": 0.3975,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "c84dc83000592419",
+          "headline": "Accelerating Next-Gen LLM Development: Can Memory and Personalization Unlock AGI Breakthroughs?",
+          "source": "Baidu AI Cloud",
+          "domain": "unknown-baidu-ai-cloud",
+          "category": "models",
+          "publishedAt": "2027-01-01T01:18:51.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEMHJlbGxiRHliWGRVS05mWmY2Y09Ddjc2RGUzb3FRbExPNkE0N01nNG1uVmdsY0Y0Z0UzQkxxd2ItaHJKZ09ZTVBhNWtBczRlZ1NMcGVoMA?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e8e45447167fb657",
+      "headline": "Anthropic Security Plans Put Model Speed at Stake",
+      "category": "general",
+      "publishedAt": "2027-01-01T00:42:53.000Z",
+      "score": 0.3905,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "1fad0d8e762b95da",
+          "headline": "Anthropic Security Plans Put Model Speed at Stake",
+          "source": "remio",
+          "domain": "unknown-remio",
+          "category": "general",
+          "publishedAt": "2027-01-01T00:42:53.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONnI5d1lwa3NUTV9wRGJFRlg1WVF4NmpnYzdjcEhvcmpGU2FZazJ1NEVRN3BCb3Ffc08wUjUzbHJ1NVB3RURBMGE0Mm52ZF81NE5YQWhJN01CRm80cm13VjBIV2VobVpjRHI3OUJTOEwyLUw5bXU1bE1hQXBHVzRwWmItY1B3dw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "90f222bc4a249568",
+      "headline": "India's semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
+      "category": "industry",
+      "publishedAt": "2026-12-31T15:17:50.000Z",
+      "score": 0.3894,
+      "publisherCount": 2,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "59c9e92e9df7808a",
+          "headline": "India's semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
+          "source": "The Economic Times",
+          "domain": "economictimes.indiatimes.com",
+          "category": "industry",
+          "publishedAt": "2026-12-31T15:17:50.000Z",
+          "snippet": "A major development was the Union Cabinet's approval of Semicon 2.0 in July, with an outlay of Rs 1,27,500 crore. The programme aims to expand domestic chip design and manufacturing, support…",
+          "imageUrl": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-254700,resizemode-75,msid-137204471/tech/artificial-intelligence/indias-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027.jpg",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027/articleshow/137204471.cms",
+          "provider": "gnews"
+        },
+        {
+          "id": "18666bc6c2ee5b47",
+          "headline": "India’s semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
+          "source": "Devdiscourse News",
+          "domain": "devdiscourse.com",
+          "category": "industry",
+          "publishedAt": "2026-12-31T14:50:54.000Z",
+          "snippet": "India’s semiconductor and artificial intelligence (AI) investment drive gathered momentum in 2026, with manufacturing facilities beginning commercial production, the government approving a new…",
+          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fdevnews%2F31_12_2026_20_20_50_2806894.jpg&width=1200",
+          "url": "https://devdiscourse.com/article/business/4027609-indias-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027",
+          "provider": "feed"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "1f8cff87505186ce",
+      "headline": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+      "category": "models",
+      "publishedAt": "2027-01-01T00:25:00.000Z",
+      "score": 0.3871,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "5b96db689076b01e",
+          "headline": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+          "source": "SiliconANGLE",
+          "domain": "unknown-siliconangle",
+          "category": "models",
+          "publishedAt": "2027-01-01T00:25:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3ZLdHBISzRBNlBfcHlPZVREdmZkTnFwSW9rVEI0NzFWdS16UkY3Si1yNHpNSVZWeWlZVlhZaGQxWGJVTFU0MU1oclBkOV9QZ0x2RUp3VDY4b3ZwSWdYTDVsR1E0bnhiMlRCOEZhczVCTXVUQUlnbTdtN2RIVWpxYkp0akJ4VEJPMXdjajFTMDZQWVRFb2xKcXNVSFM5WUtXbXVXUWFzNVl2UTA?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "2d2806af6e3f7e14",
+      "headline": "DeepMind just built AI tools that reroute power grid bottlenecks",
+      "category": "general",
+      "publishedAt": "2027-01-01T00:20:00.000Z",
+      "score": 0.3862,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3cc27c523e3f6551",
+          "headline": "DeepMind just built AI tools that reroute power grid bottlenecks",
+          "source": "TechRadar",
+          "domain": "unknown-techradar",
+          "category": "general",
+          "publishedAt": "2027-01-01T00:20:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZUpaMkcyZWFuM2hPWThWMmV6NnA3TE5EXzltWjVwZzQ3LUd1LXRQSUktR1dGZjduUjByVG56VFhITFBxTGM3WUZpUkxHTkp0NFcwTFlZV3hnc0xEZE05dk5ad2xCaVpyR2gxWWVmQVd2V2NRQ2owN0Vsem9BU1hXVGhfRjlyTEo0aUM5R0tfQUh0SUJlSDR3UlBFN251UGdGd3U5bFRyWHhHaDBxRDR5OEU1dURlTVpaYnF1a3F1VG1jOVZhU0dLTVlRRnQxQkNsVDdZc0F3?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "b78451caa85f4dae",
+      "headline": "Next-Gen 3-Trillion-Parameter LLM Breakthrough: Deep Dive into Complex Task Handling and Engineering Implementation",
+      "category": "models",
+      "publishedAt": "2027-01-01T00:10:06.000Z",
+      "score": 0.3843,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "17049bc50fc31de0",
+          "headline": "Next-Gen 3-Trillion-Parameter LLM Breakthrough: Deep Dive into Complex Task Handling and Engineering Implementation",
+          "source": "Baidu AI Cloud",
+          "domain": "unknown-baidu-ai-cloud",
+          "category": "models",
+          "publishedAt": "2027-01-01T00:10:06.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oWE9wTFN2WUpVS0tESXltOVZodVpvM3lNaTNHcGd6bTRhMmJ6TXRXYlRCdWNCaGVIb0RXT3YxYWJXNWZSaGhHN2RKRVltMkNPWFc5bFp0QQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "bd63ced44dd09f6b",
+      "headline": "‘Leading AI scholar’ Stuart Russell calls race to develop large language models a “$10 trillion mistake”",
+      "category": "general",
+      "publishedAt": "2027-01-01T00:07:00.000Z",
+      "score": 0.3837,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "d96a75dfc9b9a19a",
+          "headline": "‘Leading AI scholar’ Stuart Russell calls race to develop large language models a “$10 trillion mistake”",
+          "source": "경향신문",
+          "domain": "unknown-경향신문",
+          "category": "general",
+          "publishedAt": "2027-01-01T00:07:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UeVoxbndiaXJsRnBhLVZRSU9vWEp6aUlmeTI5X0J4dXplb1N0TGkwR3kzbG1wTTlsRVpDbmJPeW03Q0pkNE5KTGo5Rmh6SWhZUDJ5NkRyR014YVBXSlE?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "c267fe507e85a36a",
+      "headline": "New Open-Source LLM with 3 Trillion Parameters: Technical Breakthroughs and Ecosystem Value",
+      "category": "models",
+      "publishedAt": "2027-01-01T00:05:37.000Z",
+      "score": 0.3835,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "7c73c4f7103f69d3",
+          "headline": "New Open-Source LLM with 3 Trillion Parameters: Technical Breakthroughs and Ecosystem Value",
+          "source": "Baidu AI Cloud",
+          "domain": "unknown-baidu-ai-cloud",
+          "category": "models",
+          "publishedAt": "2027-01-01T00:05:37.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80b2NBN1lGRERBVkV0ZWtiWkxhRlAtN1RPNzN6alFZSkFPWmh3RGlXUVVEdk5VMEV0MkhTaFlzTGp4blNGN3FqdGQ3OER1XzFYRktLUUl1Yw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "96d59b1dbf30b650",
+      "headline": "AI Agents Built 3 Planners in 76-123 Hours: Paper Explained",
+      "category": "research",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3824,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "9fc64940e768e518",
+          "headline": "AI Agents Built 3 Planners in 76-123 Hours: Paper Explained",
+          "source": "explainx.ai",
+          "domain": "unknown-explainx-ai",
+          "category": "research",
+          "publishedAt": "2027-01-01T00:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXhNZ0ZDV3I3dzBoTFl5R1dDdDJGQ2xPUjRnWUk2T2pieS1TS1UxVk1FRzJrX0hOQk81T05POVRqa1BVV0RpVDE1UjYxSklKT1R3ZmZwZExBaDR6c2plb3lSSDFXNV9UUzZ0dTMzd0lDVW1zeWJkZVNySnM4TjB0TGdKamhlM00tV09vNlRWRXZwbFdnRHVSbVRITVU0RDc1Y1BYNnVGTzNBY2dFTUc0a3pBNnZhalpi?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e0a29772e08412e2",
+      "headline": "Windfall eGPU Driver: AMD and Nvidia on Apple Silicon",
+      "category": "general",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3824,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "889c93e95ef407c7",
+          "headline": "Windfall eGPU Driver: AMD and Nvidia on Apple Silicon",
+          "source": "explainx.ai",
+          "domain": "unknown-explainx-ai",
+          "category": "general",
+          "publishedAt": "2027-01-01T00:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemVaWTRlSEZQUWFialFERWdjQnlrRGVwcWFLcXNXTEdOZDdQdDBUeFJybExqWFVPVVhud1RsYVJ3OExuSUYxOHp2OWl5NUJ4bmFWNS1oMmhiQ3lTOHlSZ3FvTHpzMTNiUlVZdmQ0RV9idTdGY2lHNmZsZ2hINmwweGoyRHhhVXNsWk1nRmhXYXgxeVZsM1lsY1h1Y0VJMnBCLWIzSnJJNzktcjFa?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "4734162a606ea48f",
+      "headline": "NIH targets research fraud as AI flags hundreds of papers",
+      "category": "research",
+      "publishedAt": "2026-12-31T23:43:24.000Z",
+      "score": 0.3794,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "a74eb77c3ebcf42d",
+          "headline": "NIH targets research fraud as AI flags hundreds of papers",
+          "source": "R&D World",
+          "domain": "unknown-r-d-world",
+          "category": "research",
+          "publishedAt": "2026-12-31T23:43:24.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91dXBMZ29UZnVqMnc5RFBKTWdHWk5PRHczaTZNV0x5YUVEZTlGaUFnSEx1clFQelVzUkFPLWhvUk5DZHhjd2Yyc3hselhoaHJsQ2lNclI2VkhOcnFlWURDSmpQTUsxVHpmNi1rc1FNdw?oc=5",
           "provider": "google-news"
         }
       ],
@@ -32,9 +896,9 @@
       "headline": "South Korea Opens Call for 3,072 AI GPUs",
       "category": "general",
       "publishedAt": "2026-12-31T13:38:50.000Z",
-      "score": 0.4768,
+      "score": 0.3787,
       "publisherCount": 2,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -65,13 +929,437 @@
       "briefing": null
     },
     {
+      "id": "c8911f8936319e2c",
+      "headline": "AI, cybersecurity jobs may boom by 2032, while these common roles face a sharp decline",
+      "category": "general",
+      "publishedAt": "2026-12-31T23:30:16.000Z",
+      "score": 0.377,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "c567e04752650f61",
+          "headline": "AI, cybersecurity jobs may boom by 2032, while these common roles face a sharp decline",
+          "source": "Business News India: Latest Business News Today, Share Market, Economy",
+          "domain": "businesstoday.in",
+          "category": "general",
+          "publishedAt": "2026-12-31T23:30:16.000Z",
+          "snippet": "The fastest-growing jobs by percentage are not always the ones that will create the most jobs.",
+          "imageUrl": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b364cc792965-employers-expect-generative-and-agentic-ai-to-drive-20-to-30-of-projected-growth-in-the-four-faste-313830521-16x9.png",
+          "url": "https://businesstoday.in/jobs/story/ai-cybersecurity-jobs-may-boom-by-2032-while-these-common-roles-face-a-sharp-decline-576675-2027-01-01",
+          "provider": "feed"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "4cbbf1b5cb4dec30",
+      "headline": "SRM AP Launches Padarth Khoj, an AI-DFT Platform to Accelerate Clean-Energy Materials Discovery",
+      "category": "models",
+      "publishedAt": "2026-12-31T12:40:32.000Z",
+      "score": 0.3728,
+      "publisherCount": 2,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "1387600d110bd11e",
+          "headline": "SRM AP Launches Padarth Khoj, an AI-DFT Platform to Accelerate Clean-Energy Materials Discovery",
+          "source": "TheWire.in",
+          "domain": "unknown-thewire-in",
+          "category": "models",
+          "publishedAt": "2026-12-31T12:40:32.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbE1HOVRtT3RmVUtsZElkXzRJdXlBNHVmMHpHZ2t6em50bDVyd091WXdGVGZrdUNoZ0hqcXN5QnZ6VVNrU3JMdXQtVzZoNXZ0ZGwtRkdVcEVHNmYtZE9ndXZoOThhWE0tMHZ6RmJNQ19wWG9nakxyZUtaQktMZkVYQnRNUTlwcmgwVXZOOHRFWGVFLWhJRmpxbU8zSzJSMHNZT3pQMTFMVkt3bDVGcWIzZVdpN1BQX1ZFbVdLdDVOeFhEc1RjSEVCdFVNLXdkQdIB0wFBVV95cUxNTzhkZ2NSVldEMnlIdG1IbUpSLXlRSnpERkJYaVZfUjc3SjJQTjRWT2VDN0NrVjdCVHVVMFBkd3BIMGswSE16RGp0c2s4LXFES2p5a2l0Y0pOVXRlaG01MXB6d0djeDBkMmRjVWJOYmlBa2k4a2FEd3ZEZlVPeWRKOXN5djQzUHJNd2VJNkotbkd4UmF5NHRJWG15dmpsU2lVYWpBczBDLVhiZ2FjdVFpQnRyS0szN0szMzNOVjE2b1hjX19NMmZJYndjOS15M3BWaGdz?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "32be6f84538d9b39",
+          "headline": "SRM AP Launches Padarth Khoj, an AI",
+          "source": "The Tribune",
+          "domain": "tribuneindia.com",
+          "category": "models",
+          "publishedAt": "2026-12-31T12:19:33.000Z",
+          "snippet": "SRM University-AP has launched Padarth Khoj, an AI-powered materials discovery platform developed by Prof. Ranjit Thapa, Professor and Dean of Research at SRM AP, together with his research team and…",
+          "imageUrl": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTdkM2VkMDIwLTA1MTQtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
+          "url": "https://tribuneindia.com/news/business/srm-ap-launches-padarth-khoj-an-ai-dft-platform-to-accelerate-clean-energy-materials-discovery",
+          "provider": "gnews"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "135ba4a28a7b8e99",
+      "headline": "Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling",
+      "category": "general",
+      "publishedAt": "2026-12-31T23:03:06.000Z",
+      "score": 0.3722,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "2f9c586b627d3920",
+          "headline": "Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling",
+          "source": "Unite.AI",
+          "domain": "unknown-unite-ai",
+          "category": "general",
+          "publishedAt": "2026-12-31T23:03:06.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelpsN3JNSDBKNnlDdGZKREJ6WXpIRHZ2eU1vYTVSZHhSaUl2c2MtUEQ1X21jZjVPS1IxdzBPZlhmd2ZPdWtHLWlOQjNwdkFwNUUtZEg5ZVk5Rl9jMHA3emhUbU0xbFF1OTZDYkwwRUE2ZE10b1hUTlk0ZXJKRllOZ1p6U21oNWdiT1ZGV3BxYVh2LXJMaFlN?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "24677a83a1f52d36",
+      "headline": "The role of universities in shaping trustworthy AI in society",
+      "category": "general",
+      "publishedAt": "2026-12-31T22:42:38.000Z",
+      "score": 0.3687,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "5314c93671d14a70",
+          "headline": "The role of universities in shaping trustworthy AI in society",
+          "source": "Nature",
+          "domain": "unknown-nature",
+          "category": "general",
+          "publishedAt": "2026-12-31T22:42:38.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CWEhEVldjT21PVUZfZDJMZDVhRWs4bmFwcV91LTNSbjlwU1RoMVJVbW10N2ZOWlNHUEhBRUJhMHdTVnhnblhzcGs3YXpXTS1IbmhycFJaU2FRVFZaT2xz?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "754962e3c6fbbf2d",
+      "headline": "Generative AI on AWS",
+      "category": "general",
+      "publishedAt": "2026-12-31T22:42:35.000Z",
+      "score": 0.3687,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "166b34b80a161d78",
+          "headline": "Generative AI on AWS",
+          "source": "Amazon Web Services",
+          "domain": "unknown-amazon-web-services",
+          "category": "general",
+          "publishedAt": "2026-12-31T22:42:35.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ndGZOekFIdnhUN3FBa2VjS0o5clA2bUhnbkFSVmd5aWo5YWZQWWdaTVdyTUNrNUg5VktRaUM5T2VtZmNSTWhDMG5iMHVDd3RYVnFMdFNreldHbTBZc3BV?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "1a83b684963a51f5",
+      "headline": "How to submit | Robust and generalizable AI for drug discovery",
+      "category": "general",
+      "publishedAt": "2026-12-31T22:34:34.000Z",
+      "score": 0.3673,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "1a3bfde4142a4510",
+          "headline": "How to submit | Robust and generalizable AI for drug discovery",
+          "source": "Nature",
+          "domain": "unknown-nature",
+          "category": "general",
+          "publishedAt": "2026-12-31T22:34:34.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NdEV1UXRnaTN5eVZ0eVZBcWhxdFhmcFFFVTVuTExta09ma2FCTDJXVW9oNGQxc0FvdWtOLUkzdHh0Tlh2Z2d5NTVZaVFfS3g5MF9JT3RaUUtmNDNkRXV0NkJRMmFVeWw4S1o4?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "529990f5e94f4f0f",
+      "headline": "Grok 5 Is Not Nerfed For AI Work Unlike Other Frontier Models, Says Elon Musk",
+      "category": "general",
+      "publishedAt": "2026-12-31T22:17:47.000Z",
+      "score": 0.3645,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "cd5b04eef9137d43",
+          "headline": "Grok 5 Is Not Nerfed For AI Work Unlike Other Frontier Models, Says Elon Musk",
+          "source": "OfficeChai",
+          "domain": "unknown-officechai",
+          "category": "general",
+          "publishedAt": "2026-12-31T22:17:47.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd1JaaXdZdWU2ZEwtVmZSZTlveWpIa1B3TEwwMDdSUUpqNFBwbmJOaWhfRTdMYkFzUHVYWnhmazhISy1GVkUxcEdPQS00V1FmM21vclJmVnpFbzhPQkluc1FmMklYVlZNQWFsVkhGbk9FdUZVc1ZIWS1kM1R5YXo4dzd1bDBWSE1IRk1UcGlGclZEUjJaOWNoemJxZzR1RUU3Mk1LNHlR?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "953bffae013695ef",
+      "headline": "2026 was the year AI killed jobs: Top 5 careers that won this year",
+      "category": "general",
+      "publishedAt": "2026-12-31T10:41:13.000Z",
+      "score": 0.3617,
+      "publisherCount": 2,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ce77e82cf3b85be0",
+          "headline": "2026 was the year AI killed jobs: Top 5 careers that won this year",
+          "source": "The Week",
+          "domain": "unknown-the-week",
+          "category": "general",
+          "publishedAt": "2026-12-31T10:41:13.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CQktTUlZIN3pYbGt6TnF0RXlheFoxb2V4N2R6SUJRRXU2N2gxdnE2UkZTWU1rQjNjQTVodDRUUmpKM1d5ZXltTUN1YVN2ZEh1U3gycFpCak5ybUtacVB3bHB1Qy1XcDNpOGxfSkZxMVRXQWFQQ2Fkd1dSWdIBgAFBVV95cUxQUVRMM0hNaHE4Y25pcS0tc1lDQTVzU000RUJGNlAtWXNTMU5WQnFweTNvTUVRdVBKTE5MbV9DYmNlcFJPMjNLN0VoWHBYNUYzYnAyYkRzU1M5b0t0RFV3dlU0SXlFZFZwN1J1T1pfX29oaEZ4YkNpaDRteXdwbXBnOA?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "0c023203deaf9219",
+          "headline": "2026 was the year AI killed jobs: Top 5 careers that won this year",
+          "source": "THE WEEK",
+          "domain": "theweek.in",
+          "category": "general",
+          "publishedAt": "2026-12-31T10:41:13.000Z",
+          "snippet": "The year witnessed a significant surge in demand for AI and machine learning engineers, cybersecurity specialists, and cloud infrastructure professionals",
+          "imageUrl": "https://img.theweek.in/content/dam/week/en/archive/news/biz-tech/images/2026/7/24/Jobs-Career-Tech-India-Shutterstock.jpg",
+          "url": "https://theweek.in/news/biz-tech/2026/12/31/ai-job-market-2026.html",
+          "provider": "gnews"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "f42a7b4ab638bd57",
+      "headline": "The future of AI is in China, says computational psychologist Michal Kosinski",
+      "category": "general",
+      "publishedAt": "2026-12-31T22:00:18.000Z",
+      "score": 0.3615,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "646fc07bebeaa2d0",
+          "headline": "The future of AI is in China, says computational psychologist Michal Kosinski",
+          "source": "South China Morning Post",
+          "domain": "unknown-south-china-morning-post",
+          "category": "general",
+          "publishedAt": "2026-12-31T22:00:18.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdVlsaThxVkJsWGpXX3QwN3VNc2FQYnYxT3QxZmpTZWFnaW5uWDN3V1U0Y1Y2WUhoOVVNZkRJaXVXZnotTjVfNWxmd0JXQk5FRjlkcUZqNEZvd3o2RHJHVzR6WXVlTjhwaFhTU1A4aXpERnRKb0poVHdxcXphYmpQT3ZaTS1MZGdBR0xHT0NwY2JjMmdUb09ITVh5UkIyd3Y1UGdzRUJ3QUpNNG1neVNpUzYteXlTaHdkUl9v0gG7AUFVX3lxTFBENUI0VERrN1JfcFc4RlJldFhmM2VZMmJqaXRwVmJfRTdRWFEyYlMtS2YwWFpwaFYyZk9HRGRWSlFwdDhHWHZ0Y0RNQkhBbUFyalFCV0NNQVdmeFNuN3VaaF91UU43TndvT19GenpJc1h0d3lFbF9lenZsUHpFQ2hIRWpaODB0Q2c4N3NSR1I1a1I1Ni11NVZZUmljYjBGdDNtTXR4SWVKSXZwZVJhZ1hSWXA2UEdhNmVfNjg?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "f903a7d12c3c20de",
+      "headline": "MIT Uses AI to Screen Defect Patterns for Fusion Magnets",
+      "category": "general",
+      "publishedAt": "2026-12-31T21:18:48.000Z",
+      "score": 0.3548,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "2cd5b945b1033f79",
+          "headline": "MIT Uses AI to Screen Defect Patterns for Fusion Magnets",
+          "source": "The Defiant",
+          "domain": "unknown-the-defiant",
+          "category": "general",
+          "publishedAt": "2026-12-31T21:18:48.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUlwRW5TWmI4NDdxOUpHZGtiQmo1YkJSWk5Icm9RSy1MTDRJN0lCUGM3NXhFYmU0V21UZ08yOVg4VFdmT0doZTlsTy10X19IVXF6UVBwbXMtckphVVctOC1WajF0U3QzN3lRWVJieHZINVBYdjBvR1hUMi1kRkdia3d4Ri1hcjd3UlFTaWk5ODVuVDVYakZ0Ml9RWXRPZ1E?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "61a7609901273ddb",
+      "headline": "Who Deserves to Be Person of the Year? (Not in a Hitler Way)",
+      "category": "general",
+      "publishedAt": "2026-12-31T21:16:10.000Z",
+      "score": 0.3544,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "c081bf4c1e69b716",
+          "headline": "Who Deserves to Be Person of the Year? (Not in a Hitler Way)",
+          "source": "Mediaite",
+          "domain": "unknown-mediaite",
+          "category": "general",
+          "publishedAt": "2026-12-31T21:16:10.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXVLS3Z5WURWWll4S0VzaE0xQTZuSlVCSjNURlMzZ29IeWNETUJOMkpLLXRsZ0hqNjhSY1hlNGZHa2l2c25XdmVqNjBQVmwxZVYzWEozSklUOUgtcTc5eHFkRHM1b2VORnJxTHpQbDYteW5kakF0aTlURzlGSENTTTVsRTVDOGZvVVQ4Zk5kNnpGV202bnc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "fb5588a8759d247b",
+      "headline": "AI Experts Speak: Memorable Quotes from Spectrum's AI Coverage",
+      "category": "general",
+      "publishedAt": "2026-12-31T21:07:18.000Z",
+      "score": 0.353,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "57ee35c5a24fc375",
+          "headline": "AI Experts Speak: Memorable Quotes from Spectrum's AI Coverage",
+          "source": "IEEE Spectrum",
+          "domain": "unknown-ieee-spectrum",
+          "category": "general",
+          "publishedAt": "2026-12-31T21:07:18.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuMS1SUFRRT0ZaaHVuN0JLbDRodEwwdXB2UXJCWnB0R3dpOGRBcjg2VjhtaVhXUGJOYVFZbnIxczE2ZUhLQi1UTzdTaFFZMzg2ZnNMVmE0NFU4R2x4QThuYy12RW1WdEo3NUY5el9WMkdfY3ZYVXc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "da7da3bbc157e83a",
+      "headline": "Human monitoring essential in AI deployment",
+      "category": "general",
+      "publishedAt": "2026-12-31T20:15:00.000Z",
+      "score": 0.345,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "365ecdde5f2a96c6",
+          "headline": "Human monitoring essential in AI deployment",
+          "source": "Times West Virginian",
+          "domain": "unknown-times-west-virginian",
+          "category": "general",
+          "publishedAt": "2026-12-31T20:15:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktoNks1UlZGQXM2bkU5WklZUTd2ajI5RmlPMUJkaGxjcE9SdDU2UzI5UHBQVUtzaDlHM1JaNU41MjkydXcteE01SmZHREJJM2x4Y0ZvQmhaLWpOU2t3Y3hJM25OckgzLUJRU1BzX251Sll1RU42SjhXQkppTTNyRlY1ODF4UXpSQ2JSc1Byb0RKV0lfb0NKQzk4dm1hZkNzeUlkSVJNc0k1WjlycVdDaGk2Nmp0OVdMYTFSWEdHM0R0b0FTaFZvZjZR?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "a9c7ceb2efa7d2dc",
+      "headline": "Legal-Tech AI Workflows Under Fire: Why Credentials, Local LLMs, and Static Sites Fail the 2026 Job-Market Audit + Video",
+      "category": "models",
+      "publishedAt": "2026-12-31T20:10:57.000Z",
+      "score": 0.3444,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "23e45d403f8f4432",
+          "headline": "Legal-Tech AI Workflows Under Fire: Why Credentials, Local LLMs, and Static Sites Fail the 2026 Job-Market Audit + Video",
+          "source": "Howl.Link",
+          "domain": "unknown-howl-link",
+          "category": "models",
+          "publishedAt": "2026-12-31T20:10:57.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMUW56YUF1bG1zMmNmRnBidjNFUFJEV3d1bEtIZmJmN2VMb01YWVd2c2ljSkUwaWF2THV3?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "6d773eae2762079c",
+      "headline": "Northwestern Law LLM in Taxation Program Virtual Information Session",
+      "category": "models",
+      "publishedAt": "2026-12-31T20:00:00.000Z",
+      "score": 0.3428,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3e076f8f3f61e1b2",
+          "headline": "Northwestern Law LLM in Taxation Program Virtual Information Session",
+          "source": "TaxProf Blog",
+          "domain": "unknown-taxprof-blog",
+          "category": "models",
+          "publishedAt": "2026-12-31T20:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeng5bFQ5bVRoRnptUGlwRFo5cVRGTkRjZFJoVzRwbllIQzNOc0R6OEpCdk1fZXVSd2s0azB5S0o4M0dEOWwwSkxmUk5NZWlOOUo2T1VJd1RYZTFsNVpndFNTYXVXQzgxSlI0UmFxYWZabmp5SGJSQmdhODRKOE5JNW1zVmx0R2tzS3JtV2lUaU9GbWd5cDlQWnBMbVlFdTRpRWFlM2FWRVQxUjB6Rnc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e703610279476605",
+      "headline": "River-1-Base packs 2.66T parameters into 52.8B active tokens at 57% MFU",
+      "category": "general",
+      "publishedAt": "2026-12-31T19:47:30.000Z",
+      "score": 0.3409,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "72a985c6ec121095",
+          "headline": "River-1-Base packs 2.66T parameters into 52.8B active tokens at 57% MFU",
+          "source": "news.lavx.hu",
+          "domain": "unknown-news-lavx-hu",
+          "category": "general",
+          "publishedAt": "2026-12-31T19:47:30.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON25kaEdxdnhvN2U4azhrZHpaVElaRDI5NmUyVlo2cHhURFZnNjNJZXdrbzdSLTBwb1FjMEpMRVAwQ2U0ekJPS2xjMUllVjJWRVRRV3ZHSDNvNzJOcUtnUmtvaFdHaUs1VUp4VHBMRHhNSjJBbE5zaXFkeG9CRjF6dzVBZjZrbGp2dHRqODNleC1yM25zcEhPSU9CM2JiTWhm?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "1d48e5874e6f45c5",
       "headline": "River-1-Base licence covers AI trained on output",
       "category": "general",
       "publishedAt": "2026-12-31T19:14:06.000Z",
-      "score": 0.47,
+      "score": 0.3361,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -98,9 +1386,9 @@
       "headline": "Sans AI Type Face Is AI Resistant",
       "category": "general",
       "publishedAt": "2026-12-31T19:08:05.000Z",
-      "score": 0.4684,
+      "score": 0.3353,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -119,11 +1407,36 @@
       "briefing": null
     },
     {
+      "id": "822511083976fdac",
+      "headline": "Algorithm Cuts Three-qubit Circuits To 16 CNOT Gates",
+      "category": "general",
+      "publishedAt": "2026-12-31T18:59:14.000Z",
+      "score": 0.334,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "1a012fae75abd638",
+          "headline": "Algorithm Cuts Three-qubit Circuits To 16 CNOT Gates",
+          "source": "Quantum Zeitgeist",
+          "domain": "unknown-quantum-zeitgeist",
+          "category": "general",
+          "publishedAt": "2026-12-31T18:59:14.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sUE9HWlRjUTM3Z0pjaGsyeVNtREdUUEpOMVZwRVdlOUF6MjIwZndBZFVSUmpjalVaenhkdGxaRnVJbDNDWDZ2MFhtR083dllfaUJQd0JYOFRBejViWG45dFllZUcxWHE5aHhfdWhhd3EzMmNvX3c?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "27d3fa912a7ecf66",
       "headline": "Project Overview ‹ 12 Predictions for AI 2027",
       "category": "general",
       "publishedAt": "2026-12-31T18:46:26.000Z",
-      "score": 0.4627,
+      "score": 0.3323,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -144,11 +1457,98 @@
       "briefing": null
     },
     {
+      "id": "de0ff7482edaa822",
+      "headline": "Elon Musk Takes Aim at AI Companies Calling Themselves \"Labs\": Stop Calling Yourselves Researchers, You're Just For-Profit Companies",
+      "category": "research",
+      "publishedAt": "2026-12-31T18:15:00.000Z",
+      "score": 0.328,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "52be4cffbbc34635",
+          "headline": "Elon Musk Takes Aim at AI Companies Calling Themselves \"Labs\": Stop Calling Yourselves Researchers, You're Just For-Profit Companies",
+          "source": "BigGo Finance",
+          "domain": "unknown-biggo-finance",
+          "category": "research",
+          "publishedAt": "2026-12-31T18:15:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82OWdxcUlLM1hpanlSYkZJT1RzdVA3TDN2YnJ1cjVETW1ucC1ORkh4Tlhma3lub2syMUFaRS15WVdvVWlJYWpScTFGOFlYMDkyMEM1WTRNWmZhaWRfdW5fWmlOZHNtYU1Ud0I4ZnhGOURxRjJRb2c?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "2006d2d90b74136b",
+      "headline": "US urges faster shift to quantum-safe encryption after AI advances raise security concerns",
+      "category": "policy",
+      "publishedAt": "2026-12-31T02:48:33.000Z",
+      "score": 0.328,
+      "publisherCount": 2,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "785bbb8248a986cb",
+          "headline": "US urges faster shift to quantum-safe encryption after AI advances raise security concerns",
+          "source": "Livemint",
+          "domain": "livemint.com",
+          "category": "policy",
+          "publishedAt": "2026-12-31T02:48:33.000Z",
+          "snippet": "The US government has called on businesses and government agencies to speed up the replacement of older encryption systems, warning that recent advances by artificial intelligence research…",
+          "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
+          "url": "https://livemint.com/technology/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns-11798685314298.html",
+          "provider": "gnews"
+        },
+        {
+          "id": "59e3b802e6720a6d",
+          "headline": "safe encryption after AI advances raise security concerns",
+          "source": "The Tribune",
+          "domain": "tribuneindia.com",
+          "category": "policy",
+          "publishedAt": "2026-12-31T02:47:39.000Z",
+          "snippet": "The US government has called on businesses and government agencies to speed up the replacement of older encryption systems, warning that recent advances by artificial intelligence research…",
+          "imageUrl": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYThlNmYwYmQwLTA0YzQtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
+          "url": "https://tribuneindia.com/news/business/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns",
+          "provider": "gnews"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "b587a54869251f38",
+      "headline": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "category": "policy",
+      "publishedAt": "2026-12-31T18:05:08.000Z",
+      "score": 0.3267,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "44989b77e42421f1",
+          "headline": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+          "source": "ZDNET",
+          "domain": "unknown-zdnet",
+          "category": "policy",
+          "publishedAt": "2026-12-31T18:05:08.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONEZrckRfZjRMZ0RHYy1XTS04WkVUS185OUFrMUtwcy1PVzd4dnRIQUV2RDNqREttSkg4V3UyUXIycG4yQkJOVU1YRmZ3eGlBYmUyWEhlTjlfQU5BUjVBdEZzSXhqeWNmZmxoRFF4cG53SVVHeWNhOEx2blhnZGdNZnp5MHJINEU5Yl9rWkVZNThYbnc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "b2b0ce6d235b62a2",
       "headline": "Suleyman Warns of 2027 AI Loss of Control Incident",
       "category": "general",
       "publishedAt": "2026-12-31T18:00:50.000Z",
-      "score": 0.4512,
+      "score": 0.3261,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -173,7 +1573,7 @@
       "headline": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
       "category": "general",
       "publishedAt": "2026-12-31T17:58:14.000Z",
-      "score": 0.4505,
+      "score": 0.3258,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -194,11 +1594,86 @@
       "briefing": null
     },
     {
+      "id": "dbe00ffb06799eb1",
+      "headline": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "category": "general",
+      "publishedAt": "2026-12-31T17:56:15.000Z",
+      "score": 0.3255,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "8ceb679ca98de695",
+          "headline": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+          "source": "Amazon Web Services",
+          "domain": "unknown-amazon-web-services",
+          "category": "general",
+          "publishedAt": "2026-12-31T17:56:15.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV3ZPd2FmRUZ5Zkw0MlB1NE8zVmRBM1g2RkZIbF9aY0NRZDB4NEc0UW9TR3pBcVdhU1VTYTkzNGJ6eUNCUUNibzVuLXpuOHlQRWJsd2liV3NPRy1tVGxGVmpPd2JBbWlueVVVaGJTR1Y1cFp5WXI5cEdQSDZjS0s3Q3hvR2ZxZ2o1QzZaRVFSRFEwMmg3eExaR2Y0bGFEa2tDa3Vxa0FONzJuQUlfdmNURnV6VFhnZG4wa243dW5YMlJlQQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "5c091ef6c5ea0a69",
+      "headline": "omp Pass Review: Is the $1,000 Usage Deal Real? | Free and Cheap LLM",
+      "category": "models",
+      "publishedAt": "2026-12-31T17:50:08.000Z",
+      "score": 0.3247,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ac9afae15c11c160",
+          "headline": "omp Pass Review: Is the $1,000 Usage Deal Real? | Free and Cheap LLM",
+          "source": "Howl.Link",
+          "domain": "unknown-howl-link",
+          "category": "models",
+          "publishedAt": "2026-12-31T17:50:08.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nbG00QXJvNDh4UmhudDBrdUdzM05zbnZuMzhaVWdSYndhTlByRlZaWkNaQ3NkUmFoaGQ4?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "f75667871334b955",
+      "headline": "If Two Neural Networks Agree, Did They Learn the Same Thing? | NeurIPS 2026 Reflections, Part 6",
+      "category": "general",
+      "publishedAt": "2026-12-31T17:01:02.000Z",
+      "score": 0.3184,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "9a5584787815e6d6",
+          "headline": "If Two Neural Networks Agree, Did They Learn the Same Thing? | NeurIPS 2026 Reflections, Part 6",
+          "source": "Medium",
+          "domain": "unknown-medium",
+          "category": "general",
+          "publishedAt": "2026-12-31T17:01:02.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbm5hTzF6MzZwVEhqeFVZcXVaMHd0akZGZFVRVDZydFJyNHVIVWg5N1RNV3YyUTlZM0lMSXhvbHg5WHBWNFY3RlZoQTlGN0VnRlRwQ0xjd3hUcnF3Wno3NXZaUjFYSDVVNUlRU3FsTmdHcl95WjEySTNDTEtYdWFWQktPRlFRN1o2T1JXeWppWm41RFI2Z1dvZEpNUVV2UUwwZS1LYTRicmI3cW5RNW5QdnJqdWFCUG5NOTNPQVFVaUJYdXBuTUhTVG4yVUFZbFRy?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "7aaa2cd62fbc79dd",
       "headline": "South Korea Plans Physical AI Push and Frontier AI Development",
       "category": "general",
       "publishedAt": "2026-12-31T16:50:02.000Z",
-      "score": 0.4342,
+      "score": 0.317,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -223,7 +1698,7 @@
       "headline": "Are AI Models Getting Dumber? 9/9 Fell to 6/9 in 2 Days",
       "category": "general",
       "publishedAt": "2026-12-31T16:34:37.000Z",
-      "score": 0.4306,
+      "score": 0.3152,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -248,7 +1723,7 @@
       "headline": "Artificial Intelligence: A Technical Specialization Preparing National Talent for the Future of Technology",
       "category": "general",
       "publishedAt": "2026-12-31T16:33:11.000Z",
-      "score": 0.4303,
+      "score": 0.315,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -273,7 +1748,7 @@
       "headline": "PE-VC investments reach a four-year high at $48.5 billion in 2026",
       "category": "industry",
       "publishedAt": "2026-12-31T16:30:37.000Z",
-      "score": 0.4297,
+      "score": 0.3147,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
@@ -294,11 +1769,61 @@
       "briefing": null
     },
     {
+      "id": "1fde773889463bb0",
+      "headline": "Waterproof Proof Assistant: River Architecture & QLoRA | AgentsPulse",
+      "category": "general",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "score": 0.311,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "96a4a9757f5db9c2",
+          "headline": "Waterproof Proof Assistant: River Architecture & QLoRA | AgentsPulse",
+          "source": "GitHub",
+          "domain": "unknown-github",
+          "category": "general",
+          "publishedAt": "2026-12-31T16:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLRnJSLWZPc2tXc2liOWlqMkVCc3RIXzNHUDhuc1pvRmpYSmFDTlYteDI3V3JaM3A4SGxFWnZrUkY3d19pdGplcFczU05WeWRFQm1tRUlTTk5odjhYelZ6NlA1Tk5vc255MFF1NzhmMGxNNFZPTnc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "f7fa5f68c037ec46",
+      "headline": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "category": "general",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "score": 0.311,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "f9db233727759e00",
+          "headline": "AI-powered approach could unlock more powerful magnets for fusion energy",
+          "source": "MIT News",
+          "domain": "unknown-mit-news",
+          "category": "general",
+          "publishedAt": "2026-12-31T16:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYU9fR3hfQTEwcWFCXzNucmhsQzFBNFg0XzdqMVdwdnBHUjZOTjhuSjBWRTR6OFY0VmZ1NzBRY3ljX19COGdCdmhBTlpoblFtS1NHWVc5b0UtVmhHdFhqcGtfNXpaUEZfMF9xRlJ5S3pxQURXbXFiYmlEMHZvTDc3U0thZHlrdVpySXdGdUhwZ3hyWmFaejBpc1FYQTA2MVlh?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "e7e1a1601da1b74f",
       "headline": "Conversational AI In Healthcare Market Size, Share, Trend, Revenue Report 2026 to 2035",
       "category": "industry",
       "publishedAt": "2026-12-31T15:40:34.000Z",
-      "score": 0.4185,
+      "score": 0.3087,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
@@ -323,9 +1848,9 @@
       "headline": "AI Godfathers Say Korea Could Lead Safety Research",
       "category": "policy",
       "publishedAt": "2026-12-31T15:36:00.000Z",
-      "score": 0.4176,
+      "score": 0.3082,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -348,7 +1873,7 @@
       "headline": "AI Boosts Productivity but Fails to Lift Profits and Sales",
       "category": "general",
       "publishedAt": "2026-12-31T15:33:58.000Z",
-      "score": 0.4171,
+      "score": 0.308,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -373,7 +1898,7 @@
       "headline": "OpenAI's India Push Puts AI Infrastructure and Workforce Development in Focus. Which Skills Could Gain Importance?",
       "category": "general",
       "publishedAt": "2026-12-31T15:22:04.000Z",
-      "score": 0.4146,
+      "score": 0.3066,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -398,9 +1923,9 @@
       "headline": "Study maps the trade-offs of quantizing diffusion language models",
       "category": "research",
       "publishedAt": "2026-12-31T15:19:46.000Z",
-      "score": 0.4141,
+      "score": 0.3063,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -423,7 +1948,7 @@
       "headline": "AI & Talmudic Knowledge Representation: Suboptimal Situations",
       "category": "general",
       "publishedAt": "2026-12-31T15:09:41.000Z",
-      "score": 0.4119,
+      "score": 0.3052,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -448,7 +1973,7 @@
       "headline": "Deep Learning Speeds Precise 3D Nanofabrication",
       "category": "general",
       "publishedAt": "2026-12-31T15:00:00.000Z",
-      "score": 0.4099,
+      "score": 0.3041,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -469,36 +1994,11 @@
       "briefing": null
     },
     {
-      "id": "90f222bc4a249568",
-      "headline": "India’s semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
-      "category": "industry",
-      "publishedAt": "2026-12-31T14:50:54.000Z",
-      "score": 0.408,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "18666bc6c2ee5b47",
-          "headline": "India’s semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
-          "source": "Devdiscourse News",
-          "domain": "devdiscourse.com",
-          "category": "industry",
-          "publishedAt": "2026-12-31T14:50:54.000Z",
-          "snippet": "India’s semiconductor and artificial intelligence (AI) investment drive gathered momentum in 2026, with manufacturing facilities beginning commercial production, the government approving a new…",
-          "imageUrl": "https://www.devdiscourse.com/img?imageUrl=https%3A%2F%2Fdevdiscourse.blob.core.windows.net%2Fdevnews%2F31_12_2026_20_20_50_2806894.jpg&width=1200",
-          "url": "https://devdiscourse.com/article/business/4027609-indias-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027",
-          "provider": "feed"
-        }
-      ],
-      "briefing": null
-    },
-    {
       "id": "8f45bd4f3d9b37eb",
       "headline": "US STOCKS SNAPSHOT-Wall St set for weakest year since 2022 as AI jitters, rate hikes sap appetite",
       "category": "general",
       "publishedAt": "2026-12-31T14:32:55.000Z",
-      "score": 0.4043,
+      "score": 0.3011,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -535,7 +2035,7 @@
       "headline": "AI Replacing Entrepreneurs: Meta's Wang, 3 Quotes",
       "category": "general",
       "publishedAt": "2026-12-31T14:15:44.000Z",
-      "score": 0.4008,
+      "score": 0.2992,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -560,7 +2060,7 @@
       "headline": "Quantum Data Re-uploading Improves Image Recognition By Widening Class Separation",
       "category": "general",
       "publishedAt": "2026-12-31T13:54:14.000Z",
-      "score": 0.3965,
+      "score": 0.297,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -585,7 +2085,7 @@
       "headline": "AI Cracks Theoretical Physics Conundrums: When Machine Learning Meets High-Energy Physics Calculations",
       "category": "general",
       "publishedAt": "2026-12-31T13:53:45.000Z",
-      "score": 0.3964,
+      "score": 0.2969,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -610,7 +2110,7 @@
       "headline": "Journal Pulls Kailum Graves Stories Over AI",
       "category": "general",
       "publishedAt": "2026-12-31T13:43:36.000Z",
-      "score": 0.3944,
+      "score": 0.2958,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -635,7 +2135,7 @@
       "headline": "Local AI in 2026, a month by month look at models, tools and VRAM",
       "category": "general",
       "publishedAt": "2026-12-31T13:42:19.000Z",
-      "score": 0.3942,
+      "score": 0.2957,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -660,7 +2160,7 @@
       "headline": "Anthropic CEO Calls for Stronger AI Security After Cyberattacks",
       "category": "general",
       "publishedAt": "2026-12-31T13:29:56.000Z",
-      "score": 0.3917,
+      "score": 0.2944,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -681,11 +2181,36 @@
       "briefing": null
     },
     {
+      "id": "c9d35430e97b48f0",
+      "headline": "10 Technology Trends To Watch In 2027: IBM's Big Predictions On AI, Robotics And Quantum Computing",
+      "category": "general",
+      "publishedAt": "2026-12-31T13:28:37.000Z",
+      "score": 0.2943,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "09cc4edc5e77b4a7",
+          "headline": "10 Technology Trends To Watch In 2027: IBM's Big Predictions On AI, Robotics And Quantum Computing",
+          "source": "News18",
+          "domain": "news18.com",
+          "category": "general",
+          "publishedAt": "2026-12-31T13:28:37.000Z",
+          "snippet": "IBM has identified 10 technology trends to watch in 2027, highlighting how AI agents could reshape workplaces, quantum computing, post-quantum security, and scientific research.",
+          "imageUrl": "https://images.news18.com/ibnlive/uploads/2026/12/IBM-2026-12-5241c9f3af2af7a91cc8e4498a851afc-1200x675.jpg",
+          "url": "https://news18.com/tech/10-technology-trends-to-watch-in-2027-ibms-big-predictions-on-ai-robotics-and-quantum-computing-10490911.html",
+          "provider": "gnews"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "6aa47bb0876cb3c2",
       "headline": "Elon Musk Says 'They Are Not Labs, They Are Literally For-Profit Corporations' in New Row With Yann Lecun",
       "category": "general",
       "publishedAt": "2026-12-31T13:26:04.000Z",
-      "score": 0.391,
+      "score": 0.294,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -710,7 +2235,7 @@
       "headline": "Anthropic CEO Delivers Stark AI Warning as Hack Threat Reaches 3 Firms",
       "category": "general",
       "publishedAt": "2026-12-31T13:26:01.000Z",
-      "score": 0.391,
+      "score": 0.294,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -735,7 +2260,7 @@
       "headline": "Machine Learning Predicts Dielectric Performance in Barium Titanate Ceramics",
       "category": "general",
       "publishedAt": "2026-12-31T13:24:06.000Z",
-      "score": 0.3906,
+      "score": 0.2938,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -760,9 +2285,9 @@
       "headline": "Surgical AI Exodus: Why Clinicians Are Ditching Claude—and How to Harden Your 2027 LLM Stack + Video",
       "category": "models",
       "publishedAt": "2026-12-31T13:21:41.000Z",
-      "score": 0.3902,
+      "score": 0.2936,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -785,7 +2310,7 @@
       "headline": "From Sangrur to the world stage, this boy brings a voice for safer AI",
       "category": "general",
       "publishedAt": "2026-12-31T13:19:00.000Z",
-      "score": 0.3897,
+      "score": 0.2933,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -810,9 +2335,9 @@
       "headline": "Saxena Image Communication Study Tests AI Secrecy",
       "category": "research",
       "publishedAt": "2026-12-31T13:12:41.000Z",
-      "score": 0.3884,
+      "score": 0.2927,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -835,9 +2360,9 @@
       "headline": "Cast Targets Agent Placement to Cut LLM Latency",
       "category": "models",
       "publishedAt": "2026-12-31T13:08:58.000Z",
-      "score": 0.3877,
+      "score": 0.2923,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -860,7 +2385,7 @@
       "headline": "AI Execution 2027: 4 Firms Named, 0 Figures Confirmed",
       "category": "general",
       "publishedAt": "2026-12-31T13:00:44.000Z",
-      "score": 0.3862,
+      "score": 0.2915,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -885,7 +2410,7 @@
       "headline": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional",
       "category": "industry",
       "publishedAt": "2026-12-31T12:49:47.000Z",
-      "score": 0.3841,
+      "score": 0.2904,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -906,38 +2431,13 @@
       "briefing": null
     },
     {
-      "id": "4cbbf1b5cb4dec30",
-      "headline": "SRM AP Launches Padarth Khoj, an AI-DFT Platform to Accelerate Clean-Energy Materials Discovery",
-      "category": "models",
-      "publishedAt": "2026-12-31T12:40:32.000Z",
-      "score": 0.3824,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "1387600d110bd11e",
-          "headline": "SRM AP Launches Padarth Khoj, an AI-DFT Platform to Accelerate Clean-Energy Materials Discovery",
-          "source": "TheWire.in",
-          "domain": "unknown-thewire-in",
-          "category": "models",
-          "publishedAt": "2026-12-31T12:40:32.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbE1HOVRtT3RmVUtsZElkXzRJdXlBNHVmMHpHZ2t6em50bDVyd091WXdGVGZrdUNoZ0hqcXN5QnZ6VVNrU3JMdXQtVzZoNXZ0ZGwtRkdVcEVHNmYtZE9ndXZoOThhWE0tMHZ6RmJNQ19wWG9nakxyZUtaQktMZkVYQnRNUTlwcmgwVXZOOHRFWGVFLWhJRmpxbU8zSzJSMHNZT3pQMTFMVkt3bDVGcWIzZVdpN1BQX1ZFbVdLdDVOeFhEc1RjSEVCdFVNLXdkQdIB0wFBVV95cUxNTzhkZ2NSVldEMnlIdG1IbUpSLXlRSnpERkJYaVZfUjc3SjJQTjRWT2VDN0NrVjdCVHVVMFBkd3BIMGswSE16RGp0c2s4LXFES2p5a2l0Y0pOVXRlaG01MXB6d0djeDBkMmRjVWJOYmlBa2k4a2FEd3ZEZlVPeWRKOXN5djQzUHJNd2VJNkotbkd4UmF5NHRJWG15dmpsU2lVYWpBczBDLVhiZ2FjdVFpQnRyS0szN0szMzNOVjE2b1hjX19NMmZJYndjOS15M3BWaGdz?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
       "id": "343b68288acba7e0",
       "headline": "Volunteers with AI tools log 186 claims against AI papers in three days; none confirmed by a second team",
       "category": "research",
       "publishedAt": "2026-12-31T12:39:04.000Z",
-      "score": 0.3822,
+      "score": 0.2893,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -956,50 +2456,13 @@
       "briefing": null
     },
     {
-      "id": "2006d2d90b74136b",
-      "headline": "US urges faster shift to quantum-safe encryption after AI advances raise security concerns",
-      "category": "policy",
-      "publishedAt": "2026-12-31T02:48:33.000Z",
-      "score": 0.3818,
-      "publisherCount": 2,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "785bbb8248a986cb",
-          "headline": "US urges faster shift to quantum-safe encryption after AI advances raise security concerns",
-          "source": "Livemint",
-          "domain": "livemint.com",
-          "category": "policy",
-          "publishedAt": "2026-12-31T02:48:33.000Z",
-          "snippet": "The US government has called on businesses and government agencies to speed up the replacement of older encryption systems, warning that recent advances by artificial intelligence research…",
-          "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
-          "url": "https://livemint.com/technology/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns-11798685314298.html",
-          "provider": "gnews"
-        },
-        {
-          "id": "59e3b802e6720a6d",
-          "headline": "safe encryption after AI advances raise security concerns",
-          "source": "The Tribune",
-          "domain": "tribuneindia.com",
-          "category": "policy",
-          "publishedAt": "2026-12-31T02:47:39.000Z",
-          "snippet": "The US government has called on businesses and government agencies to speed up the replacement of older encryption systems, warning that recent advances by artificial intelligence research…",
-          "imageUrl": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYThlNmYwYmQwLTA0YzQtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
-          "url": "https://tribuneindia.com/news/business/us-urges-faster-shift-to-quantum-safe-encryption-after-ai-advances-raise-security-concerns",
-          "provider": "gnews"
-        }
-      ],
-      "briefing": null
-    },
-    {
       "id": "f45f96b0540a328f",
       "headline": "NSU to introduce Bangladesh's first undergraduate programme in Applied and Computational Mathematics",
       "category": "policy",
       "publishedAt": "2026-12-31T12:28:58.000Z",
-      "score": 0.3803,
+      "score": 0.2883,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -1022,7 +2485,7 @@
       "headline": "AI pilots won't cut it: India's tech firms face pressure to prove real value in 2027",
       "category": "general",
       "publishedAt": "2026-12-31T12:22:30.000Z",
-      "score": 0.3791,
+      "score": 0.2877,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1047,7 +2510,7 @@
       "headline": "PIBBSS Fellowship 2027: Fully Funded AI Safety Research Fellowship Offering $4,000 Monthly Stipend",
       "category": "policy",
       "publishedAt": "2026-12-31T12:15:21.000Z",
-      "score": 0.3778,
+      "score": 0.287,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1072,7 +2535,7 @@
       "headline": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
       "category": "models",
       "publishedAt": "2026-12-31T11:59:00.000Z",
-      "score": 0.3749,
+      "score": 0.2855,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1097,7 +2560,7 @@
       "headline": "Moving from AI predictions to autonomous orchestration",
       "category": "general",
       "publishedAt": "2026-12-31T11:55:04.000Z",
-      "score": 0.3742,
+      "score": 0.2851,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1122,7 +2585,7 @@
       "headline": "Deep Learning Offers No Edge in Balanced BRFSS Diabetes Benchmark",
       "category": "research",
       "publishedAt": "2026-12-31T11:43:49.000Z",
-      "score": 0.3722,
+      "score": 0.284,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1143,11 +2606,36 @@
       "briefing": null
     },
     {
+      "id": "2e9c629d89c7340a",
+      "headline": "When AI Assesses Teachers",
+      "category": "general",
+      "publishedAt": "2026-12-31T11:23:51.000Z",
+      "score": 0.2822,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "7834db9d8246ba18",
+          "headline": "When AI Assesses Teachers",
+          "source": "On Wisconsin Magazine",
+          "domain": "unknown-on-wisconsin-magazine",
+          "category": "general",
+          "publishedAt": "2026-12-31T11:23:51.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WWW5LRTNWUk9RdFh5UGV6dE5ac2owLTlacFVrVlV0cVFEbGRSbFg0azNZVGRtdkVRRHRyQk1veE9DU2RKbEVkTWVCZ1dLeUt1RS1wcVNTX2NwMmlNbEdRSDlvcUlNcjhjbjVz?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "d41fafbaff837908",
       "headline": "DeepSeek V4.1 Flash: Architectural Innovations and Deployment Strategies for Ultra-Long Context LLMs",
       "category": "models",
       "publishedAt": "2026-12-31T11:19:42.000Z",
-      "score": 0.3681,
+      "score": 0.2818,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1172,7 +2660,7 @@
       "headline": "Solving a 1,000-piece jigsaw puzzle from photos with ChatGPT 6.3 Astra, Claude Opus 5.6, and Gemini 4 Carbon",
       "category": "models",
       "publishedAt": "2026-12-31T11:13:48.000Z",
-      "score": 0.3671,
+      "score": 0.2813,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1197,7 +2685,7 @@
       "headline": "Anthropic's Amodei says AI security must take priority over faster model development",
       "category": "general",
       "publishedAt": "2026-12-31T11:01:30.000Z",
-      "score": 0.365,
+      "score": 0.2802,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1222,7 +2710,7 @@
       "headline": "Trump administration vows to clean out ‘decades of rot’ in scientific research after stunning AI investigations",
       "category": "general",
       "publishedAt": "2026-12-31T11:00:01.000Z",
-      "score": 0.3647,
+      "score": 0.28,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1247,7 +2735,7 @@
       "headline": "Elon Musk takes aim at the 'extremely pretentious' part about AI companies",
       "category": "general",
       "publishedAt": "2026-12-31T11:00:00.000Z",
-      "score": 0.3647,
+      "score": 0.28,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1268,36 +2756,11 @@
       "briefing": null
     },
     {
-      "id": "55bae0c215c0ac1a",
-      "headline": "2026 was the year AI killed jobs: Top 5 careers that won this year",
-      "category": "general",
-      "publishedAt": "2026-12-31T10:41:13.000Z",
-      "score": 0.3616,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ce77e82cf3b85be0",
-          "headline": "2026 was the year AI killed jobs: Top 5 careers that won this year",
-          "source": "The Week",
-          "domain": "unknown-the-week",
-          "category": "general",
-          "publishedAt": "2026-12-31T10:41:13.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CQktTUlZIN3pYbGt6TnF0RXlheFoxb2V4N2R6SUJRRXU2N2gxdnE2UkZTWU1rQjNjQTVodDRUUmpKM1d5ZXltTUN1YVN2ZEh1U3gycFpCak5ybUtacVB3bHB1Qy1XcDNpOGxfSkZxMVRXQWFQQ2Fkd1dSWdIBgAFBVV95cUxQUVRMM0hNaHE4Y25pcS0tc1lDQTVzU000RUJGNlAtWXNTMU5WQnFweTNvTUVRdVBKTE5MbV9DYmNlcFJPMjNLN0VoWHBYNUYzYnAyYkRzU1M5b0t0RFV3dlU0SXlFZFZwN1J1T1pfX29oaEZ4YkNpaDRteXdwbXBnOA?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
       "id": "19cdfe10e6a5cebd",
       "headline": "From Apple smart glasses to OpenAI’s first device: 5 coolest tech gadgets to watch out for in 2027",
       "category": "general",
       "publishedAt": "2026-12-31T10:36:53.000Z",
-      "score": 0.3609,
+      "score": 0.278,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1318,11 +2781,36 @@
       "briefing": null
     },
     {
+      "id": "215ea0202cbd65ec",
+      "headline": "Harvard Free Data Science Courses 2027: Learn Data Analytics, R, Python and Machine Learning Online",
+      "category": "general",
+      "publishedAt": "2026-12-31T10:32:55.000Z",
+      "score": 0.2776,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3bc11095e7213171",
+          "headline": "Harvard Free Data Science Courses 2027: Learn Data Analytics, R, Python and Machine Learning Online",
+          "source": "MSME Africa",
+          "domain": "unknown-msme-africa",
+          "category": "general",
+          "publishedAt": "2026-12-31T10:32:55.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0FXTUg3Y0xvVjJfQ3Zqa19qbVVtT2VKSXlycU9VRk1RYlZNMWRhN3NNSWltOXVoWThNd0lKQ3VuNTJYMEl6VnR0OW96ZkUxS0VuX0kwX0RaWGJyTXRISHVqam5zaWxaTmtJUHAtRHNiNEd5YWpRaWNRUmgzTGFpcWhxUHBVejRkRWxGMmw3NmstNmM?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "7e36eea4c6e0cd36",
       "headline": "Retrospective LLM Workflow Missed One in Five Expert-Positive Labels",
       "category": "models",
       "publishedAt": "2026-12-31T10:08:42.000Z",
-      "score": 0.3563,
+      "score": 0.2755,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1347,7 +2835,7 @@
       "headline": "AI's road to new medical cures",
       "category": "general",
       "publishedAt": "2026-12-31T10:06:53.000Z",
-      "score": 0.356,
+      "score": 0.2754,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1372,7 +2860,7 @@
       "headline": "In the age of ChatGPT, Wikipedia is for geniuses",
       "category": "general",
       "publishedAt": "2026-12-31T10:03:00.000Z",
-      "score": 0.3554,
+      "score": 0.2751,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1397,7 +2885,7 @@
       "headline": "The Case for Learning in Public in the Age of AI | by Adnan Masood, PhD. | Dec, 2026",
       "category": "general",
       "publishedAt": "2026-12-31T10:01:03.000Z",
-      "score": 0.3551,
+      "score": 0.2749,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1422,7 +2910,7 @@
       "headline": "Indonesia's AI Expansion: Opportunities Beyond Data Centre Infrastructure",
       "category": "general",
       "publishedAt": "2026-12-31T09:43:51.000Z",
-      "score": 0.3524,
+      "score": 0.2734,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1447,7 +2935,7 @@
       "headline": "Artificial intelligence in 2026: A year of shifting agency, authority, autonomy and authenticity",
       "category": "general",
       "publishedAt": "2026-12-31T09:43:18.000Z",
-      "score": 0.3523,
+      "score": 0.2734,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1472,7 +2960,7 @@
       "headline": "Zoho founder Sridhar Vembu says AI will not replace humans; says ‘Intelligence as we see with AI is …’",
       "category": "general",
       "publishedAt": "2026-12-31T09:41:00.000Z",
-      "score": 0.3519,
+      "score": 0.2732,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1497,7 +2985,7 @@
       "headline": "KAIST R-DiT Cuts DiT Inference Memory 71.1% via Recursion",
       "category": "general",
       "publishedAt": "2026-12-31T09:33:58.000Z",
-      "score": 0.3508,
+      "score": 0.2726,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1522,7 +3010,7 @@
       "headline": "AI advances raise alarm as US warns outdated encryption could expose sensitive data",
       "category": "general",
       "publishedAt": "2026-12-31T09:33:45.000Z",
-      "score": 0.3508,
+      "score": 0.2726,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1547,7 +3035,7 @@
       "headline": "Perceived ability to critically evaluate AI outputs and self-reported research innovation ability among master’s students: associations through learning engagement and research self-efficacy",
       "category": "general",
       "publishedAt": "2026-12-31T09:19:53.000Z",
-      "score": 0.3487,
+      "score": 0.2715,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1572,7 +3060,7 @@
       "headline": "DIA Evidence and Impact India Seeks a Research Assistant (AI and Crime)",
       "category": "general",
       "publishedAt": "2026-12-31T09:10:19.000Z",
-      "score": 0.3472,
+      "score": 0.2707,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1593,36 +3081,11 @@
       "briefing": null
     },
     {
-      "id": "0281a443d77df82e",
-      "headline": "Comprehensive Guide to Free API Access for Leading LLMs Worldwide",
-      "category": "models",
-      "publishedAt": "2026-12-31T08:53:50.000Z",
-      "score": 0.3447,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "dc19f912fa95c332",
-          "headline": "Comprehensive Guide to Free API Access for Leading LLMs Worldwide",
-          "source": "Baidu AI Cloud",
-          "domain": "unknown-baidu-ai-cloud",
-          "category": "models",
-          "publishedAt": "2026-12-31T08:53:50.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zYmZkUW1EOVdkZEI1eS1pQVF4SnZtSFZHTkJTSzJOaW9QN0J1MW5VT3NtNEhSUHdhVDNzYU16b3dSTUhXY09BMlBLVVNDYWxMSUtER0oyZw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
       "id": "fde9f59d093a4a86",
       "headline": "Yann.ml And Lecun.ml: AI Researcher Mikhail Samin Launches Two Websites To Fact-Check Yann LeCun's Predictions On LLMs",
       "category": "models",
       "publishedAt": "2026-12-31T08:35:40.000Z",
-      "score": 0.342,
+      "score": 0.2679,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1643,11 +3106,61 @@
       "briefing": null
     },
     {
+      "id": "8f2ce7b11c1cdc0d",
+      "headline": "mEinstein Outlines Approach to Human Participation in an AI-Driven Economy",
+      "category": "general",
+      "publishedAt": "2026-12-31T08:28:18.000Z",
+      "score": 0.2674,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "66ab7e2401c9fbc0",
+          "headline": "mEinstein Outlines Approach to Human Participation in an AI-Driven Economy",
+          "source": "AiThority",
+          "domain": "unknown-aithority",
+          "category": "general",
+          "publishedAt": "2026-12-31T08:28:18.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOExlN2l5ZEZ0clR0eER3R1F2MURpeHpVOVJoNzNiWWEtNENnLXQ3NlctOV90a19tdm5MbEI3S0NBMF9yYnRjMjVLSy1vWTh1QjlqNG5KRWdISGp0X2pVTVQ1VEQ4WTl6WDBIRzZFOUdsY1NpTzdpVTQ1d3UybGZpUzVrM2xjV3BaU0lqSWFzbzNydnZxREV5QkdnNHdyM0RzOHFRZTQwMFFLXzc5Y0RPaVBpUjJRYVJlMkJJQUdGajdJNGRyNGxB?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "ef1b6e640af0e3c4",
+      "headline": "Managent Joins Vibrant Studio to Keep AI Coding Agents From Colliding",
+      "category": "general",
+      "publishedAt": "2026-12-31T08:24:09.000Z",
+      "score": 0.267,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "7a37ae66a55467ae",
+          "headline": "Managent Joins Vibrant Studio to Keep AI Coding Agents From Colliding",
+          "source": "AiThority",
+          "domain": "unknown-aithority",
+          "category": "general",
+          "publishedAt": "2026-12-31T08:24:09.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY1RqWXhERk9qejJ3WkQtQVVjSVltYXNWNXYyQkZoVERQall4elVzT0FpU09NVUkxd1JpZmhfTHdoR3dwWlVNQktIMVE5d29rSFQyelZQbmRuS0hVZzhyVzJtMDk0Zy1mOFlFbmhULWRPZXAzVHZ1Q0hzbEtzZ1FMZmdfRDB2cWhEVzNzV3V1NEZmcXl1dUtJZWJuUjlZdlp1N2xoVWxpR0x1Vm1OYXJfRmxGd05DWE9YTG5tQlN3?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "ccb3fda1c64a2246",
       "headline": "Global | AI and monetary policy: old risks, new challenges",
       "category": "general",
       "publishedAt": "2026-12-31T08:16:32.000Z",
-      "score": 0.3393,
+      "score": 0.2664,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1672,7 +3185,7 @@
       "headline": "DALPHA Raises $35M in Series A Funding to Develop AI That Predicts Human Behavior",
       "category": "industry",
       "publishedAt": "2026-12-31T08:05:46.000Z",
-      "score": 0.3377,
+      "score": 0.2656,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1693,61 +3206,11 @@
       "briefing": null
     },
     {
-      "id": "f8e05e1d66c2ea2a",
-      "headline": "Practical Analysis of Trillion-Parameter MoE Models: How to Objectively Evaluate Next-Gen LLM Capabilities",
-      "category": "models",
-      "publishedAt": "2026-12-31T07:31:20.000Z",
-      "score": 0.3329,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "e455dbf941c60e93",
-          "headline": "Practical Analysis of Trillion-Parameter MoE Models: How to Objectively Evaluate Next-Gen LLM Capabilities",
-          "source": "Baidu AI Cloud",
-          "domain": "unknown-baidu-ai-cloud",
-          "category": "models",
-          "publishedAt": "2026-12-31T07:31:20.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01SzFkMHpxcHFwcDltMjg3ZXgwY3laMksza3hxbXp2a29nVVo1dHgxV01pWXdWSHhpY08xTy1YZWJGOUYxd3ZPVU1Bdmg2ZXVCbEhoZjdVOA?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "9df575c354443af5",
-      "headline": "V4 Ultra-Long Context LLM Released: Technical Breakthroughs and Performance Analysis",
-      "category": "models",
-      "publishedAt": "2026-12-31T07:30:54.000Z",
-      "score": 0.3328,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "6dcd45dbd68b81a2",
-          "headline": "V4 Ultra-Long Context LLM Released: Technical Breakthroughs and Performance Analysis",
-          "source": "Baidu AI Cloud",
-          "domain": "unknown-baidu-ai-cloud",
-          "category": "models",
-          "publishedAt": "2026-12-31T07:30:54.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TZUNtY3I3dFFvcC1vSGZMWU55R3pFbkc3cXl6ME93aWM3eU9wLXNNTldGYm8teUh6ZHFyaWs2dDEtLWY0VnI1RDI4bkc5d3BkZVhZNFJLbw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
       "id": "1fabf49fc67c5bec",
       "headline": "AI Skills to Learn in 2027: 6 Worth Your Time, Ranked",
       "category": "general",
       "publishedAt": "2026-12-31T07:08:16.000Z",
-      "score": 0.3297,
+      "score": 0.2614,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1772,7 +3235,7 @@
       "headline": "Government Warns Officials Against Uploading Files To ChatGPT, Claude",
       "category": "models",
       "publishedAt": "2026-12-31T07:02:12.000Z",
-      "score": 0.3289,
+      "score": 0.2609,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1797,7 +3260,7 @@
       "headline": "‘The Greatest Challenge Our Species Has Ever Faced’: 10 AI Predictions for 2027",
       "category": "general",
       "publishedAt": "2026-12-31T07:00:00.000Z",
-      "score": 0.3286,
+      "score": 0.2608,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1822,7 +3285,7 @@
       "headline": "Latest in Cyber (@latestincyber): \"‘tis the season to be naughty\"",
       "category": "general",
       "publishedAt": "2026-12-31T06:14:55.000Z",
-      "score": 0.3226,
+      "score": 0.2576,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1847,7 +3310,7 @@
       "headline": "2027 to set stage for Indian telecom sector's intelligent digital future",
       "category": "general",
       "publishedAt": "2026-12-31T05:17:50.000Z",
-      "score": 0.3155,
+      "score": 0.2538,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1872,7 +3335,7 @@
       "headline": "All about Radha Krishna Gant, the IIT Madras Professor who used AI to shape 6G future",
       "category": "general",
       "publishedAt": "2026-12-31T05:11:37.000Z",
-      "score": 0.3147,
+      "score": 0.2534,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1897,7 +3360,7 @@
       "headline": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill",
       "category": "general",
       "publishedAt": "2026-12-31T04:34:58.000Z",
-      "score": 0.3103,
+      "score": 0.251,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1922,7 +3385,7 @@
       "headline": "Datatist - Predictive Marketing AI",
       "category": "general",
       "publishedAt": "2026-12-31T03:17:31.000Z",
-      "score": 0.3015,
+      "score": 0.2463,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1947,7 +3410,7 @@
       "headline": "Scientists urge new ground rules for tech-company research deals",
       "category": "general",
       "publishedAt": "2026-12-31T03:12:01.000Z",
-      "score": 0.3009,
+      "score": 0.246,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -1968,36 +3431,11 @@
       "briefing": null
     },
     {
-      "id": "f42c8ed7ccefa507",
-      "headline": "Physics-Informed Battery Model Cut Rule Violations Without Clear Accuracy Gains",
-      "category": "general",
-      "publishedAt": "2026-12-31T01:36:56.000Z",
-      "score": 0.291,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "4461759d0750e6c2",
-          "headline": "Physics-Informed Battery Model Cut Rule Violations Without Clear Accuracy Gains",
-          "source": "Bioengineer.org",
-          "domain": "unknown-bioengineer-org",
-          "category": "general",
-          "publishedAt": "2026-12-31T01:36:56.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkhOM3kxUl96Tk5FLWRpRmFuZ1ZIWWhsaFdQQjNadkRKaTZnck1PLWJEc0gwVHY2UW83a3oxZmpmVjBjdENLVDd2aTVOODVqVGJNTHFPYkVpd2s5cDZLaUFhczZsODBkaHk2bktoYnpsaGVkVUVTdzNPQmNsb0VxNUc3YktSMzdZLVpqdHBpYkFWYVZDNXJXczdwamNZSmJqcEFiWnRYbw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
       "id": "740abc0b8a0b003e",
       "headline": "“Will They Sit in the Chair or Just Walk Past?” DGIST Develops AI to Predict People’s Next Actions",
       "category": "general",
       "publishedAt": "2026-12-31T01:32:03.000Z",
-      "score": 0.2905,
+      "score": 0.2405,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -2022,7 +3460,7 @@
       "headline": "Yann LeCun calls chain-of-thought reasoning “a hack”",
       "category": "general",
       "publishedAt": "2026-12-31T01:18:45.000Z",
-      "score": 0.2892,
+      "score": 0.2398,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -2047,7 +3485,7 @@
       "headline": "Nature essay: science needs ground rules with tech firms",
       "category": "general",
       "publishedAt": "2026-12-31T00:12:01.000Z",
-      "score": 0.2829,
+      "score": 0.2364,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -2072,7 +3510,7 @@
       "headline": "AI’s 2026 science gains gave researchers more leads to test",
       "category": "research",
       "publishedAt": "2026-12-30T22:54:54.000Z",
-      "score": 0.276,
+      "score": 0.2327,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -2097,7 +3535,7 @@
       "headline": "How to cure your bot’s amnesia and give your favorite LLM a memory system in under an hour",
       "category": "models",
       "publishedAt": "2026-12-30T22:00:00.000Z",
-      "score": 0.2714,
+      "score": 0.2303,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
