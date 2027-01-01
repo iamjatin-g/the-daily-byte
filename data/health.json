@@ -1,16 +1,16 @@
 {
-  "runAt": "2027-01-01T07:22:45.217Z",
+  "runAt": "2027-01-01T20:14:20.906Z",
   "outcome": "success",
   "totals": {
-    "fetched": 186,
-    "afterFilter": 183,
-    "clusters": 137,
+    "fetched": 187,
+    "afterFilter": 86,
+    "clusters": 78,
     "linkRotDropped": 0,
-    "llmCallsUsed": 10
+    "llmCallsUsed": 5
   },
   "llmCallsToday": {
-    "date": "2027-01-01",
-    "count": 16
+    "date": "2027-01-02",
+    "count": 5
   },
   "sources": [
     {
@@ -50,7 +50,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2027-01-01T07:22:45.217Z",
+      "lastSuccessAt": "2027-01-01T20:14:20.906Z",
       "disabledAt": null
     },
     {
@@ -70,7 +70,7 @@
       "articlesFetched": 20,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2027-01-01T07:22:45.217Z",
+      "lastSuccessAt": "2027-01-01T20:14:20.906Z",
       "disabledAt": null
     },
     {
@@ -128,10 +128,10 @@
       "provider": "feed",
       "status": "disabled",
       "articlesFetched": 0,
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "lastError": "no usable feed found",
       "lastSuccessAt": null,
-      "disabledAt": "2026-12-25T18:54:46.208Z"
+      "disabledAt": "2027-01-01T20:14:20.906Z"
     },
     {
       "name": "livemint.com",
@@ -300,17 +300,17 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2027-01-01T07:22:45.217Z",
+      "lastSuccessAt": "2027-01-01T20:14:20.906Z",
       "disabledAt": null
     },
     {
       "name": "LLMs",
       "provider": "gnews",
       "status": "ok",
-      "articlesFetched": 6,
+      "articlesFetched": 7,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2027-01-01T07:22:45.217Z",
+      "lastSuccessAt": "2027-01-01T20:14:20.906Z",
       "disabledAt": null
     },
     {
@@ -320,7 +320,7 @@
       "articlesFetched": 10,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2027-01-01T07:22:45.217Z",
+      "lastSuccessAt": "2027-01-01T20:14:20.906Z",
       "disabledAt": null
     },
     {
@@ -330,7 +330,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2027-01-01T07:22:45.217Z",
+      "lastSuccessAt": "2027-01-01T20:14:20.906Z",
       "disabledAt": null
     },
     {
@@ -340,7 +340,7 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2027-01-01T07:22:45.217Z",
+      "lastSuccessAt": "2027-01-01T20:14:20.906Z",
       "disabledAt": null
     },
     {
@@ -350,16 +350,15 @@
       "articlesFetched": 40,
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2027-01-01T07:22:45.217Z",
+      "lastSuccessAt": "2027-01-01T20:14:20.906Z",
       "disabledAt": null
     }
   ],
   "errors": [
-    "feed:economictimes.indiatimes.com: HTTP 403 for https://economictimes.indiatimes.com/",
-    "feed:news18.com: HTTP 403 for https://news18.com/",
-    "briefing skipped for \"India's semiconductor and AI investments\": output copies wording from a source",
-    "briefing skipped for \"AI Agents Built 3 Planners in 76-123 Hou\": This operation was aborted",
-    "briefing skipped for \"NIH targets research fraud as AI flags h\": This operation was aborted",
+    "feed:indiatoday.in: no usable feed found",
+    "briefing skipped for \"AWS Greenlight Puts a Mathematician Insi\": This operation was aborted",
+    "briefing skipped for \"Run LLM Locally: 12 Steps, 75 Min Fit Ch\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "briefing skipped for \"UCSF Alzheimer’s study faces new questio\": LLM HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
     "briefings: 3 failures in a row, stopping for this run"
   ]
 }
