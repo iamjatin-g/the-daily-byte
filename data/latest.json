@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T20:14:20.906Z",
+  "generatedAt": "2027-01-02T06:53:02.914Z",
   "lead": {
     "id": "1ef124ff1739fce9",
     "headline": "Musk says Grok 5 is not limited for AI research, but SpaceXSI’s rules still ban rivals",
     "category": "policy",
     "publishedAt": "2027-01-01T18:54:24.000Z",
-    "score": 0.7119,
+    "score": 0.5876,
     "publisherCount": 4,
     "featured": true,
     "lead": true,
@@ -71,7 +71,7 @@
       "headline": "Musk says Grok 5 is not limited for AI research, but SpaceXSI’s rules still ban rivals",
       "category": "policy",
       "publishedAt": "2027-01-01T18:54:24.000Z",
-      "score": 0.7119,
+      "score": 0.5876,
       "publisherCount": 4,
       "featured": true,
       "lead": true,
@@ -132,252 +132,317 @@
       }
     },
     {
-      "id": "f3a266b949d0e4a2",
-      "headline": "China releases full AI law draft allowing retaliation against foreign restrictions",
-      "category": "models",
-      "publishedAt": "2027-01-01T18:31:12.000Z",
-      "score": 0.5393,
+      "id": "dacf83179d40a74d",
+      "headline": "IIT Kharagpur tops AI rankings; BITS Pilani and IIT Ropar in top five",
+      "category": "general",
+      "publishedAt": "2027-01-02T05:54:09.000Z",
+      "score": 0.5507,
       "publisherCount": 2,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "de6b61d18d2d63ec",
-          "headline": "China releases full AI law draft allowing retaliation against foreign restrictions",
-          "source": "news.lavx.hu",
-          "domain": "unknown-news-lavx-hu",
-          "category": "models",
-          "publishedAt": "2027-01-01T18:31:12.000Z",
+          "id": "469a363262f70182",
+          "headline": "IIT Kharagpur tops AI rankings; BITS Pilani and IIT Ropar in top five",
+          "source": "FlipItMoney",
+          "domain": "unknown-flipitmoney",
+          "category": "general",
+          "publishedAt": "2027-01-02T05:54:09.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTXIwOEJHSGtCb2xJT21keENfUkE1dWxYaG41YVZubXpWRllydWdyYTlXV1kyWUZreElUaXFNUDhJY3gyelF5c0x2ZDZDQXI5RTZfOVRpYVRzYk1ocGttd1N5Z3RvZTk5dTlzc1hCdE5JYU5Jc0MwQjc1Z2lVS2JxbmxQNElYTGhlUjJUV0daZkMxUDZsZlpDbjBzdXkzVjV4VEdWWTJxOC1hUkg5VTRDMw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDNZYThUMkw4NUZ4M1NaOGxNQ1UwM1NsWTdGWUc3RzJJWUpJRHRhWWVMYnlvcllfTnVZTHh3eTNGYU1XRTgtczRXZlloQVhOR0xCSE9SWVBNU2ZhRGxwbjZuVURiU2RSOEd0c1BfQlY3ODg2Sm85dmFZZnZqZ2lDejREYjdnOWdNSUlkeG5JUnN6bmNZS2NEdjNDVQ?oc=5",
           "provider": "google-news"
         },
         {
-          "id": "4101f506e37929ac",
-          "headline": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
-          "source": "Tom's Hardware",
-          "domain": "unknown-toms-hardware",
-          "category": "models",
-          "publishedAt": "2027-01-01T18:02:37.000Z",
+          "id": "c2d31a47366ccc6c",
+          "headline": "IIT Kharagpur ranks first in AI rankings, BITS Pilani and IIT Ropar in top 5",
+          "source": "India Today",
+          "domain": "unknown-india-today",
+          "category": "general",
+          "publishedAt": "2027-01-02T05:01:46.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPLUtiMjZUSDdRREd0cjdyamdQVXZ4T2dlbDNxY1VxZGNQdUFVeGhJQ0FTMkRlWU5WREw1cHBSOFc3U2V5cmw0d1BPRkZXZGNMZjdrUVNHYXBMWFVPM0VSbDh3a2NXN0VURWFIMkM5WG5waEU2N2VQcFNYak5vMlB3T2d6cEsxaFBZcnNCN0R4MVIyaXI2UkVZeVl0ck9MdXdmWFluU09iZC1oWFlaMzlHM08xSjhucWVYYjZKVElOTUw4TU4tbEtiRy16TGFEQmJlcDBnaTFtSjJGNkQtTDVGSk9iOTNsOWxtQmlpNWc2NkJIWkU1UW9yU29wZWJkenFnU290bzh2NEFfNFZQaVRiWHIzeGZjM1l4ODB6YlhOdTRRWnFhcDJtNWgzcl9mYmZCSDV0Ml91N1l5M3oyRGFQX1JjVzhLcWU4SE5YZWNTbmZ1RFRRQm1V?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRXV2aHZDajNVNXBmQlg1QzlGQ2phYlNhZUJ4a09tQ0QwYUhIUUo2dHhZc1JGUjR0M0xGc1dQLWFiT0daMU1lbFMtN3Z0c1draHlZd09vVTJSTG1DNUlFRkkzSnBCS0N0NVhtdV81RThVQUFNT2Ezd09fUzdzUEpwVEY5TFJxYVhGZzhUWGF0YVdvWGJDc2Y4WkxTWERhbTBwNWZJd2VZRWRmYTVnSHd0XzgyeDBBOTBGRTI3aTdsQ0ZRV092STFwRU83N2ZxM21pZXdOYTVRc1VLS19YSmxvYkhOQzE3RTQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "b7fe5341012e4e9e",
+      "headline": "Traffic on major highways smooth, expected to rise tomorrow",
+      "category": "general",
+      "publishedAt": "2027-01-02T02:20:40.000Z",
+      "score": 0.4998,
+      "publisherCount": 2,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "1dad60796f7f6ac9",
+          "headline": "Traffic on major highways smooth, expected to rise tomorrow",
+          "source": "Newswav",
+          "domain": "unknown-newswav",
+          "category": "general",
+          "publishedAt": "2027-01-02T02:20:40.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblNKbFhVYmE3TVNCLVVLcUlrWmlZaF80cGpVTXFGR3NyT0xyakczOGNJVW1aelBPT2Q3VVIzX0dzWXNnbVZhVW5kOFRzZHJLZWg0NmxUeUE5SFFOZE1tNlFONTlUYlVfdnhJTkNYWnp5X1NxMWVWZFdnVk5TQ0E4TnhrbFpUNVV1U2RiTUpLSk9NMUhvNVczaHpfZ2toRVJE?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "462634996f386392",
+          "headline": "Traffic on major highways smooth, expected to rise tomorrow",
+          "source": "Free Malaysia Today",
+          "domain": "unknown-free-malaysia-today",
+          "category": "general",
+          "publishedAt": "2027-01-02T01:41:51.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVEMxaHFxMl9fNm9jaC1vRC1HVklTVzhMTnQ0NXhRYTlLa3hocnpBVlNnMzZyeFZmQ1RfbW53U1l3a1hqWVlKQVhQTjItM1dmSHpybVA5ZkF1Rk1TV1V0STV0YTVMR3BCS2ZzUV85cENFTHVMazUzTHZ6YmlURmVNakNHa1M5dTl2aDNJWUtxcWdYZDBSLUJfaVY2VnQ5LUZLUElYdWNCenRhbEQwQ3VwSHZFZFllMXlYS1RB?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": {
-        "summary": "China has published a full draft of its proposed artificial intelligence legislation. The planned framework permits state authorities to enforce stricter safeguards on large language models and oversee offshore services. Additionally, the draft grants officials the authority to respond with countermeasures against foreign limitations.",
-        "whyItMatters": "Stricter state guardrails and cross-border oversight could significantly alter how international machine learning teams deploy and operate LLMs globally.",
+        "summary": "Vehicular movement across primary expressways currently remains steady without significant disruption. Authorities anticipate an increase in travel volume starting tomorrow.",
+        "whyItMatters": "Anticipating fluctuations in road congestion offers real-world use cases for evaluating predictive machine learning models and spatial-temporal data analysis.",
         "model": "gemini:gemini-flash-latest"
       }
     },
     {
-      "id": "a1f9f5c6c48211e1",
-      "headline": "AWS Greenlight Puts a Mathematician Inside Your Coding Assistant",
+      "id": "003d6ed5039d6197",
+      "headline": "AI-based warning system to track elephants’ movement in Gadchiroli",
       "category": "general",
-      "publishedAt": "2027-01-01T19:41:56.000Z",
-      "score": 0.4745,
+      "publishedAt": "2027-01-02T06:17:54.000Z",
+      "score": 0.4737,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "ba63ded168a393de",
-          "headline": "AWS Greenlight Puts a Mathematician Inside Your Coding Assistant",
-          "source": "The AI Economy | Ken Yeung",
-          "domain": "unknown-the-ai-economy-ken-yeung",
+          "id": "97d714043a27cb6e",
+          "headline": "AI-based warning system to track elephants’ movement in Gadchiroli",
+          "source": "The Hitavada",
+          "domain": "unknown-the-hitavada",
           "category": "general",
-          "publishedAt": "2027-01-01T19:41:56.000Z",
+          "publishedAt": "2027-01-02T06:17:54.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa2ZiQjZycGMxZFB3Y0RTelVHMWNaU1EzRDl4MkpXYkNmNDZYSnk5a1dXRUp0QlRrdmNQZEFhMzJBcjNoNGNDWHY5c2hkQnZKT3FzaXpGR1M1TE1fVmIzeUdZZU5EN2xvZXVtbjNLYlJGRldodkU1VWNaQ25IUGRRa1RhcW9BZG5mSGhMODFrdWR2NlFDNDgzMzZhcGUyX0ZlMW0wd0tQVVk4d2NfWEFTeWM2c2x0S05nNFZYS0VZYms2NlFVOGFGUnRuREh5Zy1TVWd6MTBGaF84U0p4RjRBekVvOA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTI0T3dGeFRrRzlDMGdvVkhtUlpsZ3dsQ3VzN2ZRNGN4c1Z3cHpGX3g5YWhTa3hmUXRLOTVhWXNJRnZqclJQb1RZVGJhbzR1RU5UdUJNTnJXUWoweGdEZE1kdmJieTNhRFBMZEFjYXl4YkFSeEF0cnpDdjlib09GN2l4UkJ4VHNtOTBzU3pSbHR4S3JkdXNqaTBCMVBCcnBUQi1tcHN3RHVZdVl4WFZQZnBKQQ?oc=5",
           "provider": "google-news"
         }
       ],
-      "briefing": null
+      "briefing": {
+        "summary": "A warning framework powered by artificial intelligence is tracking elephant activity in Gadchiroli. The deployment monitors the animals to observe their travels across the region.",
+        "whyItMatters": "This deployment showcases how machine learning is being applied in real-world environments for automated wildlife tracking and monitoring.",
+        "model": "gemini:gemini-flash-latest"
+      }
     },
     {
-      "id": "450b95da534df67c",
-      "headline": "Run LLM Locally: 12 Steps, 75 Min Fit Check",
+      "id": "153f45388d8c4e02",
+      "headline": "TommSalvatori says predictive-coding LLM matches backpropagation performance",
       "category": "models",
-      "publishedAt": "2027-01-01T18:37:50.000Z",
-      "score": 0.4577,
+      "publishedAt": "2027-01-02T06:09:45.000Z",
+      "score": 0.4715,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "acdb20f6007d2fc9",
-          "headline": "Run LLM Locally: 12 Steps, 75 Min Fit Check",
-          "source": "shattered.io",
-          "domain": "unknown-shattered-io",
+          "id": "8870b4616acd59cd",
+          "headline": "TommSalvatori says predictive-coding LLM matches backpropagation performance",
+          "source": "Digg",
+          "domain": "unknown-digg",
           "category": "models",
-          "publishedAt": "2027-01-01T18:37:50.000Z",
+          "publishedAt": "2027-01-02T06:09:45.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlh4ZUFiV3JyZXc0TGxWakdid0dGaTQ1MXltVWkxZk9VWUdfSGMxaGFjc3lkN0taS2poSG51V0JFVGtKcW1Pa0tvLTZETDNFbWNpVDYtMlNWczN2TDJ3SW5HZFFCeDlIVmdjcE5uQk1PNXpfX3JmOXVaZmptWXQwWnMxbjlIVmZMbUQ5ZUpPMA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE03OHJIM0d5bUQyalBuZ1dnRGlmRWtKSVBFaW9fVk1nQkFoZEJxUG92eG1PWU9uSVY0TUloMUhFUERnQQ?oc=5",
           "provider": "google-news"
         }
       ],
-      "briefing": null
+      "briefing": {
+        "summary": "Tomm Salvatori stated that a large language model utilizing predictive coding equals the performance of backpropagation. This report highlights parity between the alternative method and conventional training approaches.",
+        "whyItMatters": "Demonstrating that predictive coding matches backpropagation provides machine learning researchers with a viable alternative for developing language models.",
+        "model": "gemini:gemini-flash-latest"
+      }
     },
     {
-      "id": "46104f7185ff64f7",
-      "headline": "UCSF Alzheimer’s study faces new questions over AI data analysis",
-      "category": "research",
-      "publishedAt": "2027-01-01T18:30:00.000Z",
-      "score": 0.4557,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "f59b1cdc17e8a779",
-          "headline": "UCSF Alzheimer’s study faces new questions over AI data analysis",
-          "source": "Diya TV",
-          "domain": "unknown-diya-tv",
-          "category": "research",
-          "publishedAt": "2027-01-01T18:30:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3E4N3FybXdxeUUwM1dhNnBsbmY1SFdZRGsyOU9wV0o2MHdNTDYwdkN5bE11SUdrdGE0TFljMlBUN25ERmF0VDNlejRJME4zajBMVnhxZ2VLU0xfYWtlc2w4YzdpRzFJTERsOGNFSVR0NlNHX3JOYVBwVmltblBzMFNkMWtqWi0wbGhxeHNUQQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "4328bbc1d1e2fc4d",
-      "headline": "A 200-line AGENTS.md cost 41% more with no compliance gain",
-      "category": "general",
-      "publishedAt": "2027-01-01T18:18:33.000Z",
-      "score": 0.4528,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "1e89b2195e56ba7e",
-          "headline": "A 200-line AGENTS.md cost 41% more with no compliance gain",
-          "source": "news.lavx.hu",
-          "domain": "unknown-news-lavx-hu",
-          "category": "general",
-          "publishedAt": "2027-01-01T18:18:33.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemotZGgtLXltaWw1UDQwUXpvN3AwaVplSlJ2WndfN1l3LTZMT1ZZbDBraEVTREtiQUM5X0wwRURSanN3cWN1UlVWWVRFVXF0cUg4c25YblZhVjJ5NW9fU1BZZU9Lei1oMXhQczBTQldUTm81MWtuU1VkRmpWNS11a1dKQmdvaE5rbmV6cUtFaw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "c3ecff7c57f1113c",
-      "headline": "Jan. 1 roundup highlights AI agents, SQLite, and Injustice 3",
-      "category": "general",
-      "publishedAt": "2027-01-01T18:16:36.000Z",
-      "score": 0.4523,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "92df64529371f871",
-          "headline": "Jan. 1 roundup highlights AI agents, SQLite, and Injustice 3",
-          "source": "news.lavx.hu",
-          "domain": "unknown-news-lavx-hu",
-          "category": "general",
-          "publishedAt": "2027-01-01T18:16:36.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYm03OEVLV1Z0SWRWT3U4LUFWV3RjWVR5elRyUUNjX284QW1qWEE1b3JFNERRUl9CTGhyTFlELXJuYl8wM0JVY210WDRMeDZrWGRyQ2NndlhmVVQxUXBxaXlTUkpQQUZLSzJiMHA3X3d2M25YWDhUS3Rva0NaWUE1bFA2bldMQzRKYkZDb1VJTQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "ab1a52044e590883",
-      "headline": "Safeguarding LLM Accounts: Anti-Distillation and Burst Protection in Tokreef",
+      "id": "cbf0771bdfe42619",
+      "headline": "How to Limit LLM API Cost Per User Before One Account Drains You",
       "category": "models",
-      "publishedAt": "2027-01-01T17:42:37.000Z",
-      "score": 0.444,
+      "publishedAt": "2027-01-02T04:00:56.000Z",
+      "score": 0.4391,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "dc7267567f612ba1",
-          "headline": "Safeguarding LLM Accounts: Anti-Distillation and Burst Protection in Tokreef",
-          "source": "The National Law Review",
-          "domain": "unknown-the-national-law-review",
+          "id": "a4a4c53c2c3d2193",
+          "headline": "How to Limit LLM API Cost Per User Before One Account Drains You",
+          "source": "Startup Fortune",
+          "domain": "unknown-startup-fortune",
           "category": "models",
-          "publishedAt": "2027-01-01T17:42:37.000Z",
+          "publishedAt": "2027-01-02T04:00:56.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHUxVXNtUHRIbWkzeEdfdkMzRElDN2VDbkdaWTQ1Z3ppdnp0MzZDWm14a3NoMURHa3FDeHdNTkYyc1lqR3VKbWtaWmlhYWpndG1tU3lJdEJWNU9sNU0wUEd5UGtFdEZhR2ZHdlpnaGlMREJpa2VGTGk1bU5WR3ZZWEhZQUJMVm5HMnVuOERMTWc1RzZINEVYNFdnZmJESEh0OF81ZW5uZmQyb29iWnc3TEl3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcXVHalJQdk9LcXFmemZsZHBRUkVjUTJnSTBMMXJxY095ZnVtZ0tCSDhXSktydnczcXZmcTljNUlCc0NTZDJaMWhXMmFWRm9pZ2pvWl9hT2NVeVZHbU9VUk9EUW1UTVJyZFgzQ3h4QjBNWEVaVWQxS1piNkFneUVXd1RkVi1oUVlOUWN0SXpCS3piZEFMdHBv?oc=5",
           "provider": "google-news"
         }
       ],
       "briefing": null
     },
     {
-      "id": "90b8edbd19dff3c3",
-      "headline": "Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
-      "category": "research",
-      "publishedAt": "2027-01-01T17:01:32.000Z",
-      "score": 0.4343,
+      "id": "3afbc658f8f35bf9",
+      "headline": "Adaption Labs Free Credits: $1,000 for New Accounts, $1,250 With Referral — Free and Cheap LLM",
+      "category": "models",
+      "publishedAt": "2027-01-02T03:19:54.000Z",
+      "score": 0.4296,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "a6641d3f97ac0b7b",
-          "headline": "Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
-          "source": "infoq.com",
-          "domain": "unknown-infoq-com",
-          "category": "research",
-          "publishedAt": "2027-01-01T17:01:32.000Z",
+          "id": "9b0ec2be1f346b9f",
+          "headline": "Adaption Labs Free Credits: $1,000 for New Accounts, $1,250 With Referral — Free and Cheap LLM",
+          "source": "Howl.link",
+          "domain": "unknown-howl-link",
+          "category": "models",
+          "publishedAt": "2027-01-02T03:19:54.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3SzBDUmIxaGhQQ0d0aGhQYXhmU3FDYnZvMW82aU14NlZPUTFPYWpHVGtGWE5vM01OdzdmT2hZbUduNkdMejVFb2lTYVdxdi1rYXBKRDUxbjgxNVlJLXRsYlo0N3NPNVZqVmxZOXB6dTVCLWk1SmMtb000MTJHVTA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GMHpNQ09pLWRIbXJKYUtBZ1pqM1VTdGQtb25yZFBiMWpFNXJNaklVSl9aVDNDVWFmTVFz?oc=5",
           "provider": "google-news"
         }
       ],
-      "briefing": null
+      "briefing": {
+        "summary": "Adaption Labs is providing promotional credits to users registering for new accounts. New sign-ups are eligible for $1,000 in credit, which increases to $1,250 through a referral link. These incentives support access to free and inexpensive large language models.",
+        "whyItMatters": "Substantial credits lower the barrier to entry for researchers and developers experimenting with large language model workloads.",
+        "model": "gemini:gemini-flash-latest"
+      }
     },
     {
-      "id": "4d8168d6e62c3f50",
-      "headline": "AI Is Scanning Millions of Research Papers for Fraud. Finding a Red Flag Is Just the Beginning.",
+      "id": "8b07ab7b5042e275",
+      "headline": "ABForge: LLM Ablation Design on 80k Papers",
       "category": "research",
-      "publishedAt": "2027-01-01T15:20:12.000Z",
-      "score": 0.4118,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "score": 0.388,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
       "articles": [
         {
-          "id": "ffe6c86e5b3d871e",
-          "headline": "AI Is Scanning Millions of Research Papers for Fraud. Finding a Red Flag Is Just the Beginning.",
-          "source": "Yahoo",
-          "domain": "unknown-yahoo",
+          "id": "4405d80f21812990",
+          "headline": "ABForge: LLM Ablation Design on 80k Papers",
+          "source": "explainx.ai",
+          "domain": "unknown-explainx-ai",
           "category": "research",
-          "publishedAt": "2027-01-01T15:20:12.000Z",
+          "publishedAt": "2027-01-02T00:00:00.000Z",
           "snippet": "",
           "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlUzRTI4aHl3NFZTZXB0OFpLWTlJM2ZfTmJqcklqQTlVY2txdDNtTHdvVXpYMC1KOXVtdHozLUlNS0VwSGZoRk5TWHhsOVRpdGFzZ1pBMjA2Y3U5WkxLSmRFUWZJcmVjU1dXeU45UFF3aVAxSFJwU29UZUZzVmtGeUliS0I4T0hNVUdWUWIteGFFSEZSQkdqY3pkWQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXE1b1daUWVjZGowZmxvaUkwNXFtd1VfaEZDTmhncUgwSGRqNVNTTzM1OE1qUmxRdlpqc0pLX1BacW5sbHZwWE95WGlpei1qXzlJemU1NkRfTDEwSXhrcmpwWm4wUmZNRDRsb3ZOVkktdW92SUw0LXh5dkJpMGJlTVFZcVFiYlJjbHYxaQ?oc=5",
           "provider": "google-news"
         }
       ],
-      "briefing": null
+      "briefing": {
+        "summary": "ABForge has been introduced to address ablation design for large language models. The work is based on an examination of 80,000 academic papers.",
+        "whyItMatters": "Analyzing ablation practices across extensive literature can help machine learning researchers improve how they evaluate large language models.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "bdbe2dd26fdb1b74",
+      "headline": "US chip ban may spur China's tech growth",
+      "category": "policy",
+      "publishedAt": "2027-01-01T23:01:57.000Z",
+      "score": 0.3773,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "cd53c07a8f6b916a",
+          "headline": "US chip ban may spur China's tech growth",
+          "source": "China Daily",
+          "domain": "unknown-china-daily",
+          "category": "policy",
+          "publishedAt": "2027-01-01T23:01:57.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kcjVxWU5IWUdGZG9xazhMdHdLS2ZyaVNqOWZMTXRUSXBwcTBwWnQzTWx6aHVXOXpXNnZlZWd1cnpsRXBwdzFfemRzeXlqWFJnR1l2cTNYRzQ3VmNWUmZ4U2p3Q2ZIaTFfa05IMFVzb3hJTm1lR2JlRTQ3UndEQQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "American restrictions on computer chips might ultimately accelerate the expansion of China's domestic technology industry. These export limits could motivate further advancements across the country's tech landscape.",
+        "whyItMatters": "Semiconductor access directly affects the computing capacity required to train large machine learning models and advance artificial intelligence research.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "822c572b9007aa99",
+      "headline": "AI Paper Verification Projects Flood Scientific Community With Suspected Errors",
+      "category": "research",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "score": 0.3769,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3e80127229dec9bb",
+          "headline": "AI Paper Verification Projects Flood Scientific Community With Suspected Errors",
+          "source": "DongA Science",
+          "domain": "unknown-donga-science",
+          "category": "research",
+          "publishedAt": "2027-01-01T23:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UQ3lQLTNKMks3RGxDYjQ3UjFiWE9VLXhSZkJFTzNET095YkJNTWxDdnliSlUxd3NkVkdaVnpIN09DMkhaZ2pERkdNeHhEY2k2Nl9IWQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "Projects utilizing artificial intelligence to inspect research papers are detecting a high volume of potential mistakes. These verification efforts have resulted in the scientific community being inundated with reports of suspected errors.",
+        "whyItMatters": "This highlights reliability challenges when using machine learning tools to evaluate and audit complex scientific research.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "d8015d5fc3bc41f3",
+      "headline": "Retrieval-Induced Inhibition Paper Fixes LLM Proactive Interference Training-Free",
+      "category": "research",
+      "publishedAt": "2027-01-01T22:56:40.000Z",
+      "score": 0.3763,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "62d930fb6281ed0f",
+          "headline": "Retrieval-Induced Inhibition Paper Fixes LLM Proactive Interference Training-Free",
+          "source": "AI Weekly",
+          "domain": "unknown-ai-weekly",
+          "category": "research",
+          "publishedAt": "2027-01-01T22:56:40.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnNxLVg2Sy1CaGl2QzlubDBTYV9jVzB5LVl6eXI1VnphTm94N0NsOVdfX0Rpb1ctbENhZUxYNENVNUo1UXlzSVNaQ09OeXh6RkNvVVBSTDd0ZHJlLW9NVWp4NHFVdGFlVjdCWVNBWnVoN2Y2QjhlNDl3X0piR0E4WDcyTUExOVNRQ2l3c3o2M2lmdzFuZVBRTFVTX0xFaEs4ZzN5MkFR?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "A new research paper presents a method called Retrieval-Induced Inhibition to resolve proactive interference in large language models. The proposed technique addresses this issue without requiring any extra model training.",
+        "whyItMatters": "It provides a training-free solution to tackle proactive interference problems in large language models.",
+        "model": "gemini:gemini-flash-latest"
+      }
     },
     {
       "id": "98cba8e072109a27",
       "headline": "OpenAI Holds Back Advanced AI Models Over Safety Concerns: Why Should AI Developers Learn Responsible AI?",
       "category": "policy",
       "publishedAt": "2027-01-01T12:18:44.000Z",
-      "score": 0.3765,
+      "score": 0.2902,
       "publisherCount": 1,
       "featured": true,
       "lead": false,
@@ -395,18 +460,865 @@
           "provider": "google-news"
         }
       ],
-      "briefing": null
+      "briefing": {
+        "summary": "OpenAI is withholding its advanced artificial intelligence systems because of concerns regarding safety. This situation prompts further consideration of why creators must be trained in responsible practices.",
+        "whyItMatters": "Deployment delays show that safety evaluations and responsible practices are increasingly dictating the release schedules of leading machine learning systems.",
+        "model": "gemini:gemini-flash-latest"
+      }
     }
   ],
   "latest": [
+    {
+      "id": "003d6ed5039d6197",
+      "headline": "AI-based warning system to track elephants’ movement in Gadchiroli",
+      "category": "general",
+      "publishedAt": "2027-01-02T06:17:54.000Z",
+      "score": 0.4737,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "97d714043a27cb6e",
+          "headline": "AI-based warning system to track elephants’ movement in Gadchiroli",
+          "source": "The Hitavada",
+          "domain": "unknown-the-hitavada",
+          "category": "general",
+          "publishedAt": "2027-01-02T06:17:54.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcTI0T3dGeFRrRzlDMGdvVkhtUlpsZ3dsQ3VzN2ZRNGN4c1Z3cHpGX3g5YWhTa3hmUXRLOTVhWXNJRnZqclJQb1RZVGJhbzR1RU5UdUJNTnJXUWoweGdEZE1kdmJieTNhRFBMZEFjYXl4YkFSeEF0cnpDdjlib09GN2l4UkJ4VHNtOTBzU3pSbHR4S3JkdXNqaTBCMVBCcnBUQi1tcHN3RHVZdVl4WFZQZnBKQQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "A warning framework powered by artificial intelligence is tracking elephant activity in Gadchiroli. The deployment monitors the animals to observe their travels across the region.",
+        "whyItMatters": "This deployment showcases how machine learning is being applied in real-world environments for automated wildlife tracking and monitoring.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "4540a2e300d8feb9",
+      "headline": "India to establish 105-hectare AI cluster",
+      "category": "general",
+      "publishedAt": "2027-01-02T06:11:00.000Z",
+      "score": 0.4719,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "7d1e0e95133cff52",
+          "headline": "India to establish 105-hectare AI cluster",
+          "source": "Times of Oman",
+          "domain": "unknown-times-of-oman",
+          "category": "general",
+          "publishedAt": "2027-01-02T06:11:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHFNLWY2YXU4clg1Qmx4UUNCdEZadzhPNkRGdzR3QmZjMmlMa2RaRDUwQzhJdy11ZHdJbTd4RWJzOC1ZUVhjZXZxcTNrQ3RPRzVkY0ZSNHVzdUNVdWFzN19haWJUck04UHhIaGUzczdJaWhPRkM5Ry1DLV9ETEpzTmJreDU5SFU?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "153f45388d8c4e02",
+      "headline": "TommSalvatori says predictive-coding LLM matches backpropagation performance",
+      "category": "models",
+      "publishedAt": "2027-01-02T06:09:45.000Z",
+      "score": 0.4715,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "8870b4616acd59cd",
+          "headline": "TommSalvatori says predictive-coding LLM matches backpropagation performance",
+          "source": "Digg",
+          "domain": "unknown-digg",
+          "category": "models",
+          "publishedAt": "2027-01-02T06:09:45.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE03OHJIM0d5bUQyalBuZ1dnRGlmRWtKSVBFaW9fVk1nQkFoZEJxUG92eG1PWU9uSVY0TUloMUhFUERnQQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "Tomm Salvatori stated that a large language model utilizing predictive coding equals the performance of backpropagation. This report highlights parity between the alternative method and conventional training approaches.",
+        "whyItMatters": "Demonstrating that predictive coding matches backpropagation provides machine learning researchers with a viable alternative for developing language models.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "bfae7951f0894737",
+      "headline": "AI consciousness: is the debate missing the danger?",
+      "category": "general",
+      "publishedAt": "2027-01-02T06:01:25.000Z",
+      "score": 0.4693,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "5eb9e95e353927be",
+          "headline": "AI consciousness: is the debate missing the danger?",
+          "source": "Al Majalla",
+          "domain": "unknown-al-majalla",
+          "category": "general",
+          "publishedAt": "2027-01-02T06:01:25.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHdobDRYVWluWV9oa2hQak4wMXROSEJBck5YLVRlZ2FPOC13T3RQLVhUSkFvQUxsQ3FPbnNKUHBRZTBKOTQ0ZmxLSERIbnlsdWdydThwLTBjQmNQZTlVRE5yeHRrNVRSZlAxUHBBUzdiOGN3cElPUFozSVBibzJLT0dCSllnSHNFa1NzcnZoWFV5eENpelhj?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "dacf83179d40a74d",
+      "headline": "IIT Kharagpur tops AI rankings; BITS Pilani and IIT Ropar in top five",
+      "category": "general",
+      "publishedAt": "2027-01-02T05:54:09.000Z",
+      "score": 0.5507,
+      "publisherCount": 2,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "469a363262f70182",
+          "headline": "IIT Kharagpur tops AI rankings; BITS Pilani and IIT Ropar in top five",
+          "source": "FlipItMoney",
+          "domain": "unknown-flipitmoney",
+          "category": "general",
+          "publishedAt": "2027-01-02T05:54:09.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDNZYThUMkw4NUZ4M1NaOGxNQ1UwM1NsWTdGWUc3RzJJWUpJRHRhWWVMYnlvcllfTnVZTHh3eTNGYU1XRTgtczRXZlloQVhOR0xCSE9SWVBNU2ZhRGxwbjZuVURiU2RSOEd0c1BfQlY3ODg2Sm85dmFZZnZqZ2lDejREYjdnOWdNSUlkeG5JUnN6bmNZS2NEdjNDVQ?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "c2d31a47366ccc6c",
+          "headline": "IIT Kharagpur ranks first in AI rankings, BITS Pilani and IIT Ropar in top 5",
+          "source": "India Today",
+          "domain": "unknown-india-today",
+          "category": "general",
+          "publishedAt": "2027-01-02T05:01:46.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRXV2aHZDajNVNXBmQlg1QzlGQ2phYlNhZUJ4a09tQ0QwYUhIUUo2dHhZc1JGUjR0M0xGc1dQLWFiT0daMU1lbFMtN3Z0c1draHlZd09vVTJSTG1DNUlFRkkzSnBCS0N0NVhtdV81RThVQUFNT2Ezd09fUzdzUEpwVEY5TFJxYVhGZzhUWGF0YVdvWGJDc2Y4WkxTWERhbTBwNWZJd2VZRWRmYTVnSHd0XzgyeDBBOTBGRTI3aTdsQ0ZRV092STFwRU83N2ZxM21pZXdOYTVRc1VLS19YSmxvYkhOQzE3RTQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "cbf0771bdfe42619",
+      "headline": "How to Limit LLM API Cost Per User Before One Account Drains You",
+      "category": "models",
+      "publishedAt": "2027-01-02T04:00:56.000Z",
+      "score": 0.4391,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "a4a4c53c2c3d2193",
+          "headline": "How to Limit LLM API Cost Per User Before One Account Drains You",
+          "source": "Startup Fortune",
+          "domain": "unknown-startup-fortune",
+          "category": "models",
+          "publishedAt": "2027-01-02T04:00:56.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcXVHalJQdk9LcXFmemZsZHBRUkVjUTJnSTBMMXJxY095ZnVtZ0tCSDhXSktydnczcXZmcTljNUlCc0NTZDJaMWhXMmFWRm9pZ2pvWl9hT2NVeVZHbU9VUk9EUW1UTVJyZFgzQ3h4QjBNWEVaVWQxS1piNkFneUVXd1RkVi1oUVlOUWN0SXpCS3piZEFMdHBv?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "17ba3a9fee29ddb8",
+      "headline": "JFrog uncovers LeaderboardCoup campaign pushing 10,000 malicious skills on skills.sh",
+      "category": "general",
+      "publishedAt": "2027-01-02T03:40:57.000Z",
+      "score": 0.4344,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "5810daa52067e8ea",
+          "headline": "JFrog uncovers LeaderboardCoup campaign pushing 10,000 malicious skills on skills.sh",
+          "source": "TechGig",
+          "domain": "unknown-techgig",
+          "category": "general",
+          "publishedAt": "2027-01-02T03:40:57.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVng3aDduTVJpS1hTaVo3M2wwUFBXQ3RFSDFzV1hHYVpLcEpsTmhld3YyZkY1cUZSRDZXTzdMaFMyU0JrRXFUeXBNVlRVNmNDR1hnNUNiNnNRX1ppSFVxMHo4YWxoQ2ZlUWtNZjBkalBSV0RFcDlBRnoydUp0RG9wRUpkQmowcGRnOHg1S3Mzczh1LUEwM1pRQkNjRjAxOHFPY1Y1cS12a21nX1Nabk1mMVNLbmpkSVBVQUJ3LXdjREN6b2sxXzdSMXJCR0_SAdIBQVVfeXFMT0llYnpXMUZtcTFhX3VTaExKVGxYd2NyNTgxalpyVFNrOGpsS1g3cmhpbFVTUHdiV3NqTFlfYUJVeXEwTUxOVEZ1eHlSTk9LSHQyTU81NTRwdDFaWmNQQ1ZhMUhpSUlLMkhqdncxc28xcVE0c184X3VUampwQnZMY2lWSTl1eXcyTXBrbXhMbmpra2Z2SE0xV2t6WFFmQnNyZUdZRDJQdGg5Sm1zWW42dDB6RW5Nb2c3OVBTYjZ2bVRQejdod0RhZTduUGc3bUdBR1FB?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "3afbc658f8f35bf9",
+      "headline": "Adaption Labs Free Credits: $1,000 for New Accounts, $1,250 With Referral — Free and Cheap LLM",
+      "category": "models",
+      "publishedAt": "2027-01-02T03:19:54.000Z",
+      "score": 0.4296,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "9b0ec2be1f346b9f",
+          "headline": "Adaption Labs Free Credits: $1,000 for New Accounts, $1,250 With Referral — Free and Cheap LLM",
+          "source": "Howl.link",
+          "domain": "unknown-howl-link",
+          "category": "models",
+          "publishedAt": "2027-01-02T03:19:54.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GMHpNQ09pLWRIbXJKYUtBZ1pqM1VTdGQtb25yZFBiMWpFNXJNaklVSl9aVDNDVWFmTVFz?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "Adaption Labs is providing promotional credits to users registering for new accounts. New sign-ups are eligible for $1,000 in credit, which increases to $1,250 through a referral link. These incentives support access to free and inexpensive large language models.",
+        "whyItMatters": "Substantial credits lower the barrier to entry for researchers and developers experimenting with large language model workloads.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "fbcf868b5428ae34",
+      "headline": "SpaceX Loosens Grok Commercial Terms, Allowing Customers to Use It to Develop Rival AI Models",
+      "category": "general",
+      "publishedAt": "2027-01-02T02:55:00.000Z",
+      "score": 0.424,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3798e3e337aed983",
+          "headline": "SpaceX Loosens Grok Commercial Terms, Allowing Customers to Use It to Develop Rival AI Models",
+          "source": "BigGo Finance",
+          "domain": "unknown-biggo-finance",
+          "category": "general",
+          "publishedAt": "2027-01-02T02:55:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DX08yZzhOZmlxNE5pU2RGYlVMbmtDV0NzSy1jYTdETjhSam5ZUnF1UmswMkZrUjhkMUluZHJHVzhTakdpd2RZTFNZLVpGNjNSLU4xLTNMbzBiX1RpcFhGdWw0dGRVdGxCRjNMZnllM1RkZk1SQmc?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "a952f00a9d807009",
+      "headline": "Connecting resources for autonomous AI development.",
+      "category": "general",
+      "publishedAt": "2027-01-02T02:47:49.000Z",
+      "score": 0.4224,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "0bcbc678b1ed86b9",
+          "headline": "Connecting resources for autonomous AI development.",
+          "source": "Vietnam.vn",
+          "domain": "unknown-vietnam-vn",
+          "category": "general",
+          "publishedAt": "2027-01-02T02:47:49.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pcVFmeER2ZTNtV0ZUejhKY2lxV0JpaXJ1ZzNXWmpTX2RjMjNZV29pMnBlTl9xUE5tR29ueXZwRW5LUTJrMlRuTUxqXzVEcFVCUUI4N2ZrSlRjRGZwWTZ1X25tN0hXMTY1OWZXSHpwX3ZlQQ?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "dcb878bd707d8da4",
+          "headline": "Promoting research and connecting resources for the development of autonomous AI.",
+          "source": "Vietnam.vn",
+          "domain": "unknown-vietnam-vn",
+          "category": "general",
+          "publishedAt": "2027-01-02T02:37:37.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeXNyaFkycGlGUHlpSUpITklEQ0xpcnBrbXVVaVpfNkpveEphbE5UQlV3aGlsUS0tSy1mR2lMYzJMUm11MEhqNzc1Z1d0MTZFVENzZ1dab0pxUU52MGE1bXVPUWhSNVFIY0lfRnZLb2V2S2xYTWYtV1E5czZ5SFJkUEtqb2pqUG44cWFPVg?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "e021233d96293927",
+      "headline": "Even \"God Wei\" Was Forced to Rush by AI: His Urgent Submission of the 422-Page 8-Year Painstaking Thesis After AI Helped a Competitor Take the Lead",
+      "category": "general",
+      "publishedAt": "2027-01-02T02:32:05.000Z",
+      "score": 0.4189,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ed9e3b34a9059dac",
+          "headline": "Even \"God Wei\" Was Forced to Rush by AI: His Urgent Submission of the 422-Page 8-Year Painstaking Thesis After AI Helped a Competitor Take the Lead",
+          "source": "36Kr",
+          "domain": "unknown-36kr",
+          "category": "general",
+          "publishedAt": "2027-01-02T02:32:05.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZNjdRRlczUmduYkJjeDZTU29QV0ZSenN1QmdDQkpfdGhRR0hGQkZYaVZlOV81OUJsREJOUHJsc25UNFVLN3FPNXZLbkJzTm55ZVJz?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "b7fe5341012e4e9e",
+      "headline": "Traffic on major highways smooth, expected to rise tomorrow",
+      "category": "general",
+      "publishedAt": "2027-01-02T02:20:40.000Z",
+      "score": 0.4998,
+      "publisherCount": 2,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "1dad60796f7f6ac9",
+          "headline": "Traffic on major highways smooth, expected to rise tomorrow",
+          "source": "Newswav",
+          "domain": "unknown-newswav",
+          "category": "general",
+          "publishedAt": "2027-01-02T02:20:40.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblNKbFhVYmE3TVNCLVVLcUlrWmlZaF80cGpVTXFGR3NyT0xyakczOGNJVW1aelBPT2Q3VVIzX0dzWXNnbVZhVW5kOFRzZHJLZWg0NmxUeUE5SFFOZE1tNlFONTlUYlVfdnhJTkNYWnp5X1NxMWVWZFdnVk5TQ0E4TnhrbFpUNVV1U2RiTUpLSk9NMUhvNVczaHpfZ2toRVJE?oc=5",
+          "provider": "google-news"
+        },
+        {
+          "id": "462634996f386392",
+          "headline": "Traffic on major highways smooth, expected to rise tomorrow",
+          "source": "Free Malaysia Today",
+          "domain": "unknown-free-malaysia-today",
+          "category": "general",
+          "publishedAt": "2027-01-02T01:41:51.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVEMxaHFxMl9fNm9jaC1vRC1HVklTVzhMTnQ0NXhRYTlLa3hocnpBVlNnMzZyeFZmQ1RfbW53U1l3a1hqWVlKQVhQTjItM1dmSHpybVA5ZkF1Rk1TV1V0STV0YTVMR3BCS2ZzUV85cENFTHVMazUzTHZ6YmlURmVNakNHa1M5dTl2aDNJWUtxcWdYZDBSLUJfaVY2VnQ5LUZLUElYdWNCenRhbEQwQ3VwSHZFZFllMXlYS1RB?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "Vehicular movement across primary expressways currently remains steady without significant disruption. Authorities anticipate an increase in travel volume starting tomorrow.",
+        "whyItMatters": "Anticipating fluctuations in road congestion offers real-world use cases for evaluating predictive machine learning models and spatial-temporal data analysis.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "a021c73af2ff81f5",
+      "headline": "Heading back to KL? Expect heavier highway traffic tomorrow ahead of school reopening, says LLM",
+      "category": "models",
+      "publishedAt": "2027-01-02T02:15:56.000Z",
+      "score": 0.4154,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3bfcf9778a911953",
+          "headline": "Heading back to KL? Expect heavier highway traffic tomorrow ahead of school reopening, says LLM",
+          "source": "Malay Mail",
+          "domain": "unknown-malay-mail",
+          "category": "models",
+          "publishedAt": "2027-01-02T02:15:56.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSkVBd2J0eDJOWmJGdHI2T1hfX3JwV1l3TTYwei1Fc0xhV0tWY25CRUFoVWF4QklIZjYxaVpkUmRsWWF3QjBvUDUwalJJVWhGd0FGTHotU2kyZVB2STRhdERCaGEzb09MYVdrT0ZVWTZxcEVVTWNJNG1FZVFtQ2NadHlKQlJNY3pWbTZ1Zi1rTFhaYmlndDdQVTdsVzV1cEtMUUZoaEVpSGd5TEI0ZVgwNWhSSVQtTVpkaDU4M1hQcXJEMGZuSjZ3YXRPeTYtN1U3dXJ5YnFxcVpsWC1sZlRiVU03US1VZ9IB6wFBVV95cUxOV2ZTaXcyOWotWXZzcFdzRUtvZi1xTDZ0X1FtRDJYNVd0NTgtdWdiNklsdHh3YWZkRUxfTGxiSUw5Q3BSVmE0bnl4Z2ZMNDdRUm1WeFZhS1haTkVPRnktRnNLOUxNZ3dtWlNPem04RVBidUNvWTNPSmZaYjhwaGRHU0sxSmRkVG10aE0yWlIwMlZ6Q3c1Q0VXRHl4Z0tGdDhEbHRaWXFtYzJFemZ6YUdTVGQwS3pQZWg3dTF1WmZxWUZjQ0s1NHE1WFVpaTd0aXdvZnJOMzMtNkN2S0pnWkdBSlVHeVU5UWlVOWdN?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "497af58c16ea05dd",
+      "headline": "SpaceX Plans to Let Grok Users Build AI Models Under Revised Terms",
+      "category": "general",
+      "publishedAt": "2027-01-02T02:09:00.000Z",
+      "score": 0.414,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "38c78b43e40d72d8",
+          "headline": "SpaceX Plans to Let Grok Users Build AI Models Under Revised Terms",
+          "source": "TOKENPOST",
+          "domain": "unknown-tokenpost",
+          "category": "general",
+          "publishedAt": "2027-01-02T02:09:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZN2lBUVZUWXRhaDRXVTYzRzJFUnAxM01halZYS29DX2ZvbUZra3U1aUZKVGs5REtROWxDX3JvUlJYUlVma0k5V1BKaFhHUWxwa09zWXNhUk8tdEE?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "c616b97db7666110",
+      "headline": "My 2026 AI predictions, graded",
+      "category": "general",
+      "publishedAt": "2027-01-02T02:04:32.000Z",
+      "score": 0.413,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "9581d51878f212cd",
+          "headline": "My 2026 AI predictions, graded",
+          "source": "Gonzo ML",
+          "domain": "unknown-gonzo-ml",
+          "category": "general",
+          "publishedAt": "2027-01-02T02:04:32.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5QmVyTjczMVdNdGFIdkhpNGYxZ0ozdklNQTN6U2VxcGZ4aFpIY3JlMEUwTFREcVdtWWRvTlpWWUpsQ0U0U05RUU15OEZyLTJ3Q28wdklwOUJ2MHo2NmVSc1hhVjhxNjZGZUhtUA?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "d3b1203faa484f02",
+      "headline": "Simon Willison's 2026 LLM review: agents, code, and a trillion-dollar IPO",
+      "category": "models",
+      "publishedAt": "2027-01-02T01:47:40.000Z",
+      "score": 0.4094,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "d1f022be1ab72a4b",
+          "headline": "Simon Willison's 2026 LLM review: agents, code, and a trillion-dollar IPO",
+          "source": "news.lavx.hu",
+          "domain": "unknown-news-lavx-hu",
+          "category": "models",
+          "publishedAt": "2027-01-02T01:47:40.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWTFzS2Y4N0hKWWhGS1VEeU9QaXpuRDBGZHdJR3F1U2h2aXkxSzB3bVJ5eHZzTzUtYWROMUdUcXpuSk5YdkU5UDBoMWdCMzhteUh3UERRQ1Y5aVR0YWEyeEMyYWpOVmROUDNlRnQ1SC1uc1lkNThYcWJsUUtoaWp6QVNYSWo4UzlrZnUydWhsa2R2eC1iUm1idk95V2MteVAy?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "c2faba300c266c0c",
+      "headline": "Inference.net $10,000 Compute Grants for Open-Source AI Projects — Free and Cheap LLM",
+      "category": "models",
+      "publishedAt": "2027-01-02T01:41:43.000Z",
+      "score": 0.4082,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "d8ccc75653aba437",
+          "headline": "Inference.net $10,000 Compute Grants for Open-Source AI Projects — Free and Cheap LLM",
+          "source": "Howl.link",
+          "domain": "unknown-howl-link",
+          "category": "models",
+          "publishedAt": "2027-01-02T01:41:43.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBuT1g0cngtTEFlSFprUExrLXVYUGFGNEEteWhpaWJwYnJOdUtUT0JCVEJoV2FKSDNtaDdZ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "6e60dfd87008b49d",
+      "headline": "Andrew Ng warns we could be on track for “catastrophic learning loss” because of AI",
+      "category": "general",
+      "publishedAt": "2027-01-02T01:12:08.000Z",
+      "score": 0.4021,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "ad6e86cd895c15ef",
+          "headline": "Andrew Ng warns we could be on track for “catastrophic learning loss” because of AI",
+          "source": "Fortune",
+          "domain": "unknown-fortune",
+          "category": "general",
+          "publishedAt": "2027-01-02T01:12:08.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRZ05zcThubmtjUTczdVJXaGZabk5YcVYzSlJRd2VqQUdGN3F0Y1hONEV6aUp5UHN0MzF2bG9TR0Zzejlmc1F0TlN1aEwxMnhielAxa09VdmREVEVLNGd1MFB1eVk2bE9taGE1QzZ2NA?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "fa3d9805a39bbae6",
+      "headline": "Noah Labs Brings Offline AI Coding Agents to Legacy Software Modernization",
+      "category": "general",
+      "publishedAt": "2027-01-02T00:10:00.000Z",
+      "score": 0.3899,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "f1ee07bf0d2ada32",
+          "headline": "Noah Labs Brings Offline AI Coding Agents to Legacy Software Modernization",
+          "source": "Unite.AI",
+          "domain": "unknown-unite-ai",
+          "category": "general",
+          "publishedAt": "2027-01-02T00:10:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFTlpVV3g4MTlvbkZIcXZKMFBpendxeVllcjByQlBJZUl1NmJlcUtyaDkyUjRrRldZSnB2UmdkcEZPWnQtSmU2UWJVQklKQXBsZHF6R0c1V09lSDd2U3N0ZG5yWDRSWlE?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "4652038ba7a7300c",
+      "headline": "LLM Inference Energy: 65× Gap Across 30 Models (CACM)",
+      "category": "models",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "score": 0.388,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "d6d75367e7275624",
+          "headline": "LLM Inference Energy: 65× Gap Across 30 Models (CACM)",
+          "source": "explainx.ai",
+          "domain": "unknown-explainx-ai",
+          "category": "models",
+          "publishedAt": "2027-01-02T00:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZnFXdEw3aWJrd0d3Yk0tSEc2dmMxM3Q0bDNWcEIzLVRabmRZN1Mzd1FDUjZGeTIwNERuTHU4REMxSjVsYU9lRy1VN1B0elVJbHhzVHZyRGU2YnZhM3ZYaUFpUFR2RjZoS2UtV3hWZGU3Yk1LQ05JbkhvRlJrMTdSSG9scXREbkVPRmFTcktTT1NyU1h5VVR4cg?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "8b07ab7b5042e275",
+      "headline": "ABForge: LLM Ablation Design on 80k Papers",
+      "category": "research",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "score": 0.388,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "4405d80f21812990",
+          "headline": "ABForge: LLM Ablation Design on 80k Papers",
+          "source": "explainx.ai",
+          "domain": "unknown-explainx-ai",
+          "category": "research",
+          "publishedAt": "2027-01-02T00:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXE1b1daUWVjZGowZmxvaUkwNXFtd1VfaEZDTmhncUgwSGRqNVNTTzM1OE1qUmxRdlpqc0pLX1BacW5sbHZwWE95WGlpei1qXzlJemU1NkRfTDEwSXhrcmpwWm4wUmZNRDRsb3ZOVkktdW92SUw0LXh5dkJpMGJlTVFZcVFiYlJjbHYxaQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "ABForge has been introduced to address ablation design for large language models. The work is based on an examination of 80,000 academic papers.",
+        "whyItMatters": "Analyzing ablation practices across extensive literature can help machine learning researchers improve how they evaluate large language models.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "abc7e9879205d3c0",
+      "headline": "2026 LLMs: Simon Willison Tools-in-a-Loop Guide",
+      "category": "models",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "score": 0.388,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "35044c8eb71c428e",
+          "headline": "2026 LLMs: Simon Willison Tools-in-a-Loop Guide",
+          "source": "explainx.ai",
+          "domain": "unknown-explainx-ai",
+          "category": "models",
+          "publishedAt": "2027-01-02T00:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0w2Q1drRXlIVzJLckJwLVRSR0RpNzdYNEpzaGZSUWNYQ2NQVmpjZDYxY3A5MFItSjVsN3p1VDRJY1M4NlBtX3pBWUhiQW55cF8xT0pkWUhIWEZUUm9jWVBlRXpIaXhZT3dNNmltQWktR05vdnhFVDc2WE9jY0hzTVkycHdtN0E2N1l6NlpQMnUxWi01bGRRMEs2UGlzOGM?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "bdbe2dd26fdb1b74",
+      "headline": "US chip ban may spur China's tech growth",
+      "category": "policy",
+      "publishedAt": "2027-01-01T23:01:57.000Z",
+      "score": 0.3773,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "cd53c07a8f6b916a",
+          "headline": "US chip ban may spur China's tech growth",
+          "source": "China Daily",
+          "domain": "unknown-china-daily",
+          "category": "policy",
+          "publishedAt": "2027-01-01T23:01:57.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kcjVxWU5IWUdGZG9xazhMdHdLS2ZyaVNqOWZMTXRUSXBwcTBwWnQzTWx6aHVXOXpXNnZlZWd1cnpsRXBwdzFfemRzeXlqWFJnR1l2cTNYRzQ3VmNWUmZ4U2p3Q2ZIaTFfa05IMFVzb3hJTm1lR2JlRTQ3UndEQQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "American restrictions on computer chips might ultimately accelerate the expansion of China's domestic technology industry. These export limits could motivate further advancements across the country's tech landscape.",
+        "whyItMatters": "Semiconductor access directly affects the computing capacity required to train large machine learning models and advance artificial intelligence research.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "822c572b9007aa99",
+      "headline": "AI Paper Verification Projects Flood Scientific Community With Suspected Errors",
+      "category": "research",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "score": 0.3769,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3e80127229dec9bb",
+          "headline": "AI Paper Verification Projects Flood Scientific Community With Suspected Errors",
+          "source": "DongA Science",
+          "domain": "unknown-donga-science",
+          "category": "research",
+          "publishedAt": "2027-01-01T23:00:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UQ3lQLTNKMks3RGxDYjQ3UjFiWE9VLXhSZkJFTzNET095YkJNTWxDdnliSlUxd3NkVkdaVnpIN09DMkhaZ2pERkdNeHhEY2k2Nl9IWQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "Projects utilizing artificial intelligence to inspect research papers are detecting a high volume of potential mistakes. These verification efforts have resulted in the scientific community being inundated with reports of suspected errors.",
+        "whyItMatters": "This highlights reliability challenges when using machine learning tools to evaluate and audit complex scientific research.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "d8015d5fc3bc41f3",
+      "headline": "Retrieval-Induced Inhibition Paper Fixes LLM Proactive Interference Training-Free",
+      "category": "research",
+      "publishedAt": "2027-01-01T22:56:40.000Z",
+      "score": 0.3763,
+      "publisherCount": 1,
+      "featured": true,
+      "lead": false,
+      "articles": [
+        {
+          "id": "62d930fb6281ed0f",
+          "headline": "Retrieval-Induced Inhibition Paper Fixes LLM Proactive Interference Training-Free",
+          "source": "AI Weekly",
+          "domain": "unknown-ai-weekly",
+          "category": "research",
+          "publishedAt": "2027-01-01T22:56:40.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnNxLVg2Sy1CaGl2QzlubDBTYV9jVzB5LVl6eXI1VnphTm94N0NsOVdfX0Rpb1ctbENhZUxYNENVNUo1UXlzSVNaQ09OeXh6RkNvVVBSTDd0ZHJlLW9NVWp4NHFVdGFlVjdCWVNBWnVoN2Y2QjhlNDl3X0piR0E4WDcyTUExOVNRQ2l3c3o2M2lmdzFuZVBRTFVTX0xFaEs4ZzN5MkFR?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": {
+        "summary": "A new research paper presents a method called Retrieval-Induced Inhibition to resolve proactive interference in large language models. The proposed technique addresses this issue without requiring any extra model training.",
+        "whyItMatters": "It provides a training-free solution to tackle proactive interference problems in large language models.",
+        "model": "gemini:gemini-flash-latest"
+      }
+    },
+    {
+      "id": "52d1a4b2f36b493f",
+      "headline": "Yann LeCun Says Research Changes Led to His Departure From Meta",
+      "category": "general",
+      "publishedAt": "2027-01-01T22:56:27.000Z",
+      "score": 0.3763,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "f2a4e8bb19d7a987",
+          "headline": "Yann LeCun Says Research Changes Led to His Departure From Meta",
+          "source": "TOKENPOST",
+          "domain": "unknown-tokenpost",
+          "category": "general",
+          "publishedAt": "2027-01-01T22:56:27.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92VGNWR2RZZkR2cG9fR1FaYzVGZnZpam9vcWpTRGJNRGQ0Nm0td1F6TTYtanBKZmROVnd2YWRpdk1rZGVJeDNSTndwdlk4ZXhhTHVyN0V0c3NneUk?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "c1327df8d1a043ec",
+      "headline": "Routine Urinalysis Used with Machine Learning Reduces Unnecessary Urine Samples",
+      "category": "general",
+      "publishedAt": "2027-01-01T22:09:00.000Z",
+      "score": 0.368,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "348ce87a13491aa2",
+          "headline": "Routine Urinalysis Used with Machine Learning Reduces Unnecessary Urine Samples",
+          "source": "Labroots",
+          "domain": "unknown-labroots",
+          "category": "general",
+          "publishedAt": "2027-01-01T22:09:00.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjJ1RWxkR3JoR2Q5R3lrYW1rQk9KSUJHMmJFVG8xSXNVSEl1dE1SQnUwbWUtZ3BETFBxRlZ0ajk0Xy1YSjNlcXNLRGw0cFNsOHhzMmJJbXpGZmsyLTlVM1lfWnBHY1dOSnRTMzRRWlhrRXhONnpNVFBLU0FxT1FVSWhsUHdGcjc0eTRIZ19iZThFbzdXN0FwbHVzbXJaQjRGcThlb19kWDV1YWF0ZEQ2ZnBtOFFCXzNwb1RseNIBwgFBVV95cUxQbExpbW5wM3J2TF82Y21vOERNM2xPUHBmVHFhUi03R2drY2xZQURoVFZlUU1iX2lMaEtQaVd1YmZCVjRNMzg5czVLQ1lqQWE0SVE0S3VEcm9VY3dqaHZIZkhQTFp6SWljQnhTNnNPQ2Q0MWROanhkakZ0d2Y2Z3k5Wkd2MVdXdkRFbGlnMHNWZ2M0UjhqRzVSaVE0NXlsQzFZb0tmX2RQa3BrYVJJSU1XY05fcnZqeFBKeFZYWWNLMS1WQQ?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "b34c8bc377674bc6",
+      "headline": "“AI” Fundamentally Threatens Education and Democratic Life Itself",
+      "category": "general",
+      "publishedAt": "2027-01-01T21:55:29.000Z",
+      "score": 0.3657,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "2bda17f2c948b7e7",
+          "headline": "“AI” Fundamentally Threatens Education and Democratic Life Itself",
+          "source": "New Politics",
+          "domain": "unknown-new-politics",
+          "category": "general",
+          "publishedAt": "2027-01-01T21:55:29.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUE5wMmItRVVZVUxram4zTWhPLXB6TmZpLXQxRmVPQzhRamFSMXk3d2tNaGxySWF2SW90NnlSeVpPMkpIMWlrLWF6c1hzSk9pUmhmUkhHWGx5VDExcDQ4XzhkcUpuX3JIaVZIRUJ3d0dSV0xqQWFWV19xaXJfRko5UkVWMFhJYlhpbUhF?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "9b71773b20766bf3",
+      "headline": "Beta University - Silicon Valley AI Community",
+      "category": "general",
+      "publishedAt": "2027-01-01T21:25:09.000Z",
+      "score": 0.3607,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "42a92e120e425fda",
+          "headline": "Beta University - Silicon Valley AI Community",
+          "source": "yespress.io",
+          "domain": "unknown-yespress-io",
+          "category": "general",
+          "publishedAt": "2027-01-01T21:25:09.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zUFBmT2N1djE4eWdfQnJObFREakpVeHVHRjVMa1p4QktUNlBxenprT2N4cUNxQXVFQUZ5NGIyeHRYRDRzQUR0X1d1dw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "b7471c7880d7b1bd",
+      "headline": "Learn AI Applications: 494 Blog Posts Ranked by Reader Interest",
+      "category": "general",
+      "publishedAt": "2027-01-01T21:15:49.000Z",
+      "score": 0.3591,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "c7f21c95a3383ac1",
+          "headline": "Learn AI Applications: 494 Blog Posts Ranked by Reader Interest",
+          "source": "HackerNoon",
+          "domain": "unknown-hackernoon",
+          "category": "general",
+          "publishedAt": "2027-01-01T21:15:49.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3JqTnExQkZEZjJPLVhiYXVLZGE0Y01MeTctcEE5U0EwTE84cDNxVG9yWXcxdlBqdVBwQ3VyYzdNZ1ExTk94eEF2dzdnR3ZCaEM2M3RSTDE2VVVDdlA2MXNCZDJlUjRhSkRtVTZUWmE5UWFabllfWS1HdnNyUXA1NzRaWFV3Q3pZZ18zZmZn?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
+      "id": "5c219f24454d197d",
+      "headline": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+      "category": "general",
+      "publishedAt": "2027-01-01T21:01:04.000Z",
+      "score": 0.3567,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "a0e1e1230edab2fd",
+          "headline": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+          "source": "Unite.AI",
+          "domain": "unknown-unite-ai",
+          "category": "general",
+          "publishedAt": "2027-01-01T21:01:04.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzFYdHczbkxsVkMxQjhIWWZwQ2lNMGVRS1RsNXF0RXZGMFlTTWdKbHk1ZnRZcXhaRnlXMGVXOVlzQno3VU9PT081Y0hNTUhOUnQ3M3pBdXR3YzFoTjBkYmU4Qlphc05oazdTOVN6ajNUMVhUM2tDN1RSV1puWE95anVHekVqQnB0OVE?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
     {
       "id": "a1f9f5c6c48211e1",
       "headline": "AWS Greenlight Puts a Mathematician Inside Your Coding Assistant",
       "category": "general",
       "publishedAt": "2027-01-01T19:41:56.000Z",
-      "score": 0.4745,
+      "score": 0.3445,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -425,11 +1337,36 @@
       "briefing": null
     },
     {
+      "id": "47a03a0bfa73ae81",
+      "headline": "Wharton Business School professor, a BITS Pilani graduate, goes viral for his Bollywood dance moves in cla",
+      "category": "general",
+      "publishedAt": "2027-01-01T19:02:02.000Z",
+      "score": 0.3386,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "c40241d0aeedcfa5",
+          "headline": "Wharton Business School professor, a BITS Pilani graduate, goes viral for his Bollywood dance moves in cla",
+          "source": "The Economic Times",
+          "domain": "unknown-the-economic-times",
+          "category": "general",
+          "publishedAt": "2027-01-01T19:02:02.000Z",
+          "snippet": "",
+          "imageUrl": null,
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQalFDcVNPQ2xoN0RlYXBrYW9VbDhmSVZJcnZERVFRMjAydzQ2dEpzcnF5RmRrd3NMSlBfbXI3bzFac2ZtWmxfdE1XcFNLcU5BdXZtdE5HNHlkbW9fTzd5eTFOWngwTE5UN3VlYUdwLW9PTTRtRXhqUTBwcGVIUl9QYlpnbUttaUYydXlpLVBpWjFFYjZoaTJHQnNoYjJkeE9zUkFUVEE1amNzVXhxcEZGN0tnZXpoTDY4VG1jM3psTWp5NDUyblJrTHJ5b3NYZUZnZHJxU1lwVHNQVTVtdl9DOUc3TTVDTmhWdDZRUzlFRjhGWWZyc0dZWnJtWXBLWl9leVRLY3lhUktEd2FGUEpGNW5kRFQ3LWNQVEZtZ1I2RjJSVnhUcHJad0JoOGQ3RDlhTm1N0gG4AkFVX3lxTFB4eXBndW1abmFaS1VDMm9QNlotR1RVRjNsYVpkamVwaDZvZFhvYndkLUF1SDdMZFJlVUp3RUR1S0JSYkFwZC1GRVNtOG1ESjdDc09RUTVWamRtNUNsMm5ESjEzamVkaEhqNDY1alVpWmQtbDhvb2RqY19FUC1KT0ZETkZrTWlvNWk5LUxmdDFMOU5SdWFvT1pYajY4eVBDNTJudzdiRDdhMGQ2eFM5T0NRdFlqNGlCeThYTVZZdTRLbjVEb3VRR19PZVE1aVppOFgtX3ZaMXR0Y0pTaEk4d0hqWnlVM3JpUmFuNnZhTWVGNVA3NW1xR1I4dUswT185U296THYzd2pJMjJSSXNxNnlVaFl0YS1jZjFKSlhqUXRmVnN3RlM2M3dPREJKNV9nYnB2SlZ0TFJ2dw?oc=5",
+          "provider": "google-news"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "1ef124ff1739fce9",
       "headline": "Musk says Grok 5 is not limited for AI research, but SpaceXSI’s rules still ban rivals",
       "category": "policy",
       "publishedAt": "2027-01-01T18:54:24.000Z",
-      "score": 0.7119,
+      "score": 0.5876,
       "publisherCount": 4,
       "featured": true,
       "lead": true,
@@ -494,9 +1431,9 @@
       "headline": "Run LLM Locally: 12 Steps, 75 Min Fit Check",
       "category": "models",
       "publishedAt": "2027-01-01T18:37:50.000Z",
-      "score": 0.4577,
+      "score": 0.3352,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -519,9 +1456,9 @@
       "headline": "China releases full AI law draft allowing retaliation against foreign restrictions",
       "category": "models",
       "publishedAt": "2027-01-01T18:31:12.000Z",
-      "score": 0.5393,
+      "score": 0.4176,
       "publisherCount": 2,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -560,9 +1497,9 @@
       "headline": "UCSF Alzheimer’s study faces new questions over AI data analysis",
       "category": "research",
       "publishedAt": "2027-01-01T18:30:00.000Z",
-      "score": 0.4557,
+      "score": 0.3341,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -585,9 +1522,9 @@
       "headline": "A 200-line AGENTS.md cost 41% more with no compliance gain",
       "category": "general",
       "publishedAt": "2027-01-01T18:18:33.000Z",
-      "score": 0.4528,
+      "score": 0.3325,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -610,9 +1547,9 @@
       "headline": "Jan. 1 roundup highlights AI agents, SQLite, and Injustice 3",
       "category": "general",
       "publishedAt": "2027-01-01T18:16:36.000Z",
-      "score": 0.4523,
+      "score": 0.3322,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -635,7 +1572,7 @@
       "headline": "Learning Machine reports faster sliding-window attention by ditching the ring",
       "category": "general",
       "publishedAt": "2027-01-01T18:11:59.000Z",
-      "score": 0.4512,
+      "score": 0.3316,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -660,7 +1597,7 @@
       "headline": "AI may have just cracked the ‘Rosetta Stone’ of maths",
       "category": "general",
       "publishedAt": "2027-01-01T18:00:00.000Z",
-      "score": 0.4482,
+      "score": 0.33,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -681,13 +1618,38 @@
       "briefing": null
     },
     {
+      "id": "5ff58b820dfa2f76",
+      "headline": "Telangana HC Bars Officials from Using AI to Decide Property, Legal Rights",
+      "category": "general",
+      "publishedAt": "2027-01-01T17:47:37.000Z",
+      "score": 0.3283,
+      "publisherCount": 1,
+      "featured": false,
+      "lead": false,
+      "articles": [
+        {
+          "id": "3b1915bce20c2f40",
+          "headline": "Telangana HC Bars Officials from Using AI to Decide Property, Legal Rights",
+          "source": "Deccan Chronicle",
+          "domain": "deccanchronicle.com",
+          "category": "general",
+          "publishedAt": "2027-01-01T17:47:37.000Z",
+          "snippet": "The court said AI could be utilised only for improving language, correcting grammatical errors, summarising records and undertaking preliminary research.",
+          "imageUrl": "https://www.deccanchronicle.com/h-upload/2026/04/02/2118515-telangana-high-court-.jpg",
+          "url": "https://deccanchronicle.com/southern-states/telangana/telangana-hc-bars-officials-from-using-ai-to-decide-property-legal-rights-2019256",
+          "provider": "gnews"
+        }
+      ],
+      "briefing": null
+    },
+    {
       "id": "ab1a52044e590883",
       "headline": "Safeguarding LLM Accounts: Anti-Distillation and Burst Protection in Tokreef",
       "category": "models",
       "publishedAt": "2027-01-01T17:42:37.000Z",
-      "score": 0.444,
+      "score": 0.3276,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -710,7 +1672,7 @@
       "headline": "The Battle for the Soul of AI",
       "category": "general",
       "publishedAt": "2027-01-01T17:13:02.000Z",
-      "score": 0.437,
+      "score": 0.3237,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -735,7 +1697,7 @@
       "headline": "Polynomial-space Methods Improve Weighted Steiner Tree And Set Cover Tasks",
       "category": "general",
       "publishedAt": "2027-01-01T17:11:59.000Z",
-      "score": 0.4367,
+      "score": 0.3236,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -760,7 +1722,7 @@
       "headline": "Redesign How Your Organization Thinks",
       "category": "general",
       "publishedAt": "2027-01-01T17:02:20.000Z",
-      "score": 0.4345,
+      "score": 0.3224,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -785,9 +1747,9 @@
       "headline": "Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
       "category": "research",
       "publishedAt": "2027-01-01T17:01:32.000Z",
-      "score": 0.4343,
+      "score": 0.3222,
       "publisherCount": 1,
-      "featured": true,
+      "featured": false,
       "lead": false,
       "articles": [
         {
@@ -810,7 +1772,7 @@
       "headline": "Harvard Dataverse offline, the AI research fraud claims checked",
       "category": "general",
       "publishedAt": "2027-01-01T16:53:23.000Z",
-      "score": 0.4324,
+      "score": 0.3212,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -835,7 +1797,7 @@
       "headline": "Meta's former chief scientist Yann Lecun makes it clear that he did not leave Meta because a 29 year-old",
       "category": "general",
       "publishedAt": "2027-01-01T15:51:00.000Z",
-      "score": 0.4184,
+      "score": 0.3135,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
@@ -856,863 +1818,26 @@
       "briefing": null
     },
     {
-      "id": "84c616d3461a5058",
-      "headline": "Machine Learning Ranks Amine Solvents for Thermal-Swing Desalination",
+      "id": "803d736f39db190f",
+      "headline": "AI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027",
       "category": "general",
-      "publishedAt": "2027-01-01T15:30:23.000Z",
-      "score": 0.414,
+      "publishedAt": "2027-01-01T15:37:41.000Z",
+      "score": 0.3119,
       "publisherCount": 1,
       "featured": false,
       "lead": false,
       "articles": [
         {
-          "id": "43b569cd27a6b654",
-          "headline": "Machine Learning Ranks Amine Solvents for Thermal-Swing Desalination",
-          "source": "Bioengineer.org",
-          "domain": "unknown-bioengineer-org",
+          "id": "7878241377455107",
+          "headline": "AI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027",
+          "source": "Livemint",
+          "domain": "livemint.com",
           "category": "general",
-          "publishedAt": "2027-01-01T15:30:23.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQzdxNFY3Z2xzLXBnZTZjQThqMGctbUFaTHNRdl9PTkJJdmxxLWFiamRaTjAxY2VTbUdrM1BMTGNsUVpsWlFoTHhrSXB6MkZna2VCM3ctZVBPWnJDYm9tN1JEWjY1S3NsSXBldUIwUnJTRGU4QjlIWWR1NUJDcFlXUFNrN09peV9nOU1nYll4Q3pLa1M0YnU3cg?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "4d8168d6e62c3f50",
-      "headline": "AI Is Scanning Millions of Research Papers for Fraud. Finding a Red Flag Is Just the Beginning.",
-      "category": "research",
-      "publishedAt": "2027-01-01T15:20:12.000Z",
-      "score": 0.4118,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ffe6c86e5b3d871e",
-          "headline": "AI Is Scanning Millions of Research Papers for Fraud. Finding a Red Flag Is Just the Beginning.",
-          "source": "Yahoo",
-          "domain": "unknown-yahoo",
-          "category": "research",
-          "publishedAt": "2027-01-01T15:20:12.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlUzRTI4aHl3NFZTZXB0OFpLWTlJM2ZfTmJqcklqQTlVY2txdDNtTHdvVXpYMC1KOXVtdHozLUlNS0VwSGZoRk5TWHhsOVRpdGFzZ1pBMjA2Y3U5WkxLSmRFUWZJcmVjU1dXeU45UFF3aVAxSFJwU29UZUZzVmtGeUliS0I4T0hNVUdWUWIteGFFSEZSQkdqY3pkWQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "c04dbb44ea114e60",
-      "headline": "MIT's Isola says AI vision and language models are converging on one world — but his own agents broke the pattern after 30 hours",
-      "category": "general",
-      "publishedAt": "2027-01-01T15:08:00.000Z",
-      "score": 0.4092,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "5ba32413c0ce8b9e",
-          "headline": "MIT's Isola says AI vision and language models are converging on one world — but his own agents broke the pattern after 30 hours",
-          "source": "BigGo Finance",
-          "domain": "unknown-biggo-finance",
-          "category": "general",
-          "publishedAt": "2027-01-01T15:08:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZjNoVENkbDNpN2F6Q3hrbTdKQVNTUkUwNG5Jblc1UnR5aHZOQXlOd0hQWF92T1NVNDMzUUgwQWRCU3hESHhSaC0zRHZzSU9hWFdMREVDS2hnWXM?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "02535482834e3cb6",
-      "headline": "Yann LeCun Cites Research Constraints in Meta Exit",
-      "category": "general",
-      "publishedAt": "2027-01-01T15:07:47.000Z",
-      "score": 0.4092,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "120a89e14e75e8bb",
-          "headline": "Yann LeCun Cites Research Constraints in Meta Exit",
-          "source": "The Defiant",
-          "domain": "unknown-the-defiant",
-          "category": "general",
-          "publishedAt": "2027-01-01T15:07:47.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmo1X2tDd0lHR21fcFBiWWJIUVBxdDh0Vjg1TmNjT2ZCNzdnay1mUEhiQmFNbDZIeTA1ZTRnRzJMc2xPNGpWSkZCa0NsOWh0U0QwdTNnOU05cnZ2MHZiVG4tNW54U1pPV2VzczVFVVg3VDlrWUhsMlE1Rm9DQThJa3dzYWtheGJydXE0UA?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "475ecae360cca18e",
-      "headline": "Letting AI summarize your news? Here's what you should know",
-      "category": "general",
-      "publishedAt": "2027-01-01T15:07:07.000Z",
-      "score": 0.4091,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "bda8758b31e19a3a",
-          "headline": "Letting AI summarize your news? Here's what you should know",
-          "source": "Ynetnews",
-          "domain": "unknown-ynetnews",
-          "category": "general",
-          "publishedAt": "2027-01-01T15:07:07.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQU04R2tkM2xYUmlhLU5ETDNRV3JXUy1YSDBvQU8zM3pFM2FkZ0s0Ylo3U1hIblJ0Nk81cFlDNVdnaEwwZFBrNXAtQi1uVHdFNWhjTFk3a2FucWhSSnNtc2dkY0tadTlDTkRZOA?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "422f0b8ddd37e461",
-      "headline": "Turing Recruits Global AI-Savvy Cybersecurity Experts Across Three Tiers as LLM Red-Teaming Demand Surges + Video",
-      "category": "models",
-      "publishedAt": "2027-01-01T14:02:00.000Z",
-      "score": 0.3958,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "342e3035686ebe94",
-          "headline": "Turing Recruits Global AI-Savvy Cybersecurity Experts Across Three Tiers as LLM Red-Teaming Demand Surges + Video",
-          "source": "Howl.Link",
-          "domain": "unknown-howl-link",
-          "category": "models",
-          "publishedAt": "2027-01-01T14:02:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81QmxZTzlhcTM1OGJGZGRQRHQ1Yk8tTlZSVlZBcVZNYjZLVm9La3pheGVmZTFrTzFDaFRn?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "49638038a33b0c07",
-      "headline": "Study maps the trade-offs of quantizing diffusion language models",
-      "category": "research",
-      "publishedAt": "2027-01-01T14:01:20.000Z",
-      "score": 0.3957,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "b2118fe0fc9e38ff",
-          "headline": "Study maps the trade-offs of quantizing diffusion language models",
-          "source": "Digital Journal",
-          "domain": "unknown-digital-journal",
-          "category": "research",
-          "publishedAt": "2027-01-01T14:01:20.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcld2QnJxTVVjQnZFY1lKc2ZzaEpUUkdUeGtMbDVnU2RxVENtUFdjLWtwTS1VUmxQQkxlOFJ2Y0NKbU5ERVMwcVNjZl9wc0dkRFRKWFV2UXAxMm9lWDkycC1Qb095Vl93aWtwYVpUZGhyNmlCR2VWWEloa0tQSFpjenYxeFdoUGZrZFl0YWgyTmk5QVNPUTBCeENxc05YVGdfNm44azRjb0ItRTE3dmlpNjZNazhHUVU?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "4188bd9ad3f8acb8",
-      "headline": "New Algorithm Prepares Entangled Qubits Quickly Using Machine Learning",
-      "category": "general",
-      "publishedAt": "2027-01-01T14:01:18.000Z",
-      "score": 0.3957,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "0745127f6e361a2d",
-          "headline": "New Algorithm Prepares Entangled Qubits Quickly Using Machine Learning",
-          "source": "Quantum Zeitgeist",
-          "domain": "unknown-quantum-zeitgeist",
-          "category": "general",
-          "publishedAt": "2027-01-01T14:01:18.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeFpUYjM5Qm1JZ0JzMGdTckZxYU9YR0k4cTF1eXJ3SjhyOU9rV1ZUdUljQzdZU0FSUzhheUk2YXZjd1FQU2h0cE1kRmJUb09BbWdxQ244QnNGbE56Ylkzczh5X1I1UWthVFRMUjRwOFBMTlNBS0xjSlpNOTVQV2JwbHBmbUNXcVVMb2V3LUZB?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "458fc92217851d74",
-      "headline": "Quantum Kernel Fails To Beat Standard Methods On Factory Sounds",
-      "category": "general",
-      "publishedAt": "2027-01-01T14:01:18.000Z",
-      "score": 0.3957,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "657dd7f266e1edfe",
-          "headline": "Quantum Kernel Fails To Beat Standard Methods On Factory Sounds",
-          "source": "Quantum Zeitgeist",
-          "domain": "unknown-quantum-zeitgeist",
-          "category": "general",
-          "publishedAt": "2027-01-01T14:01:18.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRWpOOFlxQUIwbE1oR09aa1l5YS01ZE5ib0pqQ0xvYjIyUmlwOXNKZlpxakFsN1NzV1dGQlVfSUZpWS1RbEluNnJnOVV0Mk1wNW1WVGg4cUp3LVNOaG1HSTRxYk1WUkdvOGRKaFEtX0RneXdUMm1hcU1KMTFvdDJMT1ZxbjZHTGs?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "6619efa4df8ce1cf",
-      "headline": "ReClassic Paper Uses LLMs to Search Classical Operators for Medical Segmentation, Runs 15-32ms on One CPU Thread",
-      "category": "research",
-      "publishedAt": "2027-01-01T13:58:15.000Z",
-      "score": 0.3951,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "8419a1fc9094bd51",
-          "headline": "ReClassic Paper Uses LLMs to Search Classical Operators for Medical Segmentation, Runs 15-32ms on One CPU Thread",
-          "source": "AI Weekly",
-          "domain": "unknown-ai-weekly",
-          "category": "research",
-          "publishedAt": "2027-01-01T13:58:15.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdHhiWF83anN6NTMyS2o5UWlQV1Q2N3pQMkVLeGhUVVlBdnhMejZvZWRkZXJrU2VXa3JPVDB1NGhuMVotWGZTd19HNDV3RVhsX2V0YUVMRFpsa0JBbEdlV2p3SFREYWtVTVhoUW5tN2ZaZnRsTjhLTEE4WWZlUlIzYTZxUmZ2NmhZTTdWaERTZXl0YU5mYUVjbDlB?oc=5",
-          "provider": "google-news"
-        },
-        {
-          "id": "eed8d7655a7fefa2",
-          "headline": "HK PolyU's ReClassic Runs Medical Segmentation in 15-32ms on CPU",
-          "source": "AI Weekly",
-          "domain": "unknown-ai-weekly",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:58:15.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQmhLamU2eWxQcmNYb09meEhFS1ZrQWlxZF9aUmdZaDMtMjdtS0hPbENrN3I2OFF2eE5HMVc2MEdiRXhNaG9yY2dHZ2NCZHJEMzl0emx6aGRKNnl4dGFIOEZ4VXpuYVZ5V3JwMEpGUDhvQS00SlFZcEJ1N2QwdHMxNVRWNUx5MEhERGZYMG9QWGJ6Zkt1?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "939e85ea5159b6b4",
-      "headline": "Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest",
-      "category": "general",
-      "publishedAt": "2027-01-01T13:58:00.000Z",
-      "score": 0.3951,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "d47c2b1c82b2867e",
-          "headline": "Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest",
-          "source": "The Motley Fool",
-          "domain": "unknown-the-motley-fool",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:58:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "0914485a4c733f18",
-      "headline": "Machine Learning Decoder May Cut Quantum Errors By Estimating Faults",
-      "category": "general",
-      "publishedAt": "2027-01-01T13:49:58.000Z",
-      "score": 0.3935,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "dae5f191012c52c6",
-          "headline": "Machine Learning Decoder May Cut Quantum Errors By Estimating Faults",
-          "source": "Quantum Zeitgeist",
-          "domain": "unknown-quantum-zeitgeist",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:49:58.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXE4ZHFIZDRCWmlhUEdMSjk4LUMtNTZjdjgyVk8wNVVWMGNkbXhVdjB6cjdVajhVU2NXUU5USjkycm02a2dtNFRKa3lJX0VybXY2VVZ0cHNvbVFtRExVeEFicGpYUUdSUlktMk01cERYbTYtUzgtUDhxYlRpTm5xOUlHdmNYdGtRVnFTbw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "21fa961baf15c851",
-      "headline": "Machine Learning Maps Quantum Dot States From Simulated Sensor Data",
-      "category": "general",
-      "publishedAt": "2027-01-01T13:49:58.000Z",
-      "score": 0.3935,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ee5d5345c8d101e4",
-          "headline": "Machine Learning Maps Quantum Dot States From Simulated Sensor Data",
-          "source": "Quantum Zeitgeist",
-          "domain": "unknown-quantum-zeitgeist",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:49:58.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9za3hNaGNwdTJfQkxSaHZZYVM2Xy1DV1NQb0xXOGJUU0pIZG1KemNNS0h1T2hNNms1dFkzMm5ldmxmRGxoWE05UHh5N2d2bndfUXljbXR2UzN6S1dZZHpNUzNRaFFXRU10WTQybEZfVmJueTlmM3c?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "f767644bd4e43ddb",
-      "headline": "AI Has Made Everyone a Potential Attacker. Time to Get Wise",
-      "category": "general",
-      "publishedAt": "2027-01-01T13:41:30.000Z",
-      "score": 0.3919,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "c1156881e6a4be90",
-          "headline": "AI Has Made Everyone a Potential Attacker. Time to Get Wise",
-          "source": "The Good Men Project",
-          "domain": "unknown-the-good-men-project",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:41:30.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbFVlZ0RvRTJmVW1jRGhPYmxmVDcxUE5UbWMwdW9IbDZ0bWYxVzJ5OE9iX3hiSDdpOFBzVHBkRXRGTUlhQXQyekw0ZXpuQXhtR21ZMTY0bVpNVzR5djJ5X0JlLWI0T2ZDSXZBVDRSUGs5Ml82X19uNjhXMENFdGFvaENKNk91V3JmaDM3b056dU1lLTA4WlEzUUo5UkVTOUNmSWtITW9B?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "6de442a658adb8f9",
-      "headline": "[NEW] Sourcely AI Discount Code 《ADYANT》 – Redeem Tested 20% Promo Offer",
-      "category": "general",
-      "publishedAt": "2027-01-01T13:26:05.000Z",
-      "score": 0.3889,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "fa28ddfcceec34b1",
-          "headline": "[NEW] Sourcely AI Discount Code 《ADYANT》 – Redeem Tested 20% Promo Offer",
-          "source": "Steady",
-          "domain": "unknown-steady",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:26:05.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtYnQwb0pyMzJ6NlFqZ0tENHdoOE50Y2x0Qk5jTURxeEhOQmtjYjl3S21aMmMxQ1B1b1V5ZWdoaWY5enM2Y1Fub1hMaFV6cnhuZGNDU0pKXzJDeTFVUGJ6UlJ5dm0tUWdkdDZwODRldTdRVUt0NC1mbkg5TzE?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "07764d1d8b987d14",
-      "headline": "{{NEW}} Sourcely AI Referral Code 《AKHANDPRATAP》 – Save 20% Instantly at Checkout",
-      "category": "general",
-      "publishedAt": "2027-01-01T13:21:35.000Z",
-      "score": 0.388,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "aa2c36897fb843ab",
-          "headline": "{{NEW}} Sourcely AI Referral Code 《AKHANDPRATAP》 – Save 20% Instantly at Checkout",
-          "source": "Steady",
-          "domain": "unknown-steady",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:21:35.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JckkwOHFTT2ZVTFpUWnpyUW10djU0amtiQm5tMTJPSE84aTRzNTQzdGtMRVZTLWlPcTNoWWJuU0NqSFpWcVNCVlNBcmg5eUZVMXdXZUthak9UcXB4LUV5b3g4S0ZBc3dCNk9TQlJoNm9icDhNazB5MEJaVHU?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "02ba86df1ea0d2a1",
-      "headline": "Why Vision and Language Models Converge on One Reality — Phillip Isola｜Machine Learning Street Talk",
-      "category": "general",
-      "publishedAt": "2027-01-01T13:21:24.000Z",
-      "score": 0.388,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "f6169808e72b3859",
-          "headline": "Why Vision and Language Models Converge on One Reality — Phillip Isola｜Machine Learning Street Talk",
-          "source": "finance.biggo.com",
-          "domain": "unknown-finance-biggo-com",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:21:24.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16VnBBLTEwZXp4VkU4a2VNd1JPcTdGMjBpUDVqUmZFeFNHYVB6blZGdnRrYXJuRTN0UFZuR1ZBaGI4VFJzU2JKazY1WWh3dzhObVJRM3FJa1BYMnpuWE1z?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "351f993264e11b53",
-      "headline": "AI in 2027: Experts predict job losses and robot advances",
-      "category": "general",
-      "publishedAt": "2027-01-01T13:11:01.000Z",
-      "score": 0.386,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "4010fd66313029fa",
-          "headline": "AI in 2027: Experts predict job losses and robot advances",
-          "source": "Euronews.com",
-          "domain": "unknown-euronews-com",
-          "category": "general",
-          "publishedAt": "2027-01-01T13:11:01.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNFl6QVB6MFBBbmJ0WUwzR2xXMHBTZGZFZ2NZeGdUeUZxcDFJOHhDVF9lUjJQZGM0ZHpYM1E0SlQ3Z3NHWUt4cHFUaUZjanhVTlludENKZ3BQVkhaU2Z1eHZFWVpfNkFTSDlFdG52RWNUZmFXLTVpTHp1UlJ5ZDdReUJqelM0QU9XYVRPdlVPR3V1ZUV5NGdCcEs1QjQ3UndkZEpXa0NHWVRVQUZZZmlYVzNGMmE?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "3a36b8f6a8423eff",
-      "headline": "Anthropic’s internal AI agents could slip human oversight undetected. What a study found",
-      "category": "research",
-      "publishedAt": "2027-01-01T13:10:40.000Z",
-      "score": 0.386,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "60030521dbe9f92a",
-          "headline": "Anthropic’s internal AI agents could slip human oversight undetected. What a study found",
-          "source": "The Financial Express",
-          "domain": "unknown-the-financial-express",
-          "category": "research",
-          "publishedAt": "2027-01-01T13:10:40.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONFVyWFNJXzVEX2tVbDVYYk1nR2tmb3NwQzhPZkZtWUZiQm5pMHdaMzdKek11b0N2TnpTNkRIbmhUZ0NLS2hvTDltaC1tcjNXazRUaWRsY3lvUG02MTdOUG9wZ3NqNVp0WFhzZlVuV2o1NzRNVDFuV3FZaWxGS18yYVJqRm1xMnl5UGxVOXBreVU2LUtqRy1wUE4tMThhQ1J3eFhrV0N0YjFWQmMxZVZxeUlIN0RDcXFJNkFEaWZLWUlwS0tWYTY3THV1M0dXX09YUVE4aHdtSDBGY0NI0gHjAUFVX3lxTE4zbGFHdWQyUWFrZThZcHRIMFU5VUdzTHBaSjBrN1gweWs4M1BTVHJPQ3p2WG52MlRkT2V4eGpHbkpZUU1FLWFnLTJjbk5fUmtNTEF3eWFrUlNkZnVvWGljVUw1bWRVbzRvTHNmeHh0UGRhTWQyeU5oSVJnT2lEV2UwWUlBQU96RmdSQlcwcTNvb2RBWTUxNXJ4cG1UbDk4b1R6SUs3WmdsUUY4RVIzZkptUlNOOWJqTU9iTUFXVDgzcDNYYlBaandzZDlXTmtGdzJaSGNwZFRocldUUTNWRjNXTnc0?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "0bd29e5b2c06688b",
-      "headline": "Elon Musk: SpaceX's new Grok model open for unrestricted AI research use",
-      "category": "general",
-      "publishedAt": "2027-01-01T12:52:55.000Z",
-      "score": 0.3827,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "fcd4eeca8241930c",
-          "headline": "Elon Musk: SpaceX's new Grok model open for unrestricted AI research use",
-          "source": "FlipItMoney",
-          "domain": "unknown-flipitmoney",
-          "category": "general",
-          "publishedAt": "2027-01-01T12:52:55.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGN6ZEtpTUEwNDlXYW1NLWE2Y0FkallIZ3paWlNPRWV5NGFyR3RoUWhFSVlubDUyRGE1T2F4a1plNTJJbS1IMUxaampYbzZheU84QzBhZzFYN2xZcjhQenBWV0xpU0RCYUxNX2QtTFhxSk5DaEdvaExrNS03bEpoUFNXal9KRGZrZl9MbjNzdzV6NGIxSHhlSlpEYVEtdw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "2e670cadc2c21690",
-      "headline": "JMI.AI - AI-powered financial research",
-      "category": "general",
-      "publishedAt": "2027-01-01T12:52:40.000Z",
-      "score": 0.3826,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "e9a912f2f726b086",
-          "headline": "JMI.AI - AI-powered financial research",
-          "source": "yespress.io",
-          "domain": "unknown-yespress-io",
-          "category": "general",
-          "publishedAt": "2027-01-01T12:52:40.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9IMTBvRjBjVVJ5dUl0UUc2ZG5tbDJENWEwTFlnTzZvc1o2RkV4b29Vd0lUVXVKWjBaNm1uel9CWQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "a46681f92f6251ef",
-      "headline": "US agencies warn AI research could weaken internet encryption standards",
-      "category": "general",
-      "publishedAt": "2027-01-01T12:51:31.000Z",
-      "score": 0.3824,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "1393341c8b23a754",
-          "headline": "US agencies warn AI research could weaken internet encryption standards",
-          "source": "TechGig",
-          "domain": "unknown-techgig",
-          "category": "general",
-          "publishedAt": "2027-01-01T12:51:31.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajgyd2tlNkpyQ0dwaVVNclBPZ0pIblUycWRqa1Rwcy1vRnBTdE9hcWlCQW1MbjRkRm9lelFUX013ZEFfR2lNRWlBTE50YWNUOU45RWZXNUxULVVVVURKUTJIdUMzR1ZRaDVNZ19WMFlRNldVLVh6MEdsdDFKNGl4YkRsdzdtR0lmc0RDVGh5b3dBbkV4QjdoRkdXLXY2YU1lT1YyQ010RFRJY3JCcHNtenplRmJ4ZmF4NEZ1StIBwgFBVV95cUxQM3pDVnUySFRxdnFEellOb3FZMDRCTk9WbVFMNmIwS19jQ0JJcjlkNUt3MkZpS0RzN0t4cm5xQlJhM2o2TTh2dGlueTNpQkxEUXRtd0RrUkhORm5EWG50bmNtUjNqWXFGeFNaaUxkVkFVZGZwRXBzSnZrR0JQZkJMbjF3QkUxMVp3RUt2NGFCckhtWXBubmZTREs4RDZiby1HSDgwMXhwRkJMSUhCVnRGcnY1SlBqdE9GS1N1S2lKdG9lUQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "cf5317bb5df54fae",
-      "headline": "AI Is Specifically Hurting Job Prospects for More Junior Staff",
-      "category": "general",
-      "publishedAt": "2027-01-01T12:50:00.000Z",
-      "score": 0.3821,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "879a75f5920720a3",
-          "headline": "AI Is Specifically Hurting Job Prospects for More Junior Staff",
-          "source": "Futurism",
-          "domain": "unknown-futurism",
-          "category": "general",
-          "publishedAt": "2027-01-01T12:50:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdldlWE84X3EyaVNuNUM1a0huUkRJUXNrbEtGTDkxOUQ3Tmk4QldIQTl2cUZtaFR3MkNIVU9uSG52NGNaeU5rRU9yMzItc2hoaWw3S1RwbU93aHdXdkZvMXR3VUp1SG9JY3M3RDZlWk9OZjNZZm1MLXJnZVBUWjNINE51RHZYczNVUFdlaXBUbUhCdw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "342d2358c691a195",
-      "headline": "5 AI Browsers Ranked: Comet Beats Chrome, Dia, Neon, Brave",
-      "category": "general",
-      "publishedAt": "2027-01-01T12:45:54.000Z",
-      "score": 0.3814,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "fdb8c354061115a8",
-          "headline": "5 AI Browsers Ranked: Comet Beats Chrome, Dia, Neon, Brave",
-          "source": "shattered.io",
-          "domain": "unknown-shattered-io",
-          "category": "general",
-          "publishedAt": "2027-01-01T12:45:54.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1Zuc1c1cjF1MmpuWkFCUmdJeXZSdXBucmdIa0VYRkZkbk5ERW1RWmVscllPR3pFVjF0T3ZaRmt1dFdhbkhnYV9jX3NWMUJoS1ktNHd6NVFObnh1SXBTRklHcGxUQW4xY0Y0cFYxVTRBN3UwWEo0eFQzRlVIR3hrbFZMck1JZ0JHQ19nNldUSUJFTUo1N2l4cnlyVC1jQQ?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "6f4e243b0050c20c",
-      "headline": "What Is a Distillation Attack? How It Works and Defenses",
-      "category": "general",
-      "publishedAt": "2027-01-01T12:28:34.000Z",
-      "score": 0.3782,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "78094e80f4bd4d2b",
-          "headline": "What Is a Distillation Attack? How It Works and Defenses",
-          "source": "MarkTechPost",
-          "domain": "unknown-marktechpost",
-          "category": "general",
-          "publishedAt": "2027-01-01T12:28:34.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95SEZaWjBfMXRZVXZyVGlsTTlTekU0QWU1bWk0d1NLSmpIb0xBMU5mOU1kaHFFck1VeDY3WTZta2p2c1BrTDNTQ25OX0hiUFd5cFFNRjBPYjE0UEdxVnlaZE83eFpIT0Y1ZUtZc2JyNDYxYnMtcS0zVkJ30gF6QVVfeXFMT3lIRlpaMF8xdFlVdnJUaWxNOVN6RTRBZTVtaTR3U0tKakhvTEExTmY5TWRocUVyTVV4NjdZNm1ranZzUGtMM1NDbk5fSGJQV3lwUU1GME9iMTRQR3FWeVpkTzd4WkhPRjVlS1lzYnI0NjFicy1xLTNWQnc?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "98cba8e072109a27",
-      "headline": "OpenAI Holds Back Advanced AI Models Over Safety Concerns: Why Should AI Developers Learn Responsible AI?",
-      "category": "policy",
-      "publishedAt": "2027-01-01T12:18:44.000Z",
-      "score": 0.3765,
-      "publisherCount": 1,
-      "featured": true,
-      "lead": false,
-      "articles": [
-        {
-          "id": "ed1ae2c1b6a026e4",
-          "headline": "OpenAI Holds Back Advanced AI Models Over Safety Concerns: Why Should AI Developers Learn Responsible AI?",
-          "source": "PW",
-          "domain": "unknown-pw",
-          "category": "policy",
-          "publishedAt": "2027-01-01T12:18:44.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0ZMbEFuTExwY2xFQnZRMG8tQzh0Q3VEYjZUZ2VZQl83eFMwdXUxV2xUS0JoQ0k5a3lYTlg0Tk90RTl5V0tDcGduYy1GeXlhTnh3RHROWnBXRmlnQTNXMG5sSDBrRnhURG5WRGVwUVdLNnZ1Z2ZYYVowQTNtemhWZUcyMGdLbGhXZDIzS0xFZFdpX205?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "7bc6b87320fdd670",
-      "headline": "Grok 5: Musk Promises Support for Competing Research",
-      "category": "general",
-      "publishedAt": "2027-01-01T12:13:04.000Z",
-      "score": 0.3755,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "245279c92d02834a",
-          "headline": "Grok 5: Musk Promises Support for Competing Research",
-          "source": "Brief IA",
-          "domain": "unknown-brief-ia",
-          "category": "general",
-          "publishedAt": "2027-01-01T12:13:04.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFdoTEt4V2REOUdOa2t4NzFWWHBETHd1U241dnNKNFRPbm9KYk01V3U3VjZqWjFnNXBGRlNkNmxWT2YtaGxSamVJZ0V5U3ZaQ0pUVTFRZVlNNkNTTWRQNFdqMXE2Wm15OGhTazkwUDU0UkdJcmlSZmdHaUJYQk1VSXlDdmw1WDg5bC0tRE93NjNYVUU?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "c551877081fc9f2c",
-      "headline": "Starknet outlines four security measures for its proposed Layer 1 against quantum and AI threats",
-      "category": "general",
-      "publishedAt": "2027-01-01T12:02:17.000Z",
-      "score": 0.3736,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "5b9d0ab6e5c609e4",
-          "headline": "Starknet outlines four security measures for its proposed Layer 1 against quantum and AI threats",
-          "source": "PrimeXBT",
-          "domain": "unknown-primexbt",
-          "category": "general",
-          "publishedAt": "2027-01-01T12:02:17.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaDlqcGpGMlMxdDB0bEdUcUktMWs5ekpyMTFubUNJc2FmQm9RQkV6RnliVnNPV3pFVWlJS1o4ZG5POVhKbjhIT0o4NGZVcm5YSW5ldWFCSXRpQUhuYko1SG5YcFFtTmcxSWRyaTRUVVNOaDZzSEhoNGZJTHdMSXFqLW1XWEFnTkF6cTBiTHZDd1JiVnhGMzk5RU1XNzZjYnNOMGJsLUlkdlRELUVZR3lvU3AtUzlCU0prNy15Tjhpaw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "171ac375b0935739",
-      "headline": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
-      "category": "general",
-      "publishedAt": "2027-01-01T11:58:00.000Z",
-      "score": 0.3728,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "cb9b77b66691251b",
-          "headline": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
-          "source": "Phoronix",
-          "domain": "unknown-phoronix",
-          "category": "general",
-          "publishedAt": "2027-01-01T11:58:00.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GOGQycEZpb0k0NHNuN3B1NEpzTElLNklKTWpwX2hKQ3l0Y0NsM3BGMlJiQ2xlaXEyZTlBWHVnVk5ib3RjWlA0RFlUU0FrMERHWVRzQ0UzNkpRd1hIbmg5bFVB?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "aebfc641c0ddcf64",
-      "headline": "BUK joins 10 global institutions in $1m AI research initiative",
-      "category": "general",
-      "publishedAt": "2027-01-01T11:47:21.000Z",
-      "score": 0.3709,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "c8e1ce9518fda958",
-          "headline": "BUK joins 10 global institutions in $1m AI research initiative",
-          "source": "Premium Times Nigeria",
-          "domain": "unknown-premium-times-nigeria",
-          "category": "general",
-          "publishedAt": "2027-01-01T11:47:21.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcGlFZFUybW14elEzVzQzdmN1c0NxMk51Q0c1bDVlaGE2VU9OcUVVV3lXc210Y2ozTEdKNktfQmFfdWZjaHVHLTJZWmlmQWVtMnloWjlBNkZfaVI4aFdCcVN4MWUwN3VqYnlFUFlpamk5ZmR5eUROM3BSbGs0S3FhU2UzU3Azdk9LSm5kY0RLSWxrZ01IX2xFOFdZMmozMzFOazFOVlp4UmtsSHJHc1kzY01HTXNBRWFPckE?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "1631644720e6ca87",
-      "headline": "New York’s RAISE Act Takes Effect with Six AI Developers Registered",
-      "category": "general",
-      "publishedAt": "2027-01-01T11:43:03.000Z",
-      "score": 0.3702,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "fd451bb64d0213ec",
-          "headline": "New York’s RAISE Act Takes Effect with Six AI Developers Registered",
-          "source": "Unite.AI",
-          "domain": "unknown-unite-ai",
-          "category": "general",
-          "publishedAt": "2027-01-01T11:43:03.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb1RMSTlaTDNuRUh2cnRLVWpYRkM2RVZRTzRKRndnREVRdk5BRng4RlRXYkx0U2o1NDJtc3JQd3ZobEZTZFZIeE81Wno4d1pyeTByVDBlcElmMDlWd2dITGN0LXA1MFgxODhwSWhGNk11TWJDclRYQk5xWUU5WnJtRVhPZ0VVcjRHZm94dXBnRHFMdw?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "37a3ad26ebd14214",
-      "headline": "Anthropic CEO urges AI firms to prioritise security even if it slows model development",
-      "category": "general",
-      "publishedAt": "2027-01-01T11:37:21.000Z",
-      "score": 0.3692,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "0593158839eeae86",
-          "headline": "Anthropic CEO urges AI firms to prioritise security even if it slows model development",
-          "source": "varindia",
-          "domain": "unknown-varindia",
-          "category": "general",
-          "publishedAt": "2027-01-01T11:37:21.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV2c3N1Q1d1gxbjNBQkYwTGUtQmJmaGZrN2lWNnVrZUlhc19NTVF2OTZUaGl2UEctLU9BSXYwU3R0NkU2LXcxeDJUaThCeXRScEdTUjhsY0g0c2VHU2xzMjFFVl9lS005R3B0SnVlbEh0VmVlNEpDZXN3SS1IUjZPcG54WW41R1hjdk5DMktxV21heGJDOEszMlJfWFp5ZkJZV1BvNXVJMXdoMjBTdzN4S29oOEwycXc?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "5a14e593b5e1d277",
-      "headline": "Körber Digital",
-      "category": "general",
-      "publishedAt": "2027-01-01T11:36:58.000Z",
-      "score": 0.3691,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "133a8058a8d018bd",
-          "headline": "Körber Digital",
-          "source": "yespress.io",
-          "domain": "unknown-yespress-io",
-          "category": "general",
-          "publishedAt": "2027-01-01T11:36:58.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9OWkxSeEEtMWNtN0MtaEZCcXRUOVJmNEh3QnpzcTYyMVZsZUI4czBIQ1B5bEdkaWxIeW5hSlRsM28yY1llLVloaGhR?oc=5",
-          "provider": "google-news"
-        }
-      ],
-      "briefing": null
-    },
-    {
-      "id": "a053485a4af422a9",
-      "headline": "Physical AI’s Next Act — Industry Leaders Share Their Predictions for 2027",
-      "category": "general",
-      "publishedAt": "2027-01-01T11:31:08.000Z",
-      "score": 0.3681,
-      "publisherCount": 1,
-      "featured": false,
-      "lead": false,
-      "articles": [
-        {
-          "id": "51d0e6694e93262c",
-          "headline": "Physical AI’s Next Act — Industry Leaders Share Their Predictions for 2027",
-          "source": "AI Insider",
-          "domain": "unknown-ai-insider",
-          "category": "general",
-          "publishedAt": "2027-01-01T11:31:08.000Z",
-          "snippet": "",
-          "imageUrl": null,
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaHJTSjRYQThyN0tYNFlHZTlYcXJXX0t4QjBBcXltQ0RYRFRxWElIWUNRb1o0dTVWbWg4S25JR0NIbEotWWtia1pxOFZCOVdrTWNWRlluVGVPaFNnMDF4VG92cWs5VWszS0VXTVBKdTJRMUh5clRCTjZaMW8xUkRTbmVaX0IxbEp4STMzWElNMHd3QU1GbnAwU2E5V3NPZTVMQjlraGQ0bkVoeFdIMHc?oc=5",
-          "provider": "google-news"
+          "publishedAt": "2027-01-01T15:37:41.000Z",
+          "snippet": "Rising artificial intelligence-driven cyber threats and the approaching May 2027 deadline for compliance with India's data protection rules are expected to accelerate cybersecurity spending, creating…",
+          "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
+          "url": "https://livemint.com/technology/aidriven-cyber-threats-dpdp-compliance-deadline-to-accelerate-indias-cybersecurity-spending-in-2027-11798817861618.html",
+          "provider": "gnews"
         }
       ],
       "briefing": null
